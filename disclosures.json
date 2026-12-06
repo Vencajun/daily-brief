@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:53:27.052Z",
+  "updated": "2026-12-06T17:43:55.439Z",
   "items": [
     {
       "topic": "listing",
@@ -440,96 +440,6 @@
       "market": "기타",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109100001",
       "id": "20261109100001-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "젬백스",
-      "report": "주권매매거래정지              (영업양수도)",
-      "date": "2026-11-30",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901132",
-      "id": "20261130901132-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "케이씨티",
-      "report": "주권매매거래정지해제              (상장적격성 실질심사 대상 제외 결정)",
-      "date": "2026-11-30",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130901105",
-      "id": "20261130901105-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "슈피겐코리아",
-      "report": "주권매매거래정지              (무상증자)",
-      "date": "2026-11-30",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130900372",
-      "id": "20261130900372-listing"
-    },
-    {
-      "topic": "pcb",
-      "reason": "감시 기업, 신규시설투자",
-      "corp": "해성디에스",
-      "report": "[기재정정]신규시설투자등",
-      "date": "2026-11-30",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800747",
-      "id": "20261130800747-pcb"
-    },
-    {
-      "topic": "listing",
-      "reason": "주식의포괄적교환",
-      "corp": "SK시그넷",
-      "report": "기타주요경영사항(자율공시)              (주식의 포괄적 교환 승인의 건)",
-      "date": "2026-11-30",
-      "market": "코넥스",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130601131",
-      "id": "20261130601131-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "감시 기업, 자기주식",
-      "corp": "SK",
-      "report": "자기주식처분결과보고서",
-      "date": "2026-11-30",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001448",
-      "id": "20261130001448-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "우리투자제1호기업인수목적",
-      "report": "[발행조건확정]증권신고서(지분증권)",
-      "date": "2026-11-30",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001296",
-      "id": "20261130001296-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "HLB바이오스텝",
-      "report": "주요사항보고서(회사합병결정)",
-      "date": "2026-11-30",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001271",
-      "id": "20261130001271-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "엔키화이트햇",
-      "report": "[발행조건확정]증권신고서(지분증권)",
-      "date": "2026-11-30",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001191",
-      "id": "20261130001191-listing"
     }
   ]
 }
