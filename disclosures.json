@@ -1,6 +1,136 @@
 {
-  "updated": "2026-12-07T02:57:03.398Z",
+  "updated": "2026-12-07T22:38:33.000Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "데스틴파워",
+      "report": "효력발생안내( 2026.11.16. 제출 증권신고서(지분증권) )",
+      "date": "2026-12-08",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117100001",
+      "id": "20261117100001-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "한울앤제주",
+      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900685",
+      "id": "20261207900685-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "엔켐",
+      "report": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900645",
+      "id": "20261207900645-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "아가방컴퍼니",
+      "report": "주권매매거래정지              (이익소각)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900389",
+      "id": "20261207900389-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "알테오젠",
+      "report": "[기재정정]주요사항보고서(회사합병결정)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000423",
+      "id": "20261207000423-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "성호전자",
+      "report": "주요사항보고서(회사합병결정)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000421",
+      "id": "20261207000421-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "성호전자",
+      "report": "주요사항보고서(회사합병결정)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000413",
+      "id": "20261207000413-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "성호전자",
+      "report": "주요사항보고서(회사합병결정)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000406",
+      "id": "20261207000406-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "성호전자",
+      "report": "주요사항보고서(회사합병결정)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000398",
+      "id": "20261207000398-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "메디포스트",
+      "report": "주요사항보고서(회사합병결정)",
+      "date": "2026-12-07",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000380",
+      "id": "20261207000380-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "범한메카텍",
+      "report": "[기재정정]증권신고서(지분증권)",
+      "date": "2026-12-07",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000209",
+      "id": "20261207000209-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "피지티",
+      "report": "[기재정정]증권신고서(지분증권)",
+      "date": "2026-12-07",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000174",
+      "id": "20261207000174-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "회사분할결정",
+      "corp": "금양",
+      "report": "[기재정정]주요사항보고서(회사분할결정)",
+      "date": "2026-12-07",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000164",
+      "id": "20261207000164-listing"
+    },
     {
       "topic": "listing",
       "reason": "증권신고서(지분증권)",
@@ -340,116 +470,6 @@
       "market": "기타",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110100011",
       "id": "20261110100011-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "CSA 코스믹",
-      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
-      "date": "2026-12-01",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900577",
-      "id": "20261201900577-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "영진약품",
-      "report": "매매거래정지및정지해제(중요내용공시)",
-      "date": "2026-12-01",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800439",
-      "id": "20261201800439-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "성호전자",
-      "report": "주요사항보고서(회사합병결정)",
-      "date": "2026-12-01",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000346",
-      "id": "20261201000346-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "성호전자",
-      "report": "주요사항보고서(회사합병결정)",
-      "date": "2026-12-01",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000340",
-      "id": "20261201000340-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "성호전자",
-      "report": "주요사항보고서(회사합병결정)",
-      "date": "2026-12-01",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000338",
-      "id": "20261201000338-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "성호전자",
-      "report": "주요사항보고서(회사합병결정)",
-      "date": "2026-12-01",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000336",
-      "id": "20261201000336-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "레시피그룹",
-      "report": "회사합병결정",
-      "date": "2026-12-01",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000282",
-      "id": "20261201000282-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "HLB바이오스텝",
-      "report": "[첨부정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-01",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000265",
-      "id": "20261201000265-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "데스틴파워",
-      "report": "[기재정정]증권신고서(지분증권)",
-      "date": "2026-12-01",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000242",
-      "id": "20261201000242-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "한솔아이원스",
-      "report": "효력발생안내( 2026.11.16. 제출 증권신고서(지분증권) )",
-      "date": "2026-12-01",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117100002",
-      "id": "20261117100002-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "이노보테라퓨틱스",
-      "report": "효력발생안내( 2026.11.9. 제출 증권신고서(지분증권) )",
-      "date": "2026-12-01",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109100001",
-      "id": "20261109100001-listing"
     }
   ]
 }
