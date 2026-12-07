@@ -1,6 +1,16 @@
 {
-  "updated": "2026-12-06T17:43:55.439Z",
+  "updated": "2026-12-07T02:57:03.398Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "제논",
+      "report": "효력발생안내( 2026.11.13. 제출 증권신고서(지분증권) )",
+      "date": "2026-12-07",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113100016",
+      "id": "20261113100016-listing"
+    },
     {
       "topic": "listing",
       "reason": "매매거래정지",
