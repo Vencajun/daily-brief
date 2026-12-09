@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-09T06:17:17.893Z",
+  "updated": "2026-12-09T23:57:42.533Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "스코넥",
+      "report": "주권매매거래정지기간변경              (회생절차 개시결정)",
+      "date": "2026-12-09",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900779",
+      "id": "20261209900779-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "엔켐",
+      "report": "주권매매거래정지              (회생절차개시신청)",
+      "date": "2026-12-09",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900703",
+      "id": "20261209900703-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "피델릭스",
+      "report": "주권매매거래정지해제              (상장적격성 실질심사 대상 제외 결정)",
+      "date": "2026-12-09",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209900496",
+      "id": "20261209900496-listing"
+    },
     {
       "topic": "listing",
       "reason": "합병결정",
@@ -440,146 +470,6 @@
       "market": "기타",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113100003",
       "id": "20261113100003-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "에스아이리소스",
-      "report": "주권매매거래정지기간변경              (상장폐지 사유 발생)",
-      "date": "2026-12-03",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900823",
-      "id": "20261203900823-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "유진스팩10호",
-      "report": "주권매매거래정지해제              (합병결정 철회)",
-      "date": "2026-12-03",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900687",
-      "id": "20261203900687-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "감시 기업, 단일판매",
-      "corp": "HD현대",
-      "report": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-      "date": "2026-12-03",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800487",
-      "id": "20261203800487-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "샘표",
-      "report": "[기재정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)",
-      "date": "2026-12-03",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800376",
-      "id": "20261203800376-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "한익스프레스",
-      "report": "매매거래정지및정지해제(중요내용공시)",
-      "date": "2026-12-03",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203800220",
-      "id": "20261203800220-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "테크트랜스",
-      "report": "기타시장안내              (상장유지 결정 및 매매거래정지 해제)",
-      "date": "2026-12-03",
-      "market": "코넥스",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203600820",
-      "id": "20261203600820-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "테크트랜스",
-      "report": "주권매매거래정지해제",
-      "date": "2026-12-03",
-      "market": "코넥스",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203600818",
-      "id": "20261203600818-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "유진스팩10호",
-      "report": "[기재정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-03",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000448",
-      "id": "20261203000448-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "대동",
-      "report": "[첨부정정]증권신고서(지분증권)",
-      "date": "2026-12-03",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000342",
-      "id": "20261203000342-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "샘표",
-      "report": "[기재정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-03",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000230",
-      "id": "20261203000230-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "샘표식품",
-      "report": "[기재정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-03",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000229",
-      "id": "20261203000229-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "엠디에스코리아",
-      "report": "[기재정정]증권신고서(지분증권)",
-      "date": "2026-12-03",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000078",
-      "id": "20261203000078-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "다비오",
-      "report": "효력발생안내( 2026.11.11. 제출 증권신고서(지분증권) )",
-      "date": "2026-12-03",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111100046",
-      "id": "20261111100046-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "인터엑스",
-      "report": "효력발생안내( 2026.11.11. 제출 증권신고서(지분증권) )",
-      "date": "2026-12-03",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111100024",
-      "id": "20261111100024-listing"
     }
   ]
 }
