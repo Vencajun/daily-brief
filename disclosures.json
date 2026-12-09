@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-08T21:14:48.322Z",
+  "updated": "2026-12-09T06:17:17.893Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "SK시그넷",
+      "report": "[첨부정정]주요사항보고서(회사합병결정)",
+      "date": "2026-12-09",
+      "market": "코넥스",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000224",
+      "id": "20261209000224-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "엠디에스코리아",
+      "report": "효력발생안내( 2026.11.17. 제출 증권신고서(지분증권) )",
+      "date": "2026-12-09",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117100011",
+      "id": "20261117100011-listing"
+    },
     {
       "topic": "listing",
       "reason": "매매거래정지",
