@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T10:05:02.811Z",
+  "updated": "2026-12-11T02:26:19.848Z",
   "items": [
     {
       "topic": "listing",
@@ -70,6 +70,16 @@
       "market": "코스피",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210800724",
       "id": "20261210800724-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "대동",
+      "report": "정정신고서제출요구( 2026.11.27. 제출 증권신고서(지분증권) )",
+      "date": "2026-12-10",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210100108",
+      "id": "20261210100108-listing"
     },
     {
       "topic": "listing",
@@ -490,96 +500,6 @@
       "market": "기타",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113100016",
       "id": "20261113100016-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "SM C&C",
-      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
-      "date": "2026-12-04",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900743",
-      "id": "20261204900743-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "TS트릴리온",
-      "report": "주권매매거래정지해제              (액면병합 주권 변경상장)",
-      "date": "2026-12-04",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900659",
-      "id": "20261204900659-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "한국유니온제약",
-      "report": "주권매매거래정지기간변경",
-      "date": "2026-12-04",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900538",
-      "id": "20261204900538-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "덱스터",
-      "report": "주권매매거래정지해제              (액면병합 주권 변경상장)",
-      "date": "2026-12-04",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900489",
-      "id": "20261204900489-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "한국첨단솔루션",
-      "report": "주권매매거래정지              (중요한 영업정지)",
-      "date": "2026-12-04",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900467",
-      "id": "20261204900467-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "감시 기업, 타법인주식",
-      "corp": "LS",
-      "report": "타법인주식및출자증권취득결정(자회사의 주요경영사항)",
-      "date": "2026-12-04",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800728",
-      "id": "20261204800728-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "감시 기업, 단일판매",
-      "corp": "LS",
-      "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
-      "date": "2026-12-04",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800666",
-      "id": "20261204800666-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "회사분할결정",
-      "corp": "금양",
-      "report": "[기재정정]주요사항보고서(회사분할결정)",
-      "date": "2026-12-04",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000600",
-      "id": "20261204000600-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "KTE",
-      "report": "효력발생안내( 2026.11.12. 제출 증권신고서(지분증권) )",
-      "date": "2026-12-04",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113100003",
-      "id": "20261113100003-listing"
     }
   ]
 }
