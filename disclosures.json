@@ -1,6 +1,106 @@
 {
-  "updated": "2026-12-11T02:26:19.848Z",
+  "updated": "2026-12-11T11:16:38.157Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "루멘스바이오스",
+      "report": "주권매매거래정지해제              (감자 주권 변경상장)",
+      "date": "2026-12-11",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901261",
+      "id": "20261211901261-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "비츠로시스",
+      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "date": "2026-12-11",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211901035",
+      "id": "20261211901035-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "IBKS제25호스팩",
+      "report": "주권매매거래정지              (SPAC 소멸합병)",
+      "date": "2026-12-11",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900987",
+      "id": "20261211900987-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "오리엔트정공",
+      "report": "주권매매거래정지해제              (액면병합 주권 변경상장)",
+      "date": "2026-12-11",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900759",
+      "id": "20261211900759-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "유아이디",
+      "report": "주권매매거래정지              (중요한 영업정지)",
+      "date": "2026-12-11",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900551",
+      "id": "20261211900551-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "회사분할결정",
+      "corp": "DL",
+      "report": "[기재정정]회사분할결정(종속회사의주요경영사항)",
+      "date": "2026-12-11",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211801340",
+      "id": "20261211801340-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "KX",
+      "report": "주요사항보고서(회사합병결정)",
+      "date": "2026-12-11",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000560",
+      "id": "20261211000560-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "엠디에스코리아",
+      "report": "[발행조건확정]증권신고서(지분증권)",
+      "date": "2026-12-11",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000512",
+      "id": "20261211000512-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "제논",
+      "report": "[발행조건확정]증권신고서(지분증권)",
+      "date": "2026-12-11",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000401",
+      "id": "20261211000401-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "감시 기업, 자기주식",
+      "corp": "SK",
+      "report": "주요사항보고서(자기주식처분결정)",
+      "date": "2026-12-11",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000200",
+      "id": "20261211000200-listing"
+    },
     {
       "topic": "listing",
       "reason": "매매거래정지",
