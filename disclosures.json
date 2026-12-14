@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-14T00:40:57.140Z",
+  "updated": "2026-12-14T09:46:23.785Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "모바일어플라이언스",
+      "report": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
+      "date": "2026-12-14",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901229",
+      "id": "20261214901229-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "아이톡시",
+      "report": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
+      "date": "2026-12-14",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901226",
+      "id": "20261214901226-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "기가비스",
+      "report": "주권매매거래정지              (단일판매공급계약)",
+      "date": "2026-12-14",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900176",
+      "id": "20261214900176-listing"
+    },
     {
       "topic": "listing",
       "reason": "증권신고서(지분증권)",
