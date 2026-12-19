@@ -1,6 +1,379 @@
 {
-  "updated": "2026-12-18T15:40:25.319Z",
+  "updated": "2026-12-19T00:58:07.771Z",
   "items": [
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "내주 인터엑스 등 4개사 코스닥 상장…3곳 공모가 희망 범위 하회",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvZFZNVlZDM0RfT29DR1BsX3p0YXZUOVBjb2pvejA0ZjFMV1g4a1pRMWdsaWlwVUhrcHlqdXBlS19sOGo5T0NoQmVsaXlxLVFsNXFUbEN1MmpRUHVOMXI4NkFGRzM?oc=5",
+      "source": "서울경제TV",
+      "published": "2026-12-19T00:50:57.000Z",
+      "q": "공모주 수요예측",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "서울대와 피지컬 AI 공동연구센터 만든다",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xQjhHQWhVaWxCMS1jUUgydTU5N01DdEtycFZ2Nzl1cVBzRkJ0VGpwTzJyekw4SW5DSS1neVpDam9LTmVtdFlOS3VfRkVWWUVxWmFINEt3?oc=5",
+      "source": "인천타임스",
+      "published": "2026-12-19T00:34:32.000Z",
+      "q": "피지컬 AI",
+      "related": [
+        {
+          "title": "LG전자·서울대, 피지컬 AI 공동연구센터 만든다",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IRThudUJ4SUJHS0tWNk01b0FXTjFoVkpiUmhHU2dYUUZibk53RjQ2MEV2UVBZZU5GbkR6VGNVUkdjZWh6ckJpemdVVQ?oc=5",
+          "source": "재경일보"
+        },
+        {
+          "title": "LG전자, 서울대와 ‘피지컬 AI’ 핵심기술 개발 나서",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vandTSjNYNVd5c3A1VXI3V3UzSmFwNUludm9Gb2QteDJ0Sk9PWkhWUVk0QkFFX0pCaERtZy04QzFtbXJBWTloUkp6eTRkQnA2eWF3M0VGT3B5Vm9iZkY1NHp1aDJETzVRNC1oSjk4OUXSAXRBVV95cUxQSVBONGxFQ3JPWHVuTlNYdnlVZzBrWWZBSjhwekpKSG5CV0RQeEk3anY5TVN1WUVyMmQ3WVE3ZjBvUnFRazNnT3RvNmhTU2ZqZkkwN1FUV0p5RDJBbk8tUzlqc2UtYUdGWnlSNUxjUjFsMERkbA?oc=5",
+          "source": "주간한국"
+        },
+        {
+          "title": "LG전자, 서울대와 ‘로봇 공동연구소’ 구축…피지컬 AI 경쟁력 강화",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1wWUZVRnBEZUdnWUxkWlg3Uk4zVVF1S1ZxMHdINjlxQ1g5b2pqVWRPS25hbm8tcHRPT2VDUXIxY1AxeS1nQ2VXZGpaOWJNSlRwYTVSeXd4c3dSVkItRFBONnR4RVhfSGplQWVaWWhvS2pNRHlEYU1EWFVGNA?oc=5",
+          "source": "서울신문"
+        },
+        {
+          "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 확보 나선다",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrODI3bUFDcG00OEdJVUdPbnh5eE14YW1NQWRjbVRrVVdMUDVkc0c4SnZYeXBDUE5pMUNFZlVZVUh3SUJhaEd2MnR3UDZ3c2xNUjJ5bkd5R0lIN1Q1Wm9oNEpOR0QwdmNmbjhiLQ?oc=5",
+          "source": "센머니"
+        }
+      ],
+      "weight": 11
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-19",
+      "title": "[마켓인]매출 13배 주고 적자 회사 샀다…日르네사스 주가 8% 급락",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMWJhSXBRSlJxaTZZcFpaV0FjZ01vRldneGpfWENXbDR3Y0FnNXExc3RxRjN4WDlXSWgwSUhZNHVpb0o3enE5aDBPMXpua255Ym1ac2VEYkMxN0xSbWp3YXNKaVBfNkk4ZFhTWG9zTld6NWdBT1NvSG9TZm5QTjhfZQ?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-19T00:18:03.000Z",
+      "q": "인쇄회로기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "성탄절 선물 될까…코스닥 새내기 4곳 증시 데뷔 [주간 IPO]",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xdVJieGFqOUlkZm1MQk40S002UzFlQ1g4RWhfWVNUVFpZT192ZnpRZUU2d0h4endNS0FUMkU4UThLYTlFdXlCaENTam9MWGk0OFNpXw?oc=5",
+      "source": "이투데이",
+      "published": "2026-12-19T00:00:00.000Z",
+      "q": "IPO 공모주",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "레인보우로보틱스·한국피아이엠 등 로봇주 약세…새 주 향방은?",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yRmhJYktRSWJlaEFPZ2tCV0s2QTBheHdNQ29VMHp2NmJVbE44Qms4MDdIdTMtb3J5bDVFaXpQRHp3TlY5ZVpjeU1RUmhjY1lRSjlNM1N5WXBfMDFYTTlDM0pKRDRlLWNQ?oc=5",
+      "source": "CBC뉴스",
+      "published": "2026-12-18T23:50:19.000Z",
+      "q": "레인보우로보틱스",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "AI 신사업 역풍 맞은 대동, 1조 빚더미에 유증 철회·회생 직행",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14TXFSOTl0Ukh3cWp2LXdTSU9uZWFjRVl3akF5dmdNTF9yck5qVkVuV3pndDMzWDlRZ1lNOXpnQmx4LWxFcktnRGcxb2xpUE1zRlFTa3Q3V2F6Nk9qdTFTdE5BcmZKeXpmTTl5SkZQM0s?oc=5",
+      "source": "리드경제",
+      "published": "2026-12-18T23:36:00.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "보스턴다이내믹스, 아틀라스 공장 작업 속도 2배 높인다",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01MW9iblJBMlhpTlpUcFFvV2lpV2UtcFpMSnotMVhPT2hyeUtidnNQRUxMQXlYaUpPQWM1QzEwS0NIV0hEa3pRaXJTWmIzaEx6NG51XzBrWHZuNlA3cUVqUXlZSUhoMFlwVWNvSXlyanp0Mms?oc=5",
+      "source": "디지털투데이",
+      "published": "2026-12-18T23:18:55.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "로보틱스 프리미엄 사라진 현대차그룹… \"상반기 방어, 하반기 피지컬 AI 공략\"",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVZ3FNMm8yYS1lWXRhaFJ6aFhnejlRZi1kOWpXaTU4WXpwWUJGMzJaZmQ4ZFRMSnN2SHFvNnI2WEpmN2VvOGtLZzQ4eVZ0YW1RWmtOZkcxdXhKUQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-18T23:00:04.000Z",
+      "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "현대차그룹, 13조 ‘피지컬 AI 기지’ 구축 본궤도…모빌리티·로보틱스 고도화 속도 [biz-플러스]",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNdXdMNGFwbkZKbDA3elpnenU3WE5qSml5RWs5dC1kRDhlb1NhTU1jT0Y1NWx6Z011Sk5nVi0zYnkxaDNVOTlBXzVQbjNWMjRMVFHSAVNBVV95cUxOdFBpbW5Xa0xnVVBkeFFVV241dllFcGxiYWZWNTZJZVdYTFUxV1Y3dW54TDFjdTZZR3Y4SkRfNmlRYjhnNDRYUzRyZ09LR3hsSlNyWQ?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-18T23:00:00.000Z",
+      "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車저車]",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1NbFlPQXJOQjVjM2JVM3R1NjhlN0xwV2IxTS11amdrcW0zVGZCaXozVnZLellMMGg1SzFEcHR4Ym1CSG9zUzZvcG9RVGZsYTZubV9PY0R3?oc=5",
+      "source": "헤럴드경제",
+      "published": "2026-12-18T23:00:00.000Z",
+      "q": "로봇 액추에이터",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "KTL, 한국AI·로봇산업협회, 로봇 제품 인증체계 고도화 ‘맞손’",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UcHVFZnQ2N05YSlpZSzJzOWxoRXpGRjBpaVByOWdyVEV6SEFxTWJzdUtnSUk2bjhsMHZvX0pXbDQtaENWUXZURHNVTnQxYmtnMUQ4THQ5enVVdnFMQm9mblZoTkNOdUppUEdv?oc=5",
+      "source": "세계일보",
+      "published": "2026-12-18T23:00:00.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "전주공고–전기공사협회 전북도회 ‘피지컬 AI 인재 양성’ 손 잡는다",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14SjRRV09KV0lFaXk0NVlrdFV0UmxuUmk3bGEyM1pURmMwVWJKc1dPaW5NMHoxc1RVYTRaZnh4U0NsajBPYlp4U24wblNTRUNocTJOb05wQlA3Y3JmWDhuS1dMVWlKaHpMdXJoRER2eVVmMlhZ?oc=5",
+      "source": "글로벌뉴스통신GNA",
+      "published": "2026-12-18T22:33:44.000Z",
+      "q": "피지컬 AI",
+      "related": [
+        {
+          "title": "전주공고–한국전기공사협회 전북도회, ‘피지컬 AI 인재 양성’ 손잡는다!",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83VVJ5T0dCbW5nYmxpY3RVNUNNV3ZqdjRQWEZXRlpSdDMzTGJ1VW5JR2tjRUFzdHlJMGEwVVVQazBBbDJ3dThhQk1aWlB1Q3V2R0dWaUx6dkdKYUV1RXg2WXJtMnFBQQ?oc=5",
+          "source": "전북엔비전"
+        }
+      ],
+      "weight": 2
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "코스피 5000선도 불안한데 9200까지 간다고?…증권가가 내년 증시 주목하는 이유",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GT3dPYXBaU1REZU5kd0V1UEdCZ3ZDNUJMam5tTExoUXFyUTNheEU4WFl2a29nZVQ0T3p5SmVNQ3VrdHp5TFBIbTlrV3JiZ1dfVU5TRF9uOFh3R05XTG1xc2Z5YUROR2dYeDJobVRn?oc=5",
+      "source": "데일리25",
+      "published": "2026-12-18T22:30:00.000Z",
+      "q": "코스피 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "[AW 2027 프리뷰] 웰콘시스템즈, 고출력·초소형 서보 드라이브 선보인다",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bTZYRkswc2NxQ2Y1MUVPbzhVSXZ0OHlxWjQzRUVkQlI2X3pjXzNaQzlGVUs5VzZ0WDd3V0pnMW9BcEtrbVJJS2l2NlpnUnphNTE0ZDNfbkJ4R2N5N1V3?oc=5",
+      "source": "헬로티",
+      "published": "2026-12-18T22:30:00.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-19",
+      "title": "반도체기판주 약보합…코리아써키트 1%대 내림, 티엘비는 상승 전환",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BeEVDT2QtSy0xcHhGZFAwTmx5ajBYV1BDSW5IQkNQa2picnU5VTFlTjlTWFJXV0FMYkNwVmFMQXlXMU5SZHpWMzN3MXNGLWo4RXhwT3FxSFYyZmlkMVZ0RUV1T1pDMHhQ?oc=5",
+      "source": "CBC뉴스",
+      "published": "2026-12-18T22:20:00.000Z",
+      "q": "반도체 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "Bragg Gaming, Nasdaq 자진 상장폐지 앞두고 주가 요건 미달 통지",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lTFZ5ekRGNVQyWmVsWnJFa3U3WUpKZVktUFV1M0ZjdnJaSVRUNVFyUjYzNEpmcWFCODVCMGFEUnlHZFpjUTBSaHRZU21JTGVpOVNWTmF6QXhCckM0QW53Y0NfdzV5ak11bE9zUDZONlU?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "2026-12-18T22:05:00.000Z",
+      "q": "상장폐지 요건",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "레거시 에듀케이션, 상장 시장 이전…NYSE 아메리칸서 나스닥으로 옮긴다",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nTWs3RzVUUFlrM1pnSV9VajMtM3h3Wkd3ei04eHdMRUNXY3BhM29KdFN0aUxyeGpKeklBSFk1NUJENTRzcjBkbVRSa0x4cjJWUjRuQnctVjNSZ3lpUXYzSFNGZW1zc1Y0dzFwU2tXSVBSams?oc=5",
+      "source": "데이터투자",
+      "published": "2026-12-18T22:00:06.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "텔러미어 파머슈티컬스, 나스닥서 최소 주가 요건 미달 통지 수령",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2RXM4YXkwYkMxRjJzazdMYjhfOFU2ZzFPZVl3MWluZmtxa0lCcnNfN0JpSGt2WkZpaWk1c3dfcmtkZF9XMWtMZ0ZFZ0U0bXlPUlRMT2tqNU10VDREX2hueXoyM0pjZWthNzlILWxkd21UUUU?oc=5",
+      "source": "데이터투자",
+      "published": "2026-12-18T21:46:56.000Z",
+      "q": "상장폐지 요건",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "애커먼 파머슈티컬스, 알츠하이머 임상 2상 목표 달성 실패…나스닥 상장폐지 경고 수령",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYbHl3VlVQM0RLRWYtYTRXNmY1Qm9QUXdaX1g0XzRwdVJhOG5yclhkOU1xajVwM2lwRUoyUnVDUXBwXzkwemdISkUtMjlvMHlkTGNwOHAtZ1hRZ0ZHYkZRUmlxcjE4NzJtbFowSkNHcjA1WTQ?oc=5",
+      "source": "데이터투자",
+      "published": "2026-12-18T21:20:55.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "[증권 Pick] 이번주 상장·신상품 소식 모아보기",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90OEJEX1Q0eUMyMGtvN05NOG5iMnRUR3JDbTJodi10bEdmcGFNMDYtRlRjQ3oyczRKajRZNjk3NFhqSFRTUHVobDB5VnloMTBkRjg1a0ljY01OaUxKMG5jVjNMNGp2VlRDMFpr?oc=5",
+      "source": "라이센스뉴스",
+      "published": "2026-12-18T21:05:00.000Z",
+      "q": "코스피 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "인터엑스·데스틴파워·제논 등 4곳 상장⋯공모 일정 마무리 [IPO 돋보기]",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2VmFELTdhX2dQa3NQeExBTFNSQmNoYlhFVzllN3dkWF9ZYV84cGpBSVZZTG9aNXpWNzBWcG5iMGlLZzN6UV9iZg?oc=5",
+      "source": "아이뉴스24",
+      "published": "2026-12-18T21:00:00.000Z",
+      "q": "코스닥 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "\"로봇도 결국 에이전트 사회 일원… 공존 방식 고민해야\"",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TUGo3Qm9oR2dIVXBXR2pYTHhEUE9uX3o2Tmhzc0Y0elE4QzRkZDhERE5NZnJGeVU4akM3eXY1QnUtTjRNWmRnRGxXdklDOGJZV0ZRaVc1cHlnNlBWZl9MS2lyUjU?oc=5",
+      "source": "디지털데일리",
+      "published": "2026-12-18T21:00:00.000Z",
+      "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "4대 그룹 총수 빠지는 CES…국내외 CEO 누가 뛰나",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVTmR4MGFzQ1hHY0JESlpHeURWYWFfeXM5cE5XanJhOWZ6M3l6SHhYRVByX1NpMkNvRFZVN2ZsdzVZNllvX29UNFJZOU5uY1M5SHhGaUdLcjc3YXQxT2J2V0FZdF8zQlN5WDJ6aVZDeETSAXRBVV95cUxOVk50eV9MckpTU3JwaEtmNVZwd0J0enpHaVNPOW91WFl6alBxdW9UeDZTY1d2UURwVWhQdGxWZjBkOVhnc2JndXVGYmxXY2dOOWIzUmVTS0ZKSDJBcW5HeXhTN0JjczlUbl9IMjB1S3FmMU1uSA?oc=5",
+      "source": "IT조선",
+      "published": "2026-12-18T21:00:00.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-19",
+      "title": "선전에서 AI와 함께 15일 만에 만든 첫 하드웨어, 공기질 측정기 Piaf",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVVTFhaGM3Mk56NWFQcVNYeWk5MWZ3dmM1clVMalk5YnZPYkF6XzNkWEd1TEhURVVjUGl2RjBhWkd2UTA1WGxVY3BnRQ?oc=5",
+      "source": "GeekNews",
+      "published": "2026-12-18T17:44:27.000Z",
+      "q": "PCB 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "K뷰티 인디 브랜드 성장에 날개 단 비앤비코리아... 코스닥 상장 본격화",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nbi02a3NJcDNzcE45NHpXRUZ0STgtd1hTWFJkaF9EalBma3pnWEJ5cTI3eW5ZWFRqUlpjVEVDU3ZmRzhpOVM5cjRHUWs1WTJ0aWhXLUxESDRWZnJZWDJvV0VPQ2pHa25yeFZMMkpSSXM?oc=5",
+      "source": "시장경제신문",
+      "published": "2026-12-18T16:51:16.000Z",
+      "q": "상장예비심사",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "다비오 코스닥 상장 첫날 180% 급등…2만8000원 마감",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43dnk1S0R6V3BvVWU5emNuNGRpREs2bWcxaG5kcjhxVjJSWmlPZko3SDBGMkg3dDExQ3h1Y0lsaWJ0aHd4andLXzY4aw?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-18T16:33:00.000Z",
+      "q": "코스닥 상장",
+      "related": [
+        {
+          "title": "'공간정보 AI' 다비오, 코스닥 입성 첫날 공모가 대비 180% 급등(종합)",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45V2ZDTzVnMnJoWkJCeU9kMUVjUGxGY3IzaUN5aXBCQmcwUGdTRk5GbkptdUNJc19lRnYyOS1NNnB5cVIwb1I3VEpERzV0VF9Db3djT0s4UHpHNWNKTDI0dNIBeEFVX3lxTE1mckVPMXZuU2tXU1RHWVF3dkJmOGtBMEYwRWVMQ0JOT2lqQkg0RVBkUDlLNzA5Mjk5c0w3aGVrd1FiYWRGeGRuRTFvakR5QjRDYV84TEI1ZG55dklkSXhNX1dpeEdYYnBOcEhaVmd5NFd0cE1oVzhuaA?oc=5",
+          "source": "뉴시스"
+        },
+        {
+          "title": "다비오, 코스닥 입성 첫날 141% 급등",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00c2thRTRhN1RxQXJIbDN0clV6c25tTEs4NEV1TTFPSThIbzN4amsxc19oZVhhQmc1azRTSzZnM1lCSzBHWHlwRnJKN0psMlNFUV9XRl91ZkY4dmp1X040LXB4eGhvUkt1M1E?oc=5",
+          "source": "뉴스포스트"
+        },
+        {
+          "title": "다비오, 코스닥 상장 첫날 장 초반 70%대 급등",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NaVpyYWpVYWc4WUljSWlMOG9LeFA3d3A3Wmx1SnJhTGRUOFdqUkhwcjdvNm9idlJNbW9LYnZMTl9raEczUHRGZ1R5emJiSUVnTkE4aGw1M3JHdw?oc=5",
+          "source": "한국경제"
+        }
+      ],
+      "weight": 4
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "코스피 0.06% 하락 5,150…현대차 3.8% 상승·레인보우로보틱스 3.6% 하락",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UV2lWMmZWWHl4WHNRbmZNbEZ4dzM4MjU2LXNGbkw4T0h4RjBzVkRzams1N1pydUVqVUxST1hjaWxxQjBUWEpSMTRVb2UwcWhXeFJiUGtwRnFybUJfcDNzWGtDcDFuMHNT?oc=5",
+      "source": "CBC뉴스",
+      "published": "2026-12-18T15:38:30.000Z",
+      "q": "레인보우로보틱스",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-19",
+      "title": "작품 속 사건의 원인을 되짚는 슬롯 머신 2022 무료 해석",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zenpSSnJRZVBjTDlNZkQxVUVGMHZOamFqcGhQTW52ZHNlRElqOXdmQjFlcFVfYTZZUkdZbjlpV2Q5X0loaE9ZQnNrNlh3anF2WWFkcExrMlU?oc=5",
+      "source": "belpostel.com",
+      "published": "2026-12-18T15:34:01.000Z",
+      "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "아마존, 홈로봇 스프라우트 수백 대 출시·가격 5만 달러",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbjVPQjRCN2dSSFMzbVAxd29Ua3dGVjhZOFFWdlFDMnAyUGxvbm01Vm5wTUNVSDY3NjJVR2NLSEszTW43R2FDZ2JTRm1vMnlJSkVwcjB5dnVmb2R2RGlXcVppOWZqeTlvSTBxOHktMVV0UExVV1dpMUstNWNqbEdRX25mMEV6QQ?oc=5",
+      "source": "데일리바이트",
+      "published": "2026-12-18T15:26:05.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-19",
+      "title": "로보컵 아시아퍼시픽 국제 초청대회 中 창사서 개막…12개 팀 경쟁",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PNTVsazY0T2dFc2ZlM2piLVZQRDNuUnU4SnJ0bkJJMFdvM0xGTFBvNDJETWkzbXQ1dFl3OUZzU2txLWw1X3V4cEZoR2JMbVJ0dWFMYzNZcVF4WklCNC1KNWQ1T2U1RGwySWYwVm5n0gFyQVVfeXFMUEZHTlZQZlp5UWNQM3NLWVcxT2Z1N1JTeTFjdUJESlJtY0s5UVF2QmIzMU10Vm9FY0daTWZjWTloODBXTkpfd1pjTFFoT09tU2QzUkdOLVVGanpGZ3MxNzcyQUFCOUhfbV9kUExjMnNVUm1B?oc=5",
+      "source": "뉴스아이이에스",
+      "published": "2026-12-18T15:18:04.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
     {
       "topic": "physical",
       "date": "2026-12-19",
@@ -37,6 +410,17 @@
     {
       "topic": "listing",
       "date": "2026-12-18",
+      "title": "[위기해부] 한국 농기계산업의 대부 대동 법정관리 신청 충격...원인은?",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WQ3g2V19iVk05VDh0VVp3NmFkVDZqaFNjSTdTWmlzaU44YlF1MFZnRjZWd00wY1RNbTRHZk05WkQ3cDB0OV91TWc5bWpXN1haMXdPSGFnbTl6MjN3TjdRYTJ1VTBHYVdqVmc?oc=5",
+      "source": "https://www.moneystorm.kr/",
+      "published": "2026-12-18T14:38:03.000Z",
+      "q": "자회사 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
       "title": "IC줌 그룹, 2026 회계연도 순손실 1179만 달러로 적자 전환…탈연결 자회사 채권 대손 반영",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvN2IzYzFNZnVGYkJnbGRlcWxBY0I3eUdCT1VCMklNNUpFT29uVmpZMEprd2hRczk2NktWQlhwZHZ4Q21QLTBoeFgtcGpPVVA1N0JPVXR4RVlqM2VJRVd4c1RYZHJsZW90WWJ6M3RqWFd6bzg?oc=5",
       "source": "데이터투자",
@@ -61,6 +445,17 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "사이토소벤츠, 나스닥서 상장 유지 요건 회복 서면 통지 수령",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lQmZMSHlReGxWOEFJd3hlTldZam55SC1idGpHUXpuMWxVZnJRY2g0YW41QmFnRGo1LVpIaHkxVjRxUGpINGdkWnk3MHowdmM0OUl0NmdsOXQtZkROalNWeXhkM3llNEFJZ2gzNnVpVTBIQ2s?oc=5",
+      "source": "데이터투자",
+      "published": "2026-12-18T13:54:16.000Z",
+      "q": "상장폐지 요건",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "pcb",
@@ -273,6 +668,17 @@
       "weight": 3
     },
     {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "iPhone 18 디자인 변경으로 놀라움을 선사할 예정입니다! 유출된 목업 이미지에서 재설계된 후면 카메라가 공개되었습니다.",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN1RLeE1INWpqVFlLS0lqZGVENjdHUVlpMDl2X3hJR01tNUxtOU83a0VGLU1VbWxjcGIxNFRZWEhOSTAtOExiOTNqcEdjTm52N2JBY0RhTlhHSzlhMVRDYmVtUVdzUUpZVXlkeHBYdnltcDl0MkRpSk4yZE9YSkdTcHVPN3JIWHZUUHJyM0lXVWtSRmVHVnVVc21wbGNjTzFtYjNpQ2JhcXluaGZLLXFueFFpVW96eHlPeTNsV2RZRUc2RllZWFlOSkI4Mk52ZjQ?oc=5",
+      "source": "Letem světem Applem",
+      "published": "2026-12-18T11:02:00.000Z",
+      "q": "유리기판",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-18",
       "title": "[분석] 양산 임박…삼성전기·엔비디아, 세종 신공장 점검·루빈 기판 가동",
@@ -304,6 +710,17 @@
         }
       ],
       "weight": 3
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "DI동일, 로봇 계열사 디아이로보틱스 지분 90%로 확대",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTkdrQjRKRFpwemo4d242YzE0OUJYcjdfUVhFeUxDeGRKZ09mUWcwSHJPU2tSRUhLeUhMcWEyNWpLME11S3h5dWhVOXZ4RVcyamtwNjlCRnNMMGhtdHpzVEFnSHVGX0l0YWI1ZG1BWFQ2Mk9VcHJLbTFHTTNQUVZjNmxIUk5BRlRZREZJVWoyM1FkYnJrMVE?oc=5",
+      "source": "데일리바이트",
+      "published": "2026-12-18T10:38:18.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "pcb",
@@ -355,6 +772,28 @@
       "weight": 3
     },
     {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "주간 코스닥 외국인 순매수 1위 심텍…바이오·반도체 소재 엇갈린 수급",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9TZVBEbDYyOVc3OUZBbzRnN1RGTzQ1TmV0R1ZPZDBqQmxwd3JfTkp3aUlrLVM4ZmEyWlhwWVE3RW90d3p0MWYwalpaX1RiaFlXM3JYTXM2ZThpQ1IxYXVKYi0xZ3k?oc=5",
+      "source": "Dosya Haber",
+      "published": "2026-12-18T10:08:00.000Z",
+      "q": "반도체 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "세계 동박적층판 시장 동향, 연평균 성장률 4.6%로 확대 지속 2026-2032｜QYResearch",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04anBTdHFZTHg4Zmx3dFp3UmRGaWJDdUZpdmt6bG9GVmRnRVZ1NFlFdEZJUzBCSjdXSGJVNDFKdERZRXphOXBXSk5IMkE1bG56U1hlUDdtbjdZQWVic1ZB?oc=5",
+      "source": "note",
+      "published": "2026-12-18T10:00:00.000Z",
+      "q": "동박적층판 CCL",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "현대모비스, 램프 분할 예정대로…반대주식 1.6조원 사들인후 소각",
@@ -396,6 +835,17 @@
     {
       "topic": "pcb",
       "date": "2026-12-18",
+      "title": "[주식브리핑] 블루 쓰나미 쇼크 이겨낼까? 월요일 증시 향방 가를 3대 변수",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sbmZJWEdmSWdzY1Bjd1UzRTg1UlpBQWZvbk16d2NQZFZfMWZzSWpWRGktQVA0b0w1M0I0MFNreHpQUUIzeTZVY1NnVldEWDRVVVdjS0NyZ2tPTnkxMVRzTVNOUQ?oc=5",
+      "source": "CBC뉴스",
+      "published": "2026-12-18T09:43:57.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-18",
       "title": "삼성전기·엔비디아, 세종 신공장 현장 점검…차세대 GPU 기판 공급 시동",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oVHV0cDRocm5sbmxsR05abHRJYS1DWDFKX3BFUU8ySUJqc0dDeGVqOXNEcXZVcUV1ZGdBOUtoTTIyR2tuZEI3QUtqS3M1T3FNRU5nc2tn?oc=5",
       "source": "매일경제",
@@ -403,6 +853,49 @@
       "q": "반도체 기판 증설",
       "related": [],
       "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "2040년 인간형 로봇(휴머노이드) 일상화 시대 대비, 미래선점기술 확보 방향 제시",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBYa3dmVWxXZXpFY0dyR0FIcVB3WmNrUllfWlBvWXBqVjBmanE0ZXV0T0F0YlNmTnI2WEI2ejYyR0E1d2FfS3Z1NlozMWVpc3lIVDFDQ0RtY3RwWGU3VDkxZUF5dFBvTXVNY1lJRnU5NGpURVVWcU9yXy1wbw?oc=5",
+      "source": "서울Pn",
+      "published": "2026-12-18T09:32:03.000Z",
+      "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "주식회사원, 원스토어 100% 자회사 편입…장현국 대표직 겸임",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02dkFVSDlaeF9aODFzTzViRl9DNHFpY2xEMzk2YXVmQ3QySjNnUmpBY1U5Ylp3ejdPU2tBcENPNC1Zc0pRdEZIeWtBOW9UOEkxR3hsUFZtbE9ubXFIb05wOFM2bFU?oc=5",
+      "source": "매일일보",
+      "published": "2026-12-18T09:31:16.000Z",
+      "q": "자회사 상장",
+      "related": [
+        {
+          "title": "주식회사원, 원스토어 100% 자회사 편입…장현국 양사 대표 맡아",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85V2tRTVpXMHZaU0JjUldFTHROMXFVcFJEcXd3NkpOYXJ0UVdWVllTejJtVXVXN3ZTTUpKb3BWOXNwTmdMNkxsRy1zQkdZQ3F4aTJNYXUyNk5rcE90b0EtbkpBLWQxNU1XbnBRZGN3?oc=5",
+          "source": "이지경제"
+        },
+        {
+          "title": "원스토어, 주식회사원 100% 자회사 됐다…장현국 대표 겸임",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVl9WQkZsV3U4dU0tR3ZOLTNXbGtrOWZMT3B4ei1abS1ZXzQ3VWt0dkRPdmxKQXExUWR5Q1RQSlZEVjJ3bE5zRjBJZWdnU1k0Y3V1akMzV29uU0s4X2N6bmhRQWFFSm1uNVN1Tmh3OGhXT0J0MUdOdVdQbU8zNVNNXw?oc=5",
+          "source": "이데일리"
+        },
+        {
+          "title": "주식회사원, 원스토어 100% 자회사 편입 완료…장현국 대표 겸직",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE85ajluZ1ZzbG9ZV3B4X1JycUpWMTdqbXVaTFQ4NGZOUko4YXF6S01ZQ0hoUXF5QlpIdHpIcDdWSTVXd0dSUzR3bEh0aW0tQzRLSk8zSldjajUzYXp2dUxORnhmaUlCcGRKZkFGbnhGbmJLSGs?oc=5",
+          "source": "디지털투데이"
+        },
+        {
+          "title": "주식회사 원, 원스토어 100% 자회사로 편입",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GNjdmckdoYkJVSFVxMG03UVhFSWpSOXM1Qm5LS2dMckpvTzFRT2dWclZxUXZ3anZ3QV9DNWp2ODFwb2J3Q25USjI0MWpKRVZXdHRYNmpvbWhlam_SAWBBVV95cUxNd1JidWI3amtGejIwZkNtT29uY3NvaEdZZlVZY1FoSXpWUzhCOHpZQ0IyVEd0X3JZVmdINW9Ua29BQW9KWjZhVUtTTnd3X2NtS0lvR1k1cDdFeHVpOUhaeDM?oc=5",
+          "source": "연합뉴스"
+        }
+      ],
+      "weight": 6
     },
     {
       "topic": "listing",
@@ -603,6 +1096,23 @@
       "weight": 1
     },
     {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "삼성전기, 엔비디아 ‘루빈’ 기판 내년 양산…샘플 투입식 개최",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Qc19aU0lJaEVOc282VHRyX3RGSnl5ekk1UVBqeUJjNlF0Z2h4R2JzWmhRM3FILVF1LTJGZDdVZHlab0FBNFpzUHlFamI2LVVJY3p2RmxnbU55OFRHeUNZVkNOY0pEUV9pcGlYWnpJaF94d1U?oc=5",
+      "source": "마켓인",
+      "published": "2026-12-18T09:03:02.000Z",
+      "q": "반도체 기판 증설",
+      "related": [
+        {
+          "title": "삼성전기, 엔비디아 '루빈' 기판 내년 양산…추가 증설…-증권플러스",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4Y1d1RXExajFpZ3VmTGg5QTNoNHhJdzV6ZW0yR2FxN2FoRWtwYmxlX3VMVktfM2NiajBxVHFpdm5BRkJ6VkNjck9SSE9lbUxWemtaaWZDWQ?oc=5",
+          "source": "증권플러스"
+        }
+      ],
+      "weight": 2
+    },
+    {
       "topic": "physical",
       "date": "2026-12-18",
       "title": "딥엑스, CES 2027서 AWS·에릭슨·가와사키와 피지컬 AI 미래 논의",
@@ -682,6 +1192,17 @@
       "source": "Vietnam.vn",
       "published": "2026-12-18T08:50:51.000Z",
       "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "진원생명과학, 상폐 결정 효력정지 가처분 신청",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVkhHU1hxYTJqZlo2RWttbWVYUzY1aG9Hb3pIN2RqTjl1OVQ0aTc1czNPU1RQRW9lTlhxUkpJRGhLYmhEV09WZGZIQUpVa3hoUTN1SWo1cFM1aGVxeGt0MTRvYjVCaGdtNUQ0TVpaUDBfMXc1eThjR1hhRDJJTE9UU2tteFk?oc=5",
+      "source": "팜이데일리",
+      "published": "2026-12-18T08:47:36.000Z",
+      "q": "상장 철회",
       "related": [],
       "weight": 1
     },
@@ -785,6 +1306,17 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "현대차 10조 쏟아붓는 '미래 승부처' 어디길래…'파격 전망'",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zWkFaa2NoekJ1bm5OXzRhU2NJY1FlVUdRODBCQkl2WkV2WndVb1RTdS1Qb3FIdlZ4Z0xqNndyZmFMQ3pKb3dPMU5COFBmN2dfU3ItTTFObjgtUQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-18T08:29:23.000Z",
+      "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "데스틴파워, 코스닥 신규 상장…22일 거래 개시",
@@ -811,6 +1343,17 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "이선정 CJ올리브영 대표, 매출 6조 앞두고도 영업이익 비공개",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UUzRwU25NUmhMOEZqMGtMeG1ram52aFljaE9qN2Jrb1YxRC15dWotdzNDYVF1eXhOeUVHWDc2N1dKSjZFM2dId0JqZVJmMUFjT1hNZkVrMUprNG1GdF9PdHFjZ0VRSDTSAWtBVV95cUxOb2ZnY2twRW5Ib3lDYkhCcm1WQktqbERfNV8zTU5qV3JQUHdjQWZCekhycFRYbHJWLW82dHJENHhWcUFDdEpPWGNYUjNfTUpaUWMtbDA3RUVvU2hlOGxTY1pZTVVpclJDYUJFaw?oc=5",
+      "source": "CEO저널",
+      "published": "2026-12-18T08:25:00.000Z",
+      "q": "중복상장",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "physical",
@@ -858,6 +1401,17 @@
       "source": "Benzinga",
       "published": "2026-12-18T08:21:45.000Z",
       "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "경북도 투자 13조 육박…협약 넘어 착공·준공 본궤도",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBLZ2tLd0Rfa09xanpiOFJEZVFvakNIWHJTenVRUGpZd0dJLUF4NldOaHZXcUFMOWNIbTNzOE16ZmJPaHRIM2liWEJQMFZHNy1MVU9B?oc=5",
+      "source": "경제타임스",
+      "published": "2026-12-18T08:20:28.000Z",
+      "q": "로봇 자동화 공장",
       "related": [],
       "weight": 1
     },
@@ -951,6 +1505,17 @@
       "source": "한국M&A경제신문",
       "published": "2026-12-18T08:13:09.000Z",
       "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "[추후보도] 엘디카본 황용경 대표 횡령·국고보조금 유용·문서위조 혐의, 경찰 ‘혐의없음’ 불송치 종결",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VSUZoMTRNdTJBRm9hTXN0UUlNa2ltRnRRTmpyd1dwWE9qLWJtRWl2QnNEUTFzTTM3VDd1UTM2MW1yeUVFX28yLWdScTY1eGJHc0cyY0tjMldSLWNGYlhpSXI4RjY3QdIBakFVX3lxTE44M3FvYjh6cjFZSU9uOXF3OUUyZk5sN2oyeEJpZnlfTzJ6MkZxSTF1TXVOWjAycnp2Y0F4aTdjdTRPbDNfQlJtOU90OTdRbmpOS05OUzhwUmFYN1N5b2VJWUtMSHFfOTJ2M2c?oc=5",
+      "source": "NBN미디어",
+      "published": "2026-12-18T08:10:25.000Z",
+      "q": "우회상장",
       "related": [],
       "weight": 1
     },
@@ -1210,6 +1775,28 @@
       "source": "헬로티",
       "published": "2026-12-18T07:31:28.000Z",
       "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "개인, 이란 전쟁 후 코스피서 17.8조 순매수…반도체 사랑 지속",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hTWNOMDR0dTI1VnhOVnRoZ0p5dVZ6aW5OYjhhODJVN0NGOVo2cDhNZDdjbmhxLTRTR0k4X3Zua0RabGY5dEN0Y1hCV2VBdHluenc?oc=5",
+      "source": "매일경제 마켓",
+      "published": "2026-12-18T07:30:56.000Z",
+      "q": "코스피 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "[stock-in] 에코글로우, 자본잠식·부채 6853% 기업에 30억 베팅…적절성 논란",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6cFo5ajRqUWF5amxSVVctUnppaVk3MHU3cVFvcWhCa0hpQ3dieWRjaVN6azRmUUpPZ2xEVnpHS19pTUx6SWVUWXRyM09CRzFOeDR1QnQwUE9aN1dWZVAzX05sanBFSm1RMDN2dU1JZ9IBc0FVX3lxTE1ObENkSzFTVmFoZFI0ZWZhR0NYTVhrc0JHWGs1QmVfOHI1ckJtR181bElLYTd4THBwQlBDVkQ4ZEY2bTNrYy10ZnkxZnJKYU9QWE54RUFOTG5QS2x4bHQtWk0zSmxLQnJ1SDBjZEVoMHZrRmc?oc=5",
+      "source": "데일리한국",
+      "published": "2026-12-18T07:30:19.000Z",
+      "q": "로봇 자동화 공장",
       "related": [],
       "weight": 1
     },
@@ -1486,6 +2073,17 @@
       "source": "자본시장뉴스",
       "published": "2026-12-18T07:00:00.000Z",
       "q": "우회상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "업비트, 시빅(CVC) 코인 상장 폐지",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EdUVjcTBFdzYzTkhCUWF1OG9vZDNpdnM3VmRXaG5kZWpkOEJodFdrU3J5MnlDTjN4a0cwd1pOWDB2TF9HT2h3Y1N0cjZLTHMw?oc=5",
+      "source": "이코노미블록",
+      "published": "2026-12-18T07:00:00.000Z",
+      "q": "상장 철회",
       "related": [],
       "weight": 1
     },
@@ -1825,6 +2423,17 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "[주간 IPO 동향] 비앤비코리아 外 2곳…제이앤티지, 몸값 낮춰 상장 재도전",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKRnRRcENFOE5fUmJadzNRN0M5amlFWko2VG1tR0RiTm9PMk9QZW5QTHA4aldZdTZZenlVNXdVMUd0ODBpX1dab0N1NWt5OXJhSm0tdnh5alQ2OTJOdXRKSXpiMmgzNk12UG440gFvQVVfeXFMTlE3SUVpZjA2VE9vbnlnWkt3MHFMTDFNSjZfaXd0ZlFNQmJ4a0JsWklTckpMUjNYTTRqTXZYZ1dFNEp5S2MtZVNmRVVoZjV3Yk16SlRHMi0xV1h5YUFLek9PaVBNZmJ1SVNUZW1sNi1J?oc=5",
+      "source": "데일리인베스트",
+      "published": "2026-12-18T06:33:19.000Z",
+      "q": "상장예비심사",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-18",
       "title": "\"단순 반복은 이제 끝\"…실수도 스스로 수습하는 현대차 ‘아틀라스’",
@@ -1888,6 +2497,17 @@
         }
       ],
       "weight": 10
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "화우, 이수페타시스 제이오 인수 무산 소송 1심 승소",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iWVRHbmRUVFpmVDhiYXNvM29JVldDNW9SXzBJYzItZkQ1Mk9ZR3hoTlYtaURkTjRfMVl3dEVKTm1WVS1iNnVnX3haVEZ2RXhuVlFMZmZkOVJGdDg3amtxZUNhWHB5QWE3STh5S1ZtOVDSAXRBVV95cUxPVjlaeDJ6TDFOOWlEd2FNdmw3ek9wcUQ0VVFVMXY5aldXYmNyT2w1QjdYaDdrQ3ptakh3anZ3VXJqNkFqb3JlNGNkTmFYSHNNVjhmNldEUS1WUUZPLWpMQ18zbW5zQjJyM0ZUZXpScVFKeWxYTg?oc=5",
+      "source": "주간한국",
+      "published": "2026-12-18T06:30:16.000Z",
+      "q": "이수페타시스",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "pcb",
@@ -2101,6 +2721,17 @@
     {
       "topic": "physical",
       "date": "2026-12-18",
+      "title": "LionsBot, 청소 로봇 제품군 확대 위해 US$8,440만 확보",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc1djSFh6RHR0WGZVVUQtWEhjTDJrc3ltRWx5WEphQ3kwMFBodW1QQU5uRV9mTVNLbGZ3eHpYUWdRRGNTbTFmSkNxX09fZ3hBLWJKc1l3UGNPVTU4emJ4cFFqbG16YjI1bUtTVHRXVVFCazFzbEw0dHRSZ3NIYXJQdms1M19KbnhzTTl1VFNidHdTaXlIckcxaw?oc=5",
+      "source": "Securities.io",
+      "published": "2026-12-18T06:00:06.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
       "title": "LG전자·서울대, 피지컬AI 공동연구센터 구축…중장기 산학협력 확대",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBldjlMVGI0bEJuWG5Wd1FLV1Yxa21FRWFuRUpFc2diOEhQZHNjZ3QzWWpDNWxkZms1V19iWnM3Y0ZYTGpnYWc0enJnY0VMTXNQTGI0V3JYbEF2NHZXUEIyRndPR1NlUmxzSkdKNg?oc=5",
       "source": "IT비즈뉴스",
@@ -2145,6 +2776,17 @@
     {
       "topic": "physical",
       "date": "2026-12-18",
+      "title": "딥엑스, CES에서 피지컬 AI 리더들과 토론회 연다",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6RG1qeERwWHRZaGcydEJpYnFabFZHNVd6SUV4MVM2bjdwSHVTZ1RTa1VKWENZMzF5U3ltSzNZM2JLTmlRX2tEb1lzU05kZ25BTWN0Sktn?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-18T05:57:32.000Z",
+      "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
       "title": "DB증권, 피지컬 AI 시대 주도주 짚는다…19일 투자 세미나",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mc2xSX1lqb2hlanJUOFJpOGNjVThkdy1KalZENFdNdmxjWWV5aWI5aVpQMGtQN2t3NDlZeE9qc0x2SFZjbEVYU0hLRXhBNFJGc0tpcnFIZ3pRSHNpNVd2ZA?oc=5",
       "source": "메트로신문",
@@ -2158,6 +2800,28 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "\"고객님들은 어떤 것들을 이루셨나요?\"…7호선 퇴근길 승객 울린 39초 방송 [따뜻했슈]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81Ym1YZkU5T200T1hoWEIwcnhaNFByRy1TLUtsOTdlMy0xa1ZqWmNhSDZVQU5WTVRHc2lPaFFCYks5UzRUX1FFSGdKUlVpUlJoOHNneXpUWFJsUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-18T05:54:44.000Z",
+      "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "美 반도체 랠리 못 따라가는 코스피…오늘밤 역대 최대 옵션만기 [오후시황]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE83YWN5MHJxc3BZYzRRX2d6ZTFLZkUweFB5ZFZpcVh3Wjl6b2lnYTgxcTZqcHFOaFpPa29kZ0ZOYmVoUDBNQ1lGbjI0eXBhTFZOal9sUW5lSWJFZw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-18T05:44:34.000Z",
+      "q": "코스피 상장",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "physical",
@@ -2206,11 +2870,50 @@
     {
       "topic": "pcb",
       "date": "2026-12-18",
+      "title": "식각·증착 밸류체인 연쇄 점화... 고부가 기판·재료주 추격 매수 가능할까",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xQkc1eHh1MGFZRmxlcDVRdGZFRzRNNm1admNlMDV4ZU5rTkNuak1jaFZNQjhPOS1Xc2hsLWZIVVRxUjdDMjZEX2tjTWpnNGJ4ak1jYU8tZy1ldEN5WVUyMC1vQlJZMHNIR2t1UWUzNm9lRkXSAXdBVV95cUxNRXRySkM3U1RhWHhQZ2pTR3JwS1dnVnUyT3hBdHExMjI3M0VMOXQ2LXRrQUlNQ0lqeTluSHFITWhGUlNPODZ6YjRZWDNpeXh3NnJocHdJV1pJVWRqTGMwMmxsVVZ0Q2FLSTQ0RTVib1U5VTZEYWpFUQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-18T05:34:54.000Z",
+      "q": "반도체 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "대동, 회생절차 개시 및 ARS 신청···유상증자 철회하고 M&A 검토",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FWmRJTGJYNFJmcjlJeWJrR2h2Q2traGhzekFDelg3QXItMDlwbHphZkUxcERJeENaS2tpd3ExclJHeVlXTGdrdVpFa2hROG9Xd2xTRS03RnR0ajZoY2VtUkZHX3pMMlY0WEE?oc=5",
+      "source": "서울파이낸스",
+      "published": "2026-12-18T05:30:07.000Z",
+      "q": "상장 철회",
+      "related": [
+        {
+          "title": "농기계 1위 대동, 회생절차 개시 신청…563억 유상증자 철회",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10cnFXcXZFVlNqVHI2OGVaeHphbWtHQWFaeGpvRDlhazE4T0VHX05xX09CM0VVa0pMM0ViSkp1UWh5REJRQlpSN0dMY3BvZnU5Wm5LSVhYTUJiSzFr?oc=5",
+          "source": "뉴스1"
+        }
+      ],
+      "weight": 2
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-18",
       "title": "LG이노텍, 반도체 기판 사업 본격 육성…ABF 기판 매출 4년 새 20배 성장 전망",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9BZDZjUEVsM1JhR0xSV0dKMndwM2xKVnJVOFZMNE9JLTI0V1Y2d2NkUjktUUJEWlBzUU1QaDVTZkRGMWkxT2Q2M3l2UktRLXlFRjlyTVBJRllQWTg2ZjV1VEtNaUVpcVYzODlxTnhXV21yR2vSAXdBVV95cUxQWFhFdkJzVjlqNG14Z1plTXU1Q2duLTk2RDVoZVpDenotSGxpWFI2MVNNbmg1dUtLWUFYbHNnYnlpajh1ZkRPZ0pWRHg4dDVtQXE1eEw4ejE2YXBRblB5SzYwektGQzF2SnVMMzhvNkpDVFhrT2F4MA?oc=5",
       "source": "스트레이트뉴스",
       "published": "2026-12-18T05:29:40.000Z",
       "q": "FC-BGA",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "진원생명과학, 상장폐지 결정…소액주주 10만명 넘어",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94Tlg1enQ2eXZETDhhZkxNZjEwXy1pNnhnN3JDbDk2aUlNX3BXaTR1UTNrU3R0dy1lOU00Sk5NTDNkTjBJQXd6VnNoaEwzakZGVzYtMGRHQUFRQ3JFNjdpR3Y1UjNnemPSAWtBVV95cUxQRFpDZEdfSV9CREhVQThTMER3OXFJZHREN3J3aENNVW50cTBoSXZPYUN6dEhqemhEYlQ2X0pjYmpZZmNMWFAwb3NhQ2Y0LUZRRkJWay1oRmFvMkVQUUxHWDcteW5PNUJnb1lXNA?oc=5",
+      "source": "CEO저널",
+      "published": "2026-12-18T05:26:19.000Z",
+      "q": "상장 철회",
       "related": [],
       "weight": 1
     },
@@ -2370,6 +3073,17 @@
       "weight": 2
     },
     {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "정지선 체제 지배구조 마무리…현대지에프홀딩스, 현대홈쇼핑지주 흡수합병",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNUtzZ2E2akFkRFJzbTRiVkFVU3FraHN3Q1lsSnlBUTYtLV81enQ2eG5yeWx0emp2SERfX0dLSHVHT3g1WkU0WVZFeDRoRy1zVVMxbXRBRXFkZ19ZZUt0dlBqckc0WVktRDVLaEZKVdIBc0FVX3lxTE1kV0NXN3JyTVRkZWdwZFQxTFNvaW93M3h0el93eVVfNmROSGZ6dURDcE1pTFlScnQ0YXNkcjlUSnF5OUdMWDFNcFVUdUZJb0dYS3hFMkVZTlNORGlrZ1VHSHRyZzZRRG1UQkliU016cG8yTWc?oc=5",
+      "source": "뉴스웍스",
+      "published": "2026-12-18T05:02:44.000Z",
+      "q": "자회사 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-18",
       "title": "[특징주] 대덕전자, 장중 8만5300원 기록하며 약보합세",
@@ -2383,11 +3097,33 @@
     {
       "topic": "physical",
       "date": "2026-12-18",
+      "title": "[2026 수첩을 덮으며] 이해진·젠슨황의 악수...플랫폼 업계, 새로운 성장 공식 찾았다",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Uam9iRXJMbUk4VzFkSC0tRS1PRzgySlZ0NTFhN2d3bi1kUm8zWW5HRUtwbE8zblZFQTMzN0hmd29yX2FpcDdWZ2JzaS1BbXZOTVlVZzV0ZjlHQU45bW9mTVg0aGd6Z9IBakFVX3lxTE1TeFpnYzlIQldBTzlXYzJiQjZwal9iNjZkb3g0bUx5eEtTWWQybjhoRFh1b2JqOEZrUFJOM04wa0FmOXpCWGFfZjRkODU5c2Y2SmpTenpjQml0QkZWTnY0REQwcDRDWWRVNnc?oc=5",
+      "source": "테크M",
+      "published": "2026-12-18T05:00:00.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
       "title": "딥엑스, ‘CES 2027’서 글로벌 기업들과 피지컬 AI 상용화 논의",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BaGpEVDJ6RHdfLXRENjZXblAtVWp4eUQ3TzRpNXpjNXZyVEFCM19mVFctTHU1dUtFT1FuTXVlOEhvaXRaUVE?oc=5",
       "source": "beSUCCESS",
       "published": "2026-12-18T04:56:32.000Z",
       "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "익산시, 5천억원 규모 '자율항공로봇' 국가클러스터 추진",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qQ3RFbFRUQm11dnl2U0xodVllMDhXdEVZY3NFMkxXS2NvMzVadzZSUjFEMVF5dS0wVXZoSzRTNUU0TEVubldjQ1pQaVprUEJWbWtkbVZ2YjRuVVXSAWBBVV95cUxOUnUtVFJ5X0ZVQU9oUjBfYVFjWnc1Y1BWa2hkSTh1cTBKUU5zQW5Wd2dBS0k5RFhYTy1nSE5JaFhPcEp5UUpWOGNaZ1dEZHN4SmRVWFMyR1h2b1lMaVM4WVg?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-18T04:55:44.000Z",
+      "q": "로봇 투자 유치",
       "related": [],
       "weight": 1
     },
@@ -2427,6 +3163,17 @@
       "source": "엠투데이",
       "published": "2026-12-18T04:50:19.000Z",
       "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "농기계 1위 대동, 회생 신청…연체 없이 ‘선제적 ARS’ 택했다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMM0RlLVBnRmVHSUxQN09nLUVyVDhQRmRsa0ZTOHUwZGVmazc1eUpxYzFBN3J0SDFPcHdCcnVfbmFxZEE3TEdVQ0d0SmZBM01LeGkxdUc1VmtkdEUtTXJuZjM1OVU?oc=5",
+      "source": "서울경제TV",
+      "published": "2026-12-18T04:48:11.000Z",
+      "q": "상장 철회",
       "related": [],
       "weight": 1
     },
@@ -2488,6 +3235,17 @@
     {
       "topic": "listing",
       "date": "2026-12-18",
+      "title": "코스피 자사주 매입 102조 원, 소각 94조 원...주주환원 대폭 확대",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ETzR1TmxvcDFwcUpaa1d1alRqNDRha2I2aHNvaW9QQm1kVHB5MTQyOUJJekpMamZ1OVh5ZERhT2paendj?oc=5",
+      "source": "일등방송",
+      "published": "2026-12-18T04:42:00.000Z",
+      "q": "코스피 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
       "title": "현대지에프홀딩스, 내년 2월 현대홈쇼핑지주 흡수합병 완료…단일 지주체제 완성·주주환원 강화",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwcEFaVmRtQlQwQ015S0J2U2cxYlY0Zl9zYWtCZ2U1S1ZvNy1hWmJ5b2loVWdfeDNCMEdaV2dZRk5jaWdQaHd2NGZacEQ5eENja213Ny1wV0R5N2o4a3NiT0xXY9IBbEFVX3lxTE91Qm12V3VhUDhXMmtLdFVuT0Fhd29kTzBaWkl1Nll3NFk0N293QnZJWVhoMmk1M2ZVcXNsMHdWQTE1NzcxS3J1ZTlMdWZkUnNpZFFGM2hxaFdRU1Jnb3dJcmhBa0lEYndwYzRTbg?oc=5",
       "source": "소셜밸류",
@@ -2499,11 +3257,33 @@
     {
       "topic": "physical",
       "date": "2026-12-18",
+      "title": "1차관, “일관되고 지속적인 소부장 정책 추진”",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zZk5UZnlDUmtzQlYzUmQ3c3RmVXJOYWdfOFVBOVlBUzQ0LVEycEx3RVdFbWMzQVc4V2dJaEZ5dVVJb2R1VEZYcTNVMTh5bkh5ZW5BY3Rybk5xNDRwNXNWY3FPcG5HdzlleS1BeXlvWk93ZHY0eDBGRVBBSQ?oc=5",
+      "source": "서울Pn",
+      "published": "2026-12-18T04:39:37.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
       "title": "우리금융캐피탈, 두산로보틱스와 맞손⋯‘로봇 금융’ 시장 공략",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5ka3JVNlRZTlp2UzFqTFNuT2pHeUhoTXpHSnd6cWgzREczdmE4eGlsZjV3Mkp0WENWbERsdmQ4aGV5MFVpb3QxOS1lZnZXUTc4ZDRlVg?oc=5",
       "source": "이투데이",
       "published": "2026-12-18T04:36:00.000Z",
       "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "CMG, 中 ‘로봇 제품 식별 코드’ 국가표준 발표",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50anMzU2twOUdGUzN0RHBFajB4czRGVGtDelUwSjJUMWlRMkI2akpHd0xaQVIzWHA4RVFnTkZQN3JqT05aTEdGbnRmdFZUUHFJQzVRUW0xOVJyNWhvQ2IxYXBicG5Rci1tZHNVMVpYUjQ0R3fSAWZBVV95cUxOTGJ6emNxb1V6R0x4SDQ2a0g4QzAxQklsVTMtT05CN05DUkxjLThobU53R045QVNrc0F5UUpmb1RPaGIwZ19wN0hnNmJMdmQ3aFpYX2QzaEpxUlVHZlZnRkJjWkkzcGc?oc=5",
+      "source": "동아일보",
+      "published": "2026-12-18T04:34:00.000Z",
+      "q": "휴머노이드 로봇",
       "related": [],
       "weight": 1
     },
@@ -2548,6 +3328,28 @@
       "source": "IndexBox",
       "published": "2026-12-18T04:26:15.000Z",
       "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "경북도, 올해 12조 9,656억 원 투자유치…투자유치대상 시상식 개최",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SZFZydkkyZGtYUUlUXzEwYXhJMWlFYVdhLWRMb2N4aGpvUGkyeFhBa1BadGxyMzhRRmR3Z3pxSmQxNE9VX25rOTk1MTh2UHFfN0tIYzR2TmZpem5hbGlxeS1jWlhPTXFHRHpsbWNn?oc=5",
+      "source": "칠성고라이프",
+      "published": "2026-12-18T04:23:23.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "HL클레무브, 인도법인 최대 2.5억 달러 규모 IPO 검토",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOU2huYXROQVlTek9SVHg1dHhmV082dFZ6SGhvbEN4RE5OeGIwUUplZHJMVUdZX1VUVTlfSzJ2OE4tNlluZGRNX09Ocjc4aXFDWVlkTUw3aGtDaklFYUhhR19zX3MtT3NJU1A4Mk5LcDRlZ2VhZGpheW9faURFek1TaHhfZUJFdw?oc=5",
+      "source": "데일리바이트",
+      "published": "2026-12-18T04:19:26.000Z",
+      "q": "자회사 상장",
       "related": [],
       "weight": 1
     },
@@ -2600,6 +3402,28 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "현대차그룹, 새만금에 10조 AI 데이터센터·태양광 투자…‘미래 산업 거점’ 시동",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFMnhQQWdUYnhSNXF2dGoxbHMyWHl2eVNDSm9Jb3RRdDJ5d2wwcGRoYmxaVUdjUkxXTms4VTlUWGJyNWlKbWY1X05xMElfUHFYM1Zua243ZHJHMFB0cl9WR3ZLSDdmaER5RmUw0gFvQVVfeXFMUGRDSTVOYl9uZ05mQ3ZvODZiSlNiTkZud2VrR3NvVXJZWnlZWHZTd29OLWNOdDVZbVF0RkR2YWpJSS0zaFNJdzk5SFNta0pCbmcyRUhkdklJZW92Q3NYdWtJajN4Njc4MkdxTW16M3c0?oc=5",
+      "source": "뉴스로드",
+      "published": "2026-12-18T04:11:09.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "[전남광주 소식] 코스피 주주환원 확대·전진숙-양부남 의원'국정감사 우수'",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBKOWtfOUgzQlR4bW1OekpaclVITVozZ3JYcEwxZGNiU0ljNlJHcGliWThuSUdkQW5PM0p2YnRibVlLSFhMUEdVclVBTXRZVmhoOWJ1Q3JOdWpKdEt6UzZmcVRvMF9MT0ttUnUyNWZsQdIBc0FVX3lxTE9PYW1tbXpzN21VaThCMll4aGRNWDV3dkVpR0Q1NFhpT3ZVV0RGYUlQQjVoSGo3LUdBMDdhakx4d1dLem1BdXhSNVRfTUZYMVJzNzFYdmZ2MEJaY20zdXNsWjRRd3BTZkRndkNUNlIxX01DMnM?oc=5",
+      "source": "뉴스웍스",
+      "published": "2026-12-18T04:06:01.000Z",
+      "q": "코스피 상장",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "physical",
@@ -2766,6 +3590,17 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "우리금융캐피탈, 두산로보틱스와 '로봇금융' 추진…중소기업 자동화 문턱 낮춘다",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DaDZDZmo0OWduQ2NFVGJpQnByY2JUZUVYVmtEZ0xFdkpfY0ppRHdjOU1NNXVXZzJTWjlKX29hdFNtMi1TV1lfY1FFX0NmQTZsbFN2MFY1RGxZTmRCQkF3TVphWHdTblVBQTVjMG1IVTA?oc=5",
+      "source": "이코노미사이언스",
+      "published": "2026-12-18T02:42:58.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "[포토] 다비오, 코스닥시장 상장 기념식 개최",
@@ -2790,6 +3625,61 @@
       "source": "뉴스핌",
       "published": "2026-12-18T02:40:00.000Z",
       "q": "인쇄회로기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "Arm·앤트로픽, AI 에이전트의 로봇·장비 연결 표준 확대",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxc1ZwTU1RX3FzUEZNOElXOXYzVlZMbU9RS2JDck5CWWh3ZjJTaklOclVsMnJ0OGxvT1FoZms1T3dMeWpza0Nxc0JTaGpYUmZVZXJQcHM3VWhpOER5eUN5b0ZFVVFVQ2pN?oc=5",
+      "source": "아이티데일리",
+      "published": "2026-12-18T02:39:26.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "로이터 “中 기업, 엔비디아 AI 칩 밀반입 경로 한국까지 확대”",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYm1wcFM2d2dvcmhMN1lvWXZmOWItb0hNMnVGYUFZMjg4dEJoZ3BEUFZDYjhicllZd2tHRi1WelNaemhsRUtpVlJnSkRSaXVKSEI3UzV0V1BpdFBsaVJzVUZFekVZMzYtcE51a0tVZ1NXUkZranlCU3hJZ3p5dFFxU3h30gGWAUFVX3lxTE9iM1V6ZGJMVU5zWS0yTHp0OUt6Wi14WnUwbjJiSlozblNrS3haVDJEenBxWGEwU3dhYXVRbjgtQ0h3aVFGNHMyZWMyOGlxQTJWam9zUGR3Q3dwaGowWVJabXBKMmVMM1hWVF9uSG5EM0I0cU1yampuWF9EXzdsam1raHdxTWxSSEVDMlFJaDlRcUYwaldZZw?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-18T02:38:00.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "중국 휴머노이드 로봇 산업의 진짜 시험대는 '출하'가 아니라 '가동'이다",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TcFEtSzQxRjJZTldFcXA1YWVqQW1QaFBVVUV0ZWthV29fNGV2aUZnMkFhZ2dXQmlNME1Na1o1T0pCQm5nWGJIWkJFM2NMSFVKODQ0aS1fZWx6QVBIT2dJQVN0QmdWTzRDemtmbGZn?oc=5",
+      "source": "미디어피아",
+      "published": "2026-12-18T02:37:22.000Z",
+      "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "모빌리티원 류현욱 대표, “한 사람이 드론·로봇 여러 대를 동시에 제어”",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wU2tuU1pwOFNiMzNTMzRETFJMS3ZnY3hmOGlHMm5vbWtacXpISV9nU0NFSGw5SF8tNEJHcGIySEt0NUZHS0FRa1RSalNtZ3VqQldYWExNTWNVRk1ETlFkRldkeXoyeU9FSlFXTTlpWjR0cFVGT2fSAWZBVV95cUxOdzRiOEZ6YklCbEhQSTUzLWZuVmk0Rk1pT2kzTlgyODdzWnJJNTY3bjkyMXk5T0Z3NFZMM2NnRXlNcFY2c2JuWFFmRkRCWXpja1I0S08yODZTdjlkLXZoczZBME1fVEE?oc=5",
+      "source": "동아일보",
+      "published": "2026-12-18T02:33:39.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "로봇산업 향하는 금융…설비 투자 문턱 낮춘다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nSjJjMF9FNUZzX0NpZnFvai1iVGxrOFctdVlkcFZ3ZVdjeml0SVhNakFmeFFOQlJ6c19xMEdGMUZ6cVNqdDl4Rmo2ckZpQ2prNlBZR3gwQTBub09TSDdRYWNKTTE?oc=5",
+      "source": "포쓰저널",
+      "published": "2026-12-18T02:33:39.000Z",
+      "q": "협동로봇",
       "related": [],
       "weight": 1
     },
@@ -2822,6 +3712,17 @@
       "weight": 2
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "미래기술 전략포럼, 오는 22일 국회서 개최···피지컬 AI·국가 미래기술 전략 모색",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Sb1hTa1UtaldPVVE5UXQxYURYZE16QktKQ3FOVjdMVXZyZmhtQ2dlaVpPdUdTMDdvLXBJdldYWEY4VFd0RjNhSDFJNVBidw?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-18T02:32:04.000Z",
+      "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "비앤비코리아, 역대 최대 실적에 IPO 본격화…코스닥 상장예심 승인",
@@ -2840,6 +3741,39 @@
       "source": "스마트투데이",
       "published": "2026-12-18T02:26:03.000Z",
       "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "[2026결산/AI] K-AI, 기술 추격전 끝 `돈 버는 싸움` 시작… 캐릭터챗·에이전트가 먼저 웃었다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFd0tQQXp4Q3RLcTNJa2RWVm03ek50UHB5aGlybGxTUEl1OUlQaVlwVnJKQjhUN0VOQmsza1R0dnEwaDdzOFVlX2kwMWVDdXMxYmpDZENYZ1Y3YU4zcmpRZkVDSTk?oc=5",
+      "source": "디지털데일리",
+      "published": "2026-12-18T02:25:50.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "[경북 24시] 이철우 지사 “경북을 식품산업 대전환 국가 테스트베드로”",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wUmVPWHRmbjRJNVJuVE93eVVUc3h4czdOSHhpX2xkX2JSXzlVXzQzM3JoWUpaRDQxOFdhRkZGeTJuRUZsa3FFSm1ZYVR6WXBJMjROT2FVVUctN3FVWmszMWFuY2dyMUxmVjlBck9fMNIBc0FVX3lxTFBicXdfTTVzanhyQUpibFRGVFlmUkRsVFRwLUhLaU9hX1JBMVR0M3VtNlNmVnRDUko3WEUwQnRpbHFfbVRnVmpZa1hsNnFpRzVKQmRPM0RPWXBKeTVFbW5FTWZyaGUtRWZHNmVVTmVvc3ZmS00?oc=5",
+      "source": "시사저널",
+      "published": "2026-12-18T02:25:00.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "현대모비스, 1.6조 매수 부담에도 램프사업 분할 예정대로",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkUWJGMXE1Q0J0Y1pYM19NT21PZjhhU01rcUVvQWZIV0hKNmhzaW5rb0VMTFYzd0MtbWx1akZBaU10OVg5TDFvaEpxaHI0NTBsUkJHRDNtbm91a3ZxMWtr?oc=5",
+      "source": "스마트투데이",
+      "published": "2026-12-18T02:25:00.000Z",
+      "q": "LG이노텍 기판",
       "related": [],
       "weight": 1
     },
@@ -2873,6 +3807,17 @@
       "source": "파이낸셜뉴스",
       "published": "2026-12-18T02:18:31.000Z",
       "q": "기판 수주",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "엔비디아·애플에 삼성까지…현대차그룹, '순혈주의 탈피' 속도",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JRV93UzJ4SC1hcnZVaENlZ0h0cmlWVFg4WTN3NjRSSFBSNHNZUm41UWRTUmtROTY1WWt3RzVYNGVzWmpJcU5HRWpPbWtrRTFST2dfQjQwUXZjbnFOb0wtU9IBeEFVX3lxTE03WkJDMUNtTGsxTlp2MC05LVNxR2xxWGlYQW9fNUZ0cFdjWWM2YUpNZGVIMGpCX1VDV0pEUnp3Q3JkUTJOaGw5VFVkLW9qcjVmZmg1Ym5MTHd0SGN0aVNlcEhNVW9lWkN1eXNsTWZuQ0o2ek9rSktKQw?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-18T02:18:06.000Z",
+      "q": "엔비디아 로봇",
       "related": [],
       "weight": 1
     },
@@ -2920,6 +3865,17 @@
       "weight": 6
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "아이엘, 자동차부품 제조 현장서 AI 학습 기반 휴머노이드 작업 영상 공개",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TeEQ2Umdmdy1vd2ZRS2pyNlVES0oxTWp4MElwWGZxMmh4VzFxVWtIWV9xMlo3dk1rbTl2cGZfdmRNQnUwdDJSYV8xRGNXU1dDUzlJNmFfWkZFcFFRcGgtbjFxWERNV3ZB0gFuQVVfeXFMT0tabEVEZ2tBTW5vbDAzRmNxQ2NXYUxBcFIxMjNvSnRyMzhMWW1CemxlQWJjMktaUjh0cG4wbjVjZU1aeXUtSnFwSU1mNC1SV01BOUltQmVZYWVwX29pSnV1RnNJTWF6U1k3eTZaaHc?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-18T02:09:04.000Z",
+      "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "[솔트룩스 리스크] 이경일, 정책펀드 탈락·투자 스팩 상장폐지",
@@ -2931,6 +3887,17 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "중국군, 엔비디아 AI 칩 확보 지속…드론·로봇 무인전력 기술에 활용 모색",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02QzU0QS1zMk0wckVmM3J0QUZHZmQ4Y2dyN3hvTldmWmZKZXNjRlZiVGNkSktsVnFuV3laZnRrbGJoT3VmNWJhVjlqZXNrQ1RzejFiZDRPcS1rZVNkdUFXTnh0Ujc?oc=5",
+      "source": "드론매거진 뉴스",
+      "published": "2026-12-18T02:08:13.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "“제2‧제3의 알지노믹스 키운다” 산학협력단, 단비포럼 개최",
@@ -2938,6 +3905,28 @@
       "source": "단국대학교",
       "published": "2026-12-18T02:01:57.000Z",
       "q": "코스닥 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "NAVER D2SF, Kristin Company 시리즈 B에 세 번째 투자",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWxxVDBJMTZoOTFrNG5DX1hwU3dTRFdGQllMSGJ5N3ltRGNFa0VWV1BUTTBJdHcyRF9MQkJOenRfZzlCZy1FaWkxbFZlZmVnc2lnVEVaZ1FPUmlFWjdDYWNsTDR5NU1Wc3QtRW9VYVFqR0ZVcDRtTW82NWlzZjBoQk1zNFVrb244aEZUUVlrQnk?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-18T02:00:04.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "[기자수첩] 달아오르는 '로봇 전쟁', 골든타임 놓치지 않으려면",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fNkoxMFdMOV84ZzNzZlFXZTJ4WXc2V21FbHRkdEYtczZBZkNBQ0IwQnptNkhWaGZGdzAwQl8zek5rc09sTWoxRVpySmhQVHd5a0JvYkVoM1ZTbGRvWHU4N9IBeEFVX3lxTE4zU1RNczlJbk5RR0EyOUxGMFRvUTl5M3lTYUp1VksyM3pRVHJZMGRDYlpsbnJSNU9NX3V5Y1otSUp4Z25HNGFfWUJYOHg3cWtiYnlWUXptdHVxbF9NNDRYUWhoNlFMeVN0enRrWWtrTDlhVGVxd3dORw?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-18T02:00:00.000Z",
+      "q": "휴머노이드",
       "related": [],
       "weight": 1
     },
@@ -2959,6 +3948,17 @@
       "weight": 2
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "피지컬 AI 주도권 경쟁…기업·대학 '연구 동맹' 확산",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96ZjMxREEzNEpOcEd0RmRBWHp5RnUxOVRESHVnb0JHS3d3ZFo0Vk5FTU54cVk3VEh2aDR5VUY5ajlxNnBELVdxMnBHdU5iQ29GWmY4QURacXIyRVRnVlNkN2MxMVE?oc=5",
+      "source": "포쓰저널",
+      "published": "2026-12-18T01:58:43.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "[사모펀드 열전⑨] 스틱인베스트먼트는 어떻게 창업 27년 만에 주인이 바뀌었나",
@@ -2966,6 +3966,17 @@
       "source": "중기이코노미",
       "published": "2026-12-18T01:58:05.000Z",
       "q": "우회상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "김켄 쓰리아이 공동대표 “피지컬 AI 시장 공략 본격화…2028년 상장 목표”",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBVWkdjNDQ4c2g5MDdUc0hIcmRNT1FUM2tCczRubDZVdzEtMGw1SF9GQS1QSHpDMDczMlEtYXZpQTZzaTQ3c0RBM2RZR2pKQjBhMGFzcEkwVlRCc3otTUFKajdaZlRxZTBXbVlid1h6VQ?oc=5",
+      "source": "서울신문",
+      "published": "2026-12-18T01:56:32.000Z",
+      "q": "피지컬 AI",
       "related": [],
       "weight": 1
     },
@@ -2981,6 +3992,17 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "영하 20도 추위에도 끄떡없다…中 휴머노이드 로봇, 경찰 도우미로 활약",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0Qm01cEdDTHNjLWVXYlRheTJiRnlQNGE1THBXVjl6WkdfdUpVM1BqUGdTWVIxMWotMzRRV2hNWm9PLWJyZ2swSW9EVHRkTHJOcGVxb2dB?oc=5",
+      "source": "지디넷코리아",
+      "published": "2026-12-18T01:54:14.000Z",
+      "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "하우스 오브 도지, 나스닥 상장폐지 청문회 신청 철회",
@@ -2990,6 +4012,23 @@
       "q": "상장 철회",
       "related": [],
       "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "원, 원스토어 100% 완전자회사 편입…장현국 대표 겸직",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3Z3BFT2duVDM3Um9CYWN6YVRhRzB0d0s4UTVtNHBWeXV6cXJ4WnAwWlhYejJFWDJzbnBGT1JuQkI0MTFEMGZ4d0RTV2VPczR3UzJXSnlzQ1JGendVMC1BY1Z6UU5NRjFCTWNyN2t1RdIBckFVX3lxTFBxSmhaQUNOWXQ1bE1VNEFsTFhaVmU1N0xMN0szcGRXei1XT0xqSXpQOGgwbGU2SzBiNUhwMUZpbm9pMHFXR1dXQ0RCUTJYWmRmNjNjRFhPbi1ETlZIRkV6WEFUOFU3YXcydEM2eVJsYXc5QQ?oc=5",
+      "source": "팝콘뉴스",
+      "published": "2026-12-18T01:53:27.000Z",
+      "q": "자회사 상장",
+      "related": [
+        {
+          "title": "원, 원스토어 100% 완전자회사 편입 ··· 장현국 대표 ‘책임경영’",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XeWFwMnlMeDlBV1lOSTdCRXdEdFNlR3k3TFZ1RDhyd1BwVmt0eFBzMTZwbjFNZnNSZzNscWpSWlprUS01c2lLXzJHSk1ETDUxMGZMczhQWlUwVzNnT0RiVGQ3NFhadkkxS01FYg?oc=5",
+          "source": "데이터넷"
+        }
+      ],
+      "weight": 2
     },
     {
       "topic": "listing",
@@ -3021,6 +4060,17 @@
       "source": "허프포스트코리아",
       "published": "2026-12-18T01:49:21.000Z",
       "q": "반도체 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "현대차그룹, 새만금 AI 데이터센터 10조 베팅 … 로봇, 자율주행 승부수",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QZWZCTWdnOHUxZ3BfSTEwUm1fVEJGOThVMEJXOGE0b3QtS0xJRnhnNVd5QWpTRXJta2t1cUljd0NSNURid01ZS05zVml5SUhnbTNMQTRJWklyRTd3VFdkNnUwUnZndmxkbDFPaEl0VXhEV2pKbk13dGhMUdIBgAFBVV95cUxNZ1NDZTNzUVN1MEdJZ2t0ZDdyOXg2X0xjbUJEVlRHSWd3V1d3NkFLd0NSVHRJU01EcGNzLVZ0dWJ0TnllcHpvVm94MG92dE5UUzBHR1RYR1NoNHctTWNORmZ1eVdjM1NHUm5pdmdKV19hVlV1NFlFVG9qanFjUThRaw?oc=5",
+      "source": "뉴데일리 경제",
+      "published": "2026-12-18T01:48:04.000Z",
+      "q": "로봇 투자 유치",
       "related": [],
       "weight": 1
     },
@@ -3059,6 +4109,17 @@
       "source": "서울Pn",
       "published": "2026-12-18T01:45:56.000Z",
       "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "내년 정책금융 260.5조...'피지컬 AI' 신규 반영, 인공지능 늘고 이차전지 줄어",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16czQxdXNYS21hcDJfV2ducUJCdTM4WDRiT1lXZ3EzTThfTUpPVXk0N3RsVEwyaWZtU2ZTYTNkazRoRjB5MmY3dzh4dDZQeWhDLWhXZmJJTWhfcjdB?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-18T01:45:00.000Z",
+      "q": "피지컬 AI",
       "related": [],
       "weight": 1
     },
@@ -3124,6 +4185,28 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "보스턴 다이내믹스 휴머노이드 '아틀라스', 현대차 공장서 부품 시퀀싱 공정 완수",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1Y053NExiWTlwTE5kX01UUFZPNTQyZFpvYlhkNTlCUERjZGZPSHVWTk50NERCY2hyaU5aOHZqSm9RUy1Vcnp6cllLU2NsN1Q5NEZld3Y2SGt2b2loSnY1MjNmTXU1bUw3UDVJTQ?oc=5",
+      "source": "로봇신문",
+      "published": "2026-12-18T01:41:12.000Z",
+      "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "LG전자-서울대, ‘로봇 두뇌’ 키운다…실증공간서 클로이드 검증",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nZGlNd3VscXJWVXJMT2pYSS00YlAyaWhsRmw2dXY4aDhJT3VnbGtJaDctblRyWmNJakhRZWkzZ0dfcGp4MFotdjN6cXpKbzBmRlMtMHgtSVpVX0ppNjZRc3E5YnBrR0pUQnNMamIxV0hiMlJW?oc=5",
+      "source": "파이낸셜포스트",
+      "published": "2026-12-18T01:37:13.000Z",
+      "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "다비오, 상장 첫날 195% 급등…장중 2만9950원 기록 [종목 NOW]",
@@ -3131,6 +4214,17 @@
       "source": "파이낸셜뉴스",
       "published": "2026-12-18T01:36:09.000Z",
       "q": "코스닥 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "현대차그룹, 새만금 AI 데이터센터 사업비 10조원으로 확대… 2029년 가동 목표",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlp3VXA2LW4tRU5CMkh5dUo2RE0xVVlSRklUSUZNbl9MSkhNaWFWU2lYVW80cWxKNnVNa2tGZlhjbVNpUkRQRVk2WXpEamJtbE5PdW53S2JOc0pRMFBBYk9sOU41N3NjdkxoWjA5TkN5Mi1vQzZzenk3SG50N3ZBVGI3cHhYYkt3ODc2RHVTbUFXSGvSAZMBQVVfeXFMTXZad1VwNi1uLUVOQjJIeXVKNkRNMVVZUkZJVElGTW5fTEpITWlhVlNpWFVvNHFsSjZ1TWtrRmZYY21TaVJEUEVZNll6RGpibWxOT3Vud0tiTnNKUTBQQWJPbDlONTdzY3ZMaFowOU5DeTItb0M2c3p5N0hudDd2QVRiN3B4WGJLdzg3NkR1U21BV0hr?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-18T01:35:00.000Z",
+      "q": "로봇 투자 유치",
       "related": [],
       "weight": 1
     },
@@ -3168,6 +4262,17 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "물류 작업 중 떨어진 부품 집어 올리는 ‘아틀라스’",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY1libjhtWU96TDB4UUY3UHBiSURJMlFmYTFYX1piR3FUQnNReGZoM1UzVFZNa3RodU5WbTk1SWg1QkR3YXRFb0I3MmhHOVdnWVZrbmRUQUNXSDdta3dUUEpTWTEyUndrb2hCNjZPelg3VTh5azg5aXVFQWh3X1NhaDg0cFlRS3lKRi1yd2RR?oc=5",
+      "source": "조선일보",
+      "published": "2026-12-18T01:31:00.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "대형 딜 품은 삼성증권 1위…IPO 주관 경쟁 희비",
@@ -3190,6 +4295,39 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "[특징주] 레인보우로보틱스 장중 2%대 약세 나타내",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uWjhVdWJMMzZJOUFjdjd0YXp0SlIzQ0l0SXp1Q0R2WkVzREJ0Z0RsQlVxQkRGcllvMjNJMllHZkdWSlpDX2ZJNnNZUQ?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-18T01:24:37.000Z",
+      "q": "레인보우로보틱스",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "[VC 리포트] 초기 투자 2.2배 늘었는데…돈은 상위 10곳에 57% 몰렸다",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uanZXaHFQd3ZYZGhIemFCRVlIcGJCR0FBbnBIN09pRVlRYUFYSVhjMFYzMFgzTWsxOVNiVUpBVDN5YnB3NW44b3JLd0IxeHc5RXdGSXpwck5pYjhJN0pqQThhdHI?oc=5",
+      "source": "위런치",
+      "published": "2026-12-18T01:23:44.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "삼성전자 온양 후공정 로봇 추가 투입…HBM 팹 시험대",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11Y1FuVm5EbVBQNEZ0QjI3NldyVURCSUVyZWl1NnNPcW1McTdMclU3RUZqN3JxUWpNd3UtMjlUd000VlV6MW1nSzRrSDVQV1RjanYtNHVzRFMwNHFGWVVQeVZLdVljTDJs?oc=5",
+      "source": "자본시장뉴스",
+      "published": "2026-12-18T01:23:13.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-18",
       "title": "“노트북도 OLED”…삼성디스플레이, 내년 IT용 OLED 매출 70% 뛴다",
@@ -3197,6 +4335,17 @@
       "source": "헤럴드경제",
       "published": "2026-12-18T01:23:01.000Z",
       "q": "유리기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "푸두 로보틱스, CES 2027서 휴머노이드·사족보행 로봇 등 6개 제품군 공개",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05OFBhZng1UzZsWno0Z3NicGNvLUs0TEx0d0pQcnpGa1B1TmlKVXVVTFNzMkxnLWNzaTZkRElzTUhBUktIWWc0U1h2QXVpd0MxU25IOWNBTWtCQ3B3ZXFGSElEY1VudEoyZkltdg?oc=5",
+      "source": "로봇신문",
+      "published": "2026-12-18T01:22:14.000Z",
+      "q": "휴머노이드",
       "related": [],
       "weight": 1
     },
@@ -3230,6 +4379,50 @@
       "source": "뉴스핌",
       "published": "2026-12-18T01:13:00.000Z",
       "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "[이슈] 피지컬 AI에 2조 원 베팅…로봇 '두뇌' 경쟁, 현장 데이터 싸움으로",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SZmNZMElnTi1zS3ZuT0FQUk9WLU9JWjVrUEtLSkpWR2xSTGlfamc4LTRWYlBuRXBBQWlOdjhmNzlpNHZ5QU9ma0loU2ZqY05tUXo5LWJhQkxjXzFVYzV1a3k4Ml8?oc=5",
+      "source": "위런치",
+      "published": "2026-12-18T01:11:47.000Z",
+      "q": "로봇 파운데이션 모델",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "휴림로봇·레인보우로보틱스·두산로보틱스 동반 하락…고영·유일로보틱스는 상승",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lakZjaFRFakVQb1ljd0Q3RDlyUWZxR1o1TWNUVHo1eDlVcTBJbEVzdTVFVEhNZU5meVF2QTk1WmpSeENJcHhMZE5pejA3cUZMU3o5bGI1aVJKY1o3T2M2Y05CVU5ia3Fi?oc=5",
+      "source": "CBC뉴스",
+      "published": "2026-12-18T01:09:43.000Z",
+      "q": "레인보우로보틱스",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "기술로 다시 뛰는 화승···370억 들여 미래 제조거점 구축",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjbDZjeXRseTdPWS12b0FNV3dGLUV6NzdyUzBEdzlKTHpxOHoxdWptdmJaLUwxOElmQTRGVFdxZlhNNEt4aS11NG81eXNfanZPRmJRTzdKaFdEQWJpYk5maWo5Yi1qTHF6SXFPMFczMNIBc0FVX3lxTFB0Q2NHejROYWM3Y2FZWmszQjR6OXh1cUJ0Wmc0bm5QekZWVWVKWUNxbEJkWXpKLWEwNWpLWUVuaUlPajIzaGxnMUdhcEpneDUtaG14RVJINUR5TXFlcDhtX05JUjg4T01Uc3c5MEFLMDZnLTA?oc=5",
+      "source": "데일리한국",
+      "published": "2026-12-18T01:09:11.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "LG디스플레이, CES 2027서 휴머노이드 전용 디스플레이 공개…미래 모빌리티 시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5OWmUzWTNXbDViZTRveDRRQ3g3bjllQmNLYU5qd09tQjFGNzN1VUxFVS13N0lPRXgzMEVLVHFWcWt0bUU?oc=5",
+      "source": "주간현대",
+      "published": "2026-12-18T01:08:00.000Z",
+      "q": "휴머노이드",
       "related": [],
       "weight": 1
     },
@@ -3438,6 +4631,28 @@
     {
       "topic": "physical",
       "date": "2026-12-18",
+      "title": "아이엘, 휴머노이드로 자동차부품 적재…피지컬AI 제조 현장 확대",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yejRBdkhIZ1BUZnJKdFE5Y25oMEoyVU5HVUQzTXRCYW1lYU1vdDV3eVczaU1OOGxFSWp0c1hFNzlYRTdDUE9WMUtYY2ZwMjRCZ1c00gFTQVVfeXFMTjJ6NEF2SEhnUFRmckp0UTljbmgwSjJVTkdVRDNNdEJhbWVhTW90NXd5VzNpTU44bEVJanRzWEU3OVhFN0NQT1YxS1hjZnAyNEJnVzQ?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-18T00:56:55.000Z",
+      "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "자율주행 골든타임 1~2년…정부, 2029년 ‘5억㎞ 실증’ 승부수",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yQU1mN2c0U29MNlB1bjdOWTVKNFpCUkkxOGRCYmhPMTdVejI1WlpqcUZ3eE9qWU5RSjJWQlFpSE9FM0Jnb0lSbDQ5NnBhZW94VUJr0gFTQVVfeXFMT3JBTWY3ZzRTb0w2UHVuN05ZNUo0WkJSSTE4ZEJiaE8xN1V6MjVaWmpxRnd4T2pZTlFKMlZCUWlIT0UzQmdvSVJsNDk2cGFlb3hVQms?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-18T00:56:32.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
       "title": "딥엑스, CES서 AWS·에릭슨 등과 피지컬 AI 상용화 토론회",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtYTNFamtoM2NQWjJnLUhxTDdGcVY5OEhhLTFaOTRlMmM4QUNSSUVVQ3FSWWZtSmhEamNjV083X1FEbW5KVjNWNXZvT3VDdHhHY1hpYjBKWVFKa0nSAWBBVV95cUxNdEM5UHV1Ym42QW5OdDRSN2NCZGdTM2V5RzkzWlFXSzhWakM2dFAxUVlvUlRwVkRDS1ZDUkNObnQwbzJaLXdCVWxMT0xha1V1elBwY2I3UUlrNG1JX2wybkQ?oc=5",
       "source": "연합뉴스",
@@ -3455,6 +4670,17 @@
     {
       "topic": "physical",
       "date": "2026-12-18",
+      "title": "피지컬 인텔리전스, 로봇 AI 기술력에 2조 투자 유치",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QdFdCRFNVc29zQ01qTkV2RDVPQmpGQjQ3Wk9LR05keU5pZFU1RG1OYWlkQk05c2tKWUs5eHowOHdEMmQwaXJJaVNDc2RQTTE1aGfSAVNBVV95cUxNbUZOeGctNUVTZ1Y2Z2s0d0NlOEFBdHlKbDVTeXNuSVl2WmF2X2ViN0I5cl9JbGRXRkRSWWltWVBnVG16OFFEM19ESjlPc1VnQ01UZw?oc=5",
+      "source": "서울경제",
+      "published": "2026-12-18T00:56:10.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
       "title": "아이엘, 자동차부품 제조 현장서 AI 학습 기반 휴머노이드 작업 영상 공개…피지컬AI 시장 선점 가속",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DaXc5LTRDNUdWT2xhUWxpUXFMT0xTMF93ajJQZXpMWHNUZlMzS0lsT2lBdDlUYm50RWFDVkZISGc3YjdVNzBXcThYbVJCLVVFZXpXRy0yaW1lWGZTV1AtTG0yckpWT29u?oc=5",
       "source": "공감신문",
@@ -3468,6 +4694,17 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "화승, 부산 기장에 실증테크센터 착공…\"내년 11월 준공\"",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ta3lZN0RqMTBhd1FwRlRjQURYbFlYdjVEZjkwd1ZsRVhiUDJXUmJFNnI0MDJ0VmxwcDI4UmlnR19GYTNlNGdHNDJfVlEwMXpqSm1adDlDT29JcWJQWW1naHNBeGkzSl9KMFNQMmc5RWZOVEIyR3M2atIBeEFVX3lxTE4ta3lZN0RqMTBhd1FwRlRjQURYbFlYdjVEZjkwd1ZsRVhiUDJXUmJFNnI0MDJ0VmxwcDI4UmlnR19GYTNlNGdHNDJfVlEwMXpqSm1adDlDT29JcWJQWW1naHNBeGkzSl9KMFNQMmc5RWZOVEIyR3M2ag?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-18T00:52:53.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "physical",
@@ -3547,6 +4784,17 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "메타플래닛 美 자회사 ‘슈퍼플래닛’, 우선주 발행해 비트코인 보유량 늘린다",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlOF9ENTU0RDBEbjVYUG5ua0t2b2ZTa2tRV081NWlNN2ZjVndxM1Y0Wl9zS1NmZmE5YVc3dGJWZmhKQkJ2U210bWlsZXY?oc=5",
+      "source": "이코노미블록",
+      "published": "2026-12-18T00:46:00.000Z",
+      "q": "자회사 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-18",
       "title": "미국 반도체주 6% 오름세에 달라진 증시…김동화 대표와 살펴보는 AI 수혜주",
@@ -3582,6 +4830,17 @@
       "source": "연합뉴스",
       "published": "2026-12-18T00:43:25.000Z",
       "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "다비오만 잡았어도 대박?...엠비디·엔키화이트햇까지 불붙은 2026 하반기 새내기주",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNaGJ1b2VVc08wZEphaUZDaUVLSHdEeHlWRXhjYUUzV2IyQnljckk5a0tRdUdvSUJVdVJyYnJjeWc0THdYQ0FqaGI5TjhNaF9KOGExYWprVGZOd1RURWwzd3BzRXNmUmZKdlZmTkFBQ0c0d0HSAXdBVV95cUxPaThNX0VwYXZyU211MUJQRlBMek5ST1VHNnluanBKdjRHZzZCUjNFZVBZRjBwTEFTVHZnMGhiSzZyRWtvVUZ5SUc2M3J1Y203aXdzX05keEppTHBKelpHQTVoMEo4RU9Xc2VQUWZaUkZtZVdxR014SQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-18T00:42:55.000Z",
+      "q": "코스닥 상장",
       "related": [],
       "weight": 1
     },
@@ -3680,6 +4939,34 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "[특징주] 다비오, 상장 첫날 공모가 2배 넘어…110%대 급등",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1abzVmMmtJWFBQNVRVQ293SnI1UGlEUkgwRG50dVlUVVRsNWlLWGtBMDJRQXVzb0lKY1h4dFdHRWhnWkJCeE1TZTRyX3ZkYVMzRjM1SndKX1lKTjFjQnJGbQ?oc=5",
+      "source": "메트로신문",
+      "published": "2026-12-18T00:27:49.000Z",
+      "q": "코스닥 상장",
+      "related": [
+        {
+          "title": "[특징주] 다비오, 코스닥 상장 첫날 공모가 대비 57% 급등",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MdmYzaW56VndIZXF1dF9OblVGUldsb2Y5VDNDRTdLVWQ5RlRnU2NEc3F2emZ2LUVJd3ZNeC05dUg3V2toRzd3b1dIUmxKVFNpSDlFOGtIMjhmQQ?oc=5",
+          "source": "브릿지경제"
+        }
+      ],
+      "weight": 2
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "로봇 제품 인증 문턱 낮춘다…KTL-KAR, 단체표준‧시험평가 연계",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40STZITjRhblJnTjJ6aFhDc2dkRFJGQkpRdWVBMVM0UTRuenBVU1JwREFKakZIeW1WQlowdGVkem9jSUZuNnN4bkY1UGlnaUhmSDVpc2pqOFN4dVVuaF9oZE1XT2VrY2lGM044NG9KaGc?oc=5",
+      "source": "에너지신문",
+      "published": "2026-12-18T00:27:49.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-18",
       "title": "코스피 회복에도 내 주식은 제자리…반대매매 현명하게 대응하려면",
@@ -3708,6 +4995,17 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52Z2ZseDZSSWdkRjNRbUR1X1MtUzkxdVhRdUNodDVMd1RTaUx6VUdhRUw4U1V5WTNVM1h3SUpyWGNkMjE3eFcwNU9ueU9RY2ZQM25VVGRGRWtSWXE2Y0YzSjR6RUJOTnFn0gFuQVVfeXFMTVFVRERLNkdNXzV4RkN1VTJQS0ozOExFZkZFSERjdm5KX3NzWGZnVzJUOTNtRjlFVTVnQl82WmUyd0ExMWZDNUN5QldkZDJlME1FanpJR1dRdjZYcFA3Q0t3dEZmVzJnYl9jWnN5Nnc?oc=5",
       "source": "머니투데이",
       "published": "2026-12-18T00:24:33.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "한국SMC,한국오므론과 제조 자동화 협력",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jdTRQaG81ekozWGlBUFp6U2xmMmNoaTJhTzEyb1BtZUxOZzMwTXV2dE83WU9nTTVIZGxTQUg5eEtNQ0xfY2YtNWxYRDMzTTdlV01FN2c5S2NkRmdvdFRaMUVPUmVIdw?oc=5",
+      "source": "디일렉",
+      "published": "2026-12-18T00:20:36.000Z",
       "q": "협동로봇",
       "related": [],
       "weight": 1
@@ -3774,6 +5072,34 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "[특징주] ‘AI 플랫폼’ 기업 다비오, 코스닥 입성 첫날 60% 급등",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdk9EcWFTNTBwUEhXTUFlVVhRYUFjUDV6RnN3S3Jua19DMy1CLUhTM0NIUWpSbll6OWx3QmdNYzFvcTBlbGN6MEdiN0tBMnhQUV9mXzE1VmFBbzNIRk0xSmQ0SUJGbWJhYS1JT0djQlNvSUE4OGROYVNmd3ZGNmFGb0NJZkVBd2dY0gGcAUFVX3lxTE9oZUlQTUpRLVQxUzBISUlPbHhINDNDNC1ucVUyX3FEcjBiVjRqTThQNkhoaWhDclVlSlhKWi1nVlpYejAwWjRITjkzeU91aDkycE5oc2FyZlItMHc3SE9xdlVFUksxUFU4VkplLXRhczBkQWdha3dGY1ptaUlKS2pRbXlabXVzQ200ejJZYzVjY2UySGpXd3J6emtPTA?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-18T00:14:00.000Z",
+      "q": "코스닥 상장",
+      "related": [
+        {
+          "title": "AI 데이터 분석 플랫폼 기업 ‘다비오’, 코스닥 상장",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SSWo5dllzeVpyMUhob2pKWllBcmd5bk9WRzZBY3ViYThnbDV1MmFud3dsSjZ5dTktMW1IM1p2dGRSVElnZnRtUFl6UDhESXVFSndPTDRidFdjdGJSSVRnRzJEaXNNczVpUS1BVg?oc=5",
+          "source": "뉴스웰"
+        }
+      ],
+      "weight": 2
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "월 분배금 연초 대비 최대 42.5% 성장…미래에셋, 국내 배당 ETF 2종 포트폴리오 재편",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QbEVsdGVOR0V5ZEhVNjVHVEhHczZkT3Z6Y2lGNmVxcUEzTHpnNXdrOXB4bEdmOGZRVXpUejUwekJKUGk3NElJRGtDSnhCUkpHQ1hna21kMkJFQ0h5R1JMRWFsajVwd1VjRUJ4ckhfTjjSAXRBVV95cUxOOW54OHZkZGV6RGNDQ3N6bmFUYnlLT3dLbHRYbDN2YVJlWXhfUXhxS1JSYjFQZXZHVTlBT1lkTWVGcE5JRi12QTQ3bnF2VVUtVTRZMUNxN3RFU3BaRnZHUWZheXdYUHk1b3AwV1RYSUFEcG1VbA?oc=5",
+      "source": "더페어",
+      "published": "2026-12-18T00:12:56.000Z",
+      "q": "휴머노이드 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-18",
       "title": "포항시, 한국로봇융합연구원 본원 이전…‘K-로봇’ 혁신 거점 조성",
@@ -3789,6 +5115,17 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "'지포스 나우'에 들어간 삼성전자 '초격차 기술'…어떤 게 있나",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HcnlTWWlwV1Y0ZWdkU25pT0hCOGt5MkhrSWttVUszNHhINnZYNEdmVzFTTXVoN2hnVV9lYTBQUW1McnRScWVwbm9KSXhFTVZaLV8zaWh0VUMwWHV6Y3gzeFNhemhKc2lJYlNVUkhSUWsyU1ZZ?oc=5",
+      "source": "파이낸셜포스트",
+      "published": "2026-12-18T00:11:07.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "listing",
@@ -3864,6 +5201,17 @@
       "source": "약업신문",
       "published": "2026-12-18T00:07:00.000Z",
       "q": "자회사 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "코스피200 커버드콜 ETF 잇단 출시···'월 2회 분배' 조합 제시",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XNElhTUhBeGdEazJpQnh0U0JUR3o1Y09yYlZsMVoyMnY3M2I3bkdKT0tZS3RUTUs5cUxwSGJTWnNsVmROdU53dGt6Y0ZQZ2ZjS2QxMTRwdEUyQjVxVTZVZmJCdjRCV2vSAWtBVV95cUxPZXV2LTljMXNlRURHWU5XUmJmMm9pVlVNWFRMNzdKR2NQcWdiMUhMNjZpRDNqbnRPQ2g3Sk5GX0pMVUxRLUhabm1VT3dxS2ctWHRzXzRYcFRWS2xhaFFiYk9MQ3hrRnJiRFlLcw?oc=5",
+      "source": "현대경제신문",
+      "published": "2026-12-18T00:03:28.000Z",
+      "q": "코스피 상장",
       "related": [],
       "weight": 1
     },
@@ -3984,6 +5332,28 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "유유제약, 제천공장 자동화…생산공정 로봇 도입 가속화",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUm9RalFCcGJGZFZld284MjcxLWhOM1YzeFVWblUzQnAyRDN5Nnk1UzNRMHdTazU2a3FXOFFKN3QxNXB5OHJLcTJ5cUVmZmZXY2FqYlJNZXI4WC1YYUotV0ZTcV9TNWJ2WndQQnRKVEJlUQ?oc=5",
+      "source": "메디칼타임즈",
+      "published": "2026-12-17T23:55:02.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "일본 상장사 3년 연속 감소…올해 89곳 줄어 2013년 이후 최대",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRFBxbEotQmJ1UXNIRGxzVms0eHdTTzY1emV2ZGMwemZWZXJnczZqREd4LVJKREJiM3hUWGV3X0dVMVpJcWNXMEN5cWJOeUVlTk80cl9ydTRkOW9nakNlRlhXM1AwZFJvUUNqeVFlY1JTYkNpekVJM3N6YUg5TkdVUg?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-17T23:53:55.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-18",
       "title": "“램프 사업부 분할 추진 가능성”…한투증권, 현대모비스 목표주가 64만원",
@@ -4063,6 +5433,17 @@
     {
       "topic": "listing",
       "date": "2026-12-18",
+      "title": "테라사이언스·다보링크, 상폐 위기 속 실질사주까지 징역형",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTzlvVlVWcVI4Wm9VX24tTzNMS1MwOWJpMTlSMGVWSEJvSy0tRTI0c3N6TmUxMnRETUwzb3BTZ19MMDQ1b3JOSlNabzU2ZV9KeEdiMXYtRS1tYlZKSkw1aFppOW05VTc1d0xDRVBwTUZSd3hVQk1NMEJzaldPS2VaRks4RDhhZm_SAZsBQVVfeXFMTnAwVzVxS09qVl9HY0lLWHoweWZDS2p4ZGtyNWFtMUVuWUh1WWUyYkR6VnFnaUdBRElCdHRaU1Ayd0hyNng2UXVXaVVTZzZtNm1ja1RnRU5lY2NLU2s3b3pyeVZMYVJDYUZZeHRsM1NvTFRFZnY1M3dLZzdCb3dsUEVWWXF4SGJOS2dmWEZnM3lxU0Q1OVl3Ym5xQzQ?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-17T23:46:00.000Z",
+      "q": "상장폐지 요건",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
       "title": "누보, 상장 후 첫 현금배당 실시…\"주주환원 지속할 것\"",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pR3dPOXpGdzd5WndhR3JzZUN6T21lX1pBZjAxSUJCMWloblNwUnNrc1d4ZVpUbFZ1eEFSc0JVSC1jaUdtRGpQTmtGcnY5QlV6eldDbUdLakpsQQ?oc=5",
       "source": "한국경제",
@@ -4094,6 +5475,17 @@
       "weight": 3
     },
     {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "(12/18) 오늘의 관심종목 [반도체주 중심 나스닥 4.1% 급등… 엔비디아 11%↑]",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbTJSbXNKZUc5UXpsUi1HT2hUR3hMaG1zN1V3SGttanlFWnpxMDNTb3llUWNkOGxGZmFKR0d5SEI5c3hqZ1lTdUd1VGx2UF94RmR0VTM5eDBkZ29UcVRSMDVocU9NX19OQ25mQU5TQ1Bxa0I3SnJ4WHk5ajE1NTNmM1I0QUFkQzZZMWlZ?oc=5",
+      "source": "네이버 프리미엄콘텐츠",
+      "published": "2026-12-17T23:37:00.000Z",
+      "q": "스팩 합병",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-18",
       "title": "코리아써키트, 북미 고객사향 소캠2 양산 '본격화'…\"모듈 PCB 공급자 우위 시장 수혜\"",
@@ -4123,6 +5515,17 @@
       "source": "뉴스핌",
       "published": "2026-12-17T23:34:00.000Z",
       "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "미래 육군의 주전력이 될 휴머노이드[테크트렌드]",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtNE5EcVFScmFrc3hmX3VLZ3pNS05QdWRuX1I0WkRudXFITG5mcnUteTdJb1JGN0cxLVRTWS12bFVpRWUwUGswQnA0NzhMR3pEZ3l6bURYNEVxc1VRMWp5VHg4NHk4MWp6UjR3Vw?oc=5",
+      "source": "한경매거진",
+      "published": "2026-12-17T23:34:00.000Z",
+      "q": "휴머노이드",
       "related": [],
       "weight": 1
     },
@@ -4219,6 +5622,17 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "100억 수혈에도 시총 고작 37억 증가…앤씨앤 생존 몸부림",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84a2N6X1R4V3VPS1psNUtqV3ZaMkhfbXo4c2M2UkFVdml0aF94dFozempMUFhmVnQxVllLaW8wMVg3N01vdW8tNjltMTBnY0E?oc=5",
+      "source": "딜사이트",
+      "published": "2026-12-17T23:11:38.000Z",
+      "q": "물적분할 상장",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "listing",
@@ -4337,6 +5751,17 @@
       "weight": 2
     },
     {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "회수 한파 뚫은 한앤코…내년 2조 바이아웃 재개",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50RFZJRFV0Zjh4SF9DekFYYTB0cnllZ282T0NVb05zLWpUTlJuRWFyT0V6VTZMVDUtdURSaHdSSHN3N2JJcGJsdnJPMjVXZC1rNzBuSUY0UnNDVXpYbGc?oc=5",
+      "source": "뉴스톱",
+      "published": "2026-12-17T22:54:36.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-18",
       "title": "액스비스, '휴머노이드 로봇 공정 핵심' 레이저 장비 본격 적용 '주목'…\"실적 성장 돌입\"",
@@ -4355,6 +5780,17 @@
       "source": "연합인포맥스",
       "published": "2026-12-17T22:50:11.000Z",
       "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "일시적으로 판매가 중단된 제품입니다.",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45b3ZfT0NqSG85R2syeWUzRm5YMk81NXlsUUtxUDZGNUIzYkxXYko3em45VXpYczhNdEMzbkNubktTcTJPYnhNTzNaOGUzX2dDbFhlak12THdJSlhQNUpXWTR1N2JOMU1iaXc?oc=5",
+      "source": "다아라",
+      "published": "2026-12-17T22:49:37.000Z",
+      "q": "협동로봇",
       "related": [],
       "weight": 1
     },
@@ -4505,6 +5941,17 @@
     {
       "topic": "listing",
       "date": "2026-12-18",
+      "title": "[보도자료] ｢기업 M&A 지원방안｣ 발표",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXb3UwRmZGRzR5cGthelUxZmJMOVVNcjN4MUk2Y2NQRy1Ga2VVaWhDN3lQV24tLXQ4dlNyS1ZDUWRnbHBwVWZneFJTaEJtcy1SUXRBeDlaNzhqaHd2Qm5JQXl6enhoZng4T3JvNC1XVFpHcHZEaC1vQjhPOA?oc=5",
+      "source": "서울Pn",
+      "published": "2026-12-17T22:10:04.000Z",
+      "q": "우회상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
       "title": "[저PBR 기업 승계 셈법] ⑤ 이재현 세금 변수는 CJ 아닌 올리브영",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VWVhLRU9YYWlncGY1cGtTcnFZUlFITFFBTk01cENMdzZvYVBFNTdQdko0dXlBNWpYZXJDeWdrNmxNWUp4NExQV2M1a3ZadzFlX2NxNkFDLU1TU1BVbjY1V3lQWDVnV2Yy0gFsQVVfeXFMT1JkcmlFWDVyTURkTjBQSUF4YVZ6YnhvY0VIeURpVFBkWVdTRDAwU0pPQzNBOFEtalluclNvWTZpNXZPNENfNXNHUEF6X3IxNlRyOXVFNXAzR0tSSnJ2UGVjVG5la3M2ZUZ6NjFT?oc=5",
       "source": "블로터",
@@ -4532,6 +5979,28 @@
       "source": "뉴스1",
       "published": "2026-12-17T22:00:00.000Z",
       "q": "반도체 기판 증설",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "한국투자증권, ELW 236종목 신규 상장 外",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92RHY5Smg3dHVMMlhoOWlENUJfMGs4QkU4VFFNalZockFVc3pBdWZsZ1ZSc25NOGFJTDZoakM3VlB1b2xNYW9YamNlZC1DMkFMQjJzQVo3Y0hQQlpFc1duYnk4WTBqaDhl0gFsQVVfeXFMUHR3MmJxYlJ3dk8xSFJjWlhPNUpSMjhlZnZLYUFza1VHUkdUMUU0cUhTMksyRnRBaHNPbFowdWQzeWxianZvQTFSdHpFVWRpYTRIYldjVG45ZS01N1VlOV9xdGM3Z3Y3N2tNV0oy?oc=5",
+      "source": "리얼캐스트",
+      "published": "2026-12-17T22:00:00.000Z",
+      "q": "코스피 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "한림대성심 휴머노이드 로봇 병원 업무 배운다",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xbUNlTVJJZXdSVUxXZDQ1ME9BUW5LaEFjcWNtQXNCZ2NtNFdRMjBxYU1GYkRDTjVBd3haaElqblhkdEpBc05ZLVZrSVBnSkNRRWt3aDdNY3BnS1RYUi1OQlE3M09pVGNEOW9VNHZlVnVjZw?oc=5",
+      "source": "메디칼타임즈",
+      "published": "2026-12-17T21:50:18.000Z",
+      "q": "휴머노이드",
       "related": [],
       "weight": 1
     },
@@ -4598,6 +6067,17 @@
       "source": "데이터투자",
       "published": "2026-12-17T21:26:29.000Z",
       "q": "스팩 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "Caesarstone, 챕터11 신청으로 Nasdaq 상장폐지 예정",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90cUtYZE9ON0F6dmNTbFlIYUk3eFk3ekZEVm5hOHh2VlM0eDFueHhTeFlEVzFJQTRzbTFmVFZ1bGhJVW1XaERXU3hvNDcxVjF2aWxRYXFROTNVVHdtQ2RZaFRIQ0dMSktQSE5TdW5DODA?oc=5",
+      "source": "Investing.com 한국어",
+      "published": "2026-12-17T21:21:00.000Z",
+      "q": "상장폐지 요건",
       "related": [],
       "weight": 1
     },
@@ -4675,6 +6155,28 @@
       "source": "팜뉴스",
       "published": "2026-12-17T21:00:00.000Z",
       "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "외국인, 11월 국내 주식 19.9조 순매도…석 달간 65조 팔았다",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ITVVVaHFYQ2tXclFrcHR2dm90QTdWZkJKek1DZ0xJalNnUkpGQ0JRMnZxN243dzRPQjJDOHBPeDFwLWpUVmRNdGVHZU4tT0xPQ2NHcjZyXzB5Z1NNU180?oc=5",
+      "source": "뉴스1",
+      "published": "2026-12-17T21:00:00.000Z",
+      "q": "코스피 상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "엔비디아 청문회서 뭇매 맞은 러트닉…시종일관 '남탓' [글로벌 뉴스픽]",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13dkxYaktWZGZYTjNsUkdyYUxuSWZ4NUhLSThyYVp3OFZzV0l4ckJQSThaR3o0dDVuOVZHOE0wMjBvY2xKbklHdlRhNTBkaVlqMXNn0gFYQVVfeXFMTUJwaFlIbTMzY3NMZGRub21mYzlJSlFDV1NrUm1BS1ZmZlk2WmFTcWM2NHNpVElhcDVEQ2V3S3hGVmpBTGN1N1BiaUNyalB3SWc3TmFueGQzMw?oc=5",
+      "source": "SBS Biz",
+      "published": "2026-12-17T20:59:00.000Z",
+      "q": "엔비디아 로봇",
       "related": [],
       "weight": 1
     },
@@ -4800,6 +6302,17 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "제약바이오 시가총액 미달 일단 숨돌렸지만…'경고등' 여전",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TWGdYb3V6LVZadDNXY0FIRmtLVVktVmFxbFJRQmFkR3A3WmZKQjZuWnppZFV5S3VDcXZia2dBMGpNQlRuRGViRTJ6eFBldElINlhVV3BRMnhNTmVjcWh3aUhrWVBLOTJXaDRjSkI3ckdYdw?oc=5",
+      "source": "메디칼타임즈",
+      "published": "2026-12-17T19:42:58.000Z",
+      "q": "상장폐지 요건",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-18",
       "title": "[美특징주]암홀딩스, 앤스로픽과 피지컬 AI 기술 개발 협력…주가 10% 급등",
@@ -4818,6 +6331,17 @@
       "source": "SBS Biz",
       "published": "2026-12-17T19:35:00.000Z",
       "q": "IPO 공모주",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "(설명자료)정부는 철강산업법의 차질없는 이행을 위해 후속 조치에 만전을 기하겠습니다",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaVlzTTkzRENMMXpBVWlZckhrVjRib2gyMWkzc19FaTF4R3pHY0hZLXkxcG04ZklSdTJ4TS0wYkVwdGI4QUJfVk9sSURtX3h0ZzhMeTNGLTNrWWphdmVnNU9tcDJ1WDNScnlLVU94b0w1WVFZTHhqMldDdWVObUw3NGZPNGwtYi1pNTY0?oc=5",
+      "source": "대한민국 정책브리핑",
+      "published": "2026-12-17T19:20:04.000Z",
+      "q": "중복상장",
       "related": [],
       "weight": 1
     },
@@ -4873,6 +6397,17 @@
       "source": "초이스스탁US",
       "published": "2026-12-17T18:09:16.000Z",
       "q": "테슬라 옵티머스",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "삼성전기 신공장 찾은 엔비디아…패지지기판 샘플 투입식-증권플러스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9telBfblF5d0FQUjhZUWZQT0Y0amdFOV9ubzVldEo3OV92cmxsMm10cUI1SThFanVqTU1rUnQ4eWE5aGpJV2dHS21YdFRvaUNtQ2VXM0Jqaw?oc=5",
+      "source": "증권플러스",
+      "published": "2026-12-17T18:09:00.000Z",
+      "q": "삼성전기 기판",
       "related": [],
       "weight": 1
     },
@@ -4954,6 +6489,50 @@
       "weight": 1
     },
     {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "삼성전기, 세종 신공장 현장서 엔비디아 만났다…패키지기…-증권플러스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00Q2UtUi1aYUJGNFJ5Vi00R25KSjFoZklWTl93dUs5aVhyNW0tb1lHZGxvVHkzZVVNQ3F1a2xNbDBBNU5WWmVMMThvYnl2TTZTSm9EWV9SVQ?oc=5",
+      "source": "증권플러스",
+      "published": "2026-12-17T16:10:00.000Z",
+      "q": "삼성전기 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-18",
+      "title": "삼성전기 찾은 엔비디아 경영진…‘루빈’ 기판 양산 속도…-증권플러스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zX1NGSXZ3dDJUb3NwNGxndFBSbHd4eXdPTlcxc2dZQ3VHQmlFdjhnME1ldDJJTXBwNGlyblZJSnVPUlczTi1TRTFUMjUwWldGdnlvT2I3Yw?oc=5",
+      "source": "증권플러스",
+      "published": "2026-12-17T16:02:00.000Z",
+      "q": "삼성전기 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "[미국 특징주] 中 아이치이, 나스닥 상장폐지 위기에 ADS 비율 조정",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fSThsR1lobkl5SkU5dVN1WjRBWkhlYzVQTDZ3N0hDdUZ5Q3Z1ZnRCYTBzekd0YkFzNnF4NzgxWTZ0MjJ3b3ljV204aS1fbFNORXlpYUFDMFY4ZlI5?oc=5",
+      "source": "뉴스핌",
+      "published": "2026-12-17T16:01:00.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-18",
+      "title": "제우스 9%대 상승·한국피아이엠 9%대 내림…로봇주 방향 갈려",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KOTBRc3JqQVRaam1KWm1nRURGcUZmWkFsSUZPT2JYNmdEdHpveXNMSWJYSVJrbVpEOElGSzF5bkNKS1ZidE9Qd3VrSElpR2JIRGZFcWE1eVcxQUJPRGVISVlwaUNVQXI3?oc=5",
+      "source": "CBC뉴스",
+      "published": "2026-12-17T15:55:00.000Z",
+      "q": "레인보우로보틱스",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-18",
       "title": "경기의회 미래과학협력위원회 로봇산업 현장 찾아 피지컬 AI 시대 준비",
@@ -4983,6 +6562,17 @@
       "source": "로봇신문",
       "published": "2026-12-17T15:34:47.000Z",
       "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-18",
+      "title": "진원생명과학 전망 상장폐지 확정 및 12월 22일 정리매매 일정 브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbmdvYnNVMG5UOGVZTEZxazJpZFRNaFozZExIdmFlb20wYWFKM1laZmZNUXpVTS1WTWgxOEp5SkR3Z0JPOFVud2ZoLWp3YWFiSWhkdFlVZDF3WTd6c3pUYTZtc2c3VXh5SUZqaDRXWnBmUG56aHBtMWo1VEN4MHNYWWRhX0pObTJpaDE5elk3MGE3dUV6ZzhKWm94dW5vY2lVaFhwYVhFSTFKT28?oc=5",
+      "source": "블로그차트",
+      "published": "2026-12-17T15:21:53.000Z",
+      "q": "상장폐지 요건",
       "related": [],
       "weight": 1
     },
@@ -5165,6 +6755,17 @@
     {
       "topic": "physical",
       "date": "2026-12-17",
+      "title": "(자치행정) 한국로봇융합연구원, 포항 펜타시티 1만5700평 부지에 본원 신축",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55dWJSWEg3QVhkY1hWNTNITmx0SzF6bzctaENHaHlZb2VkbnluUUtzcml3QWI4Q3FVblV0Vm1ILVZaLVNyQVg4ZV8zQ19ZeUtmek5tR2x5S2hmc3lJOUh2enZ6RUt4QWhiWEVLQg?oc=5",
+      "source": "콜뉴스24",
+      "published": "2026-12-17T14:00:25.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
       "title": "아차! 바닥 떨어진 부품 줍는 아틀라스… 한 걸음 더 진화",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qbzdZR3JOU0UyYlJ0YmszTTV0Y05Gc05IZ25ZUmVqUzk0Z3J4eGllQWgtaGlOa1JLakxmSU0xQWt5Um9ra2tHeXpuVjlCQVAwT3hHbEx2WE0?oc=5",
       "source": "세계일보",
@@ -5269,6 +6870,17 @@
       "source": "Korben",
       "published": "2026-12-17T13:00:07.000Z",
       "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "모델솔루션: 누가 지배하고 누가 소유하며 얼마나 큰가 · 개별 기업 · 한국 기업 ATLAS",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yNVBKYXptZTU1dFBlYVdJalVBaGRkSlIyYUFGZGp4UDIzcUlsLWttaTlBcDdmMUlPeE4xRzgxTndEYTRseWtjcEt4c0ZKZ1BnOUNjR3ZfTlFzUQ?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-17T12:51:00.000Z",
+      "q": "중복상장",
       "related": [],
       "weight": 1
     },
@@ -5579,6 +7191,17 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "폰드그룹: 누가 지배하고 누가 소유하며 얼마나 큰가 · 개별 기업 · 한국 기업 ATLAS",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zbzA0MDVsQktBQnBVckg4XzM4Sjg3SlAzWTd4UEx2N2ktV3pzb0d4djZqNl8ySkM4ajR1SjdFVlpzOU0tS21mTEh0Q2RNQVA5OGYtc1NpYlRuQQ?oc=5",
+      "source": "Seoul Economic Daily",
+      "published": "2026-12-17T10:55:00.000Z",
+      "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-17",
       "title": "대경경자청·경북도·포항시, 한국로봇융합연구원(KIRO) 확장 이전 업무협약 체결",
@@ -5700,6 +7323,28 @@
       "weight": 2
     },
     {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "인공지능이 '두뇌'와 '몸'을 모두 갖게 되면서, 로봇이 세상을 지배하는 날이 머지않은 것일까요?",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQalBKNlVONEd3S3ZPZjhSZm9tQW1WWUZXYnRyMzM1b01LeG03SERmbXJjSlN3dDNrR2Iwd0tPbm1aSFcyUDR6dU5pVU55VVgxOVNvR1F5RWZqZW9rdl9fTmdjNWFQakVNVEhxQjNxWEY5VWpkZVc1c2dtNWRXekI2MTZGNlFzSEF0OFRQNEk4MDBHWDczclVXN2wzWVhfRUVTUDdr?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-17T10:07:48.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "롯데바이오 JPMHC 공식 발표…실질 수주 성과 시험대",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HS0c0X0V3Y0lpUm5hSnZQXzN3VFJ6eVYtUnlaS2g3bkN6UVF3S1hnVk1tM081XzBJaVlvV2IyUm1wc0ZSR0s3U2Z5bDdNbEFVTkNHV1FWVmJSNW9HVHc?oc=5",
+      "source": "뉴스톱",
+      "published": "2026-12-17T10:07:29.000Z",
+      "q": "산업용 로봇 수주",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-17",
       "title": "12월 17일 장 마감 시황 | 코스피 5,153 기관 매수에 2.26% 상승",
@@ -5779,6 +7424,17 @@
       "source": "이코노미블록",
       "published": "2026-12-17T09:40:00.000Z",
       "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "구미시, 국민행복민원실 최우수기관 선정…국무총리 표창 수상",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yQlN0Uk5lcENLbEZkSHN4ckZFMUJEck9fVDl2YUctMXJ6Z3B3cWtCWEo2V2tzempMUzRyNEdudVVncXhJQWlkelR2WjdyUl93UlJLcG9mZmRzNk9TYjgyOU51UQ?oc=5",
+      "source": "경북 탑 뉴스",
+      "published": "2026-12-17T09:39:59.000Z",
+      "q": "LG이노텍 기판",
       "related": [],
       "weight": 1
     },
@@ -5903,6 +7559,17 @@
         }
       ],
       "weight": 3
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "[Biz 포커스] 비톨에 인천석화 50% 넘긴 SK이노…‘재무 개선·원유 다각화’ 일거양득",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52aWtFZVNIamRGZXd0NGlZTGoyOFpaTlFBUEQwTFdkMGZsYUJqbG5YVXluc0hvUkIzOVlqY1dMUHBaS09Ja0ZKdzNuaGJEc0JmbkVnbTZEVkZmNFBPWmpmVlZ6VVlYdEhoWnZ4Wg?oc=5",
+      "source": "뉴시안",
+      "published": "2026-12-17T09:13:00.000Z",
+      "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "physical",
@@ -6048,6 +7715,17 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "베셀 작년 순익 7억 줄여 정정, 자산 처분 흑자로 관리종목 벗어날까",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tNUI3V0RLNFZWQkwtamZmbjZ5RFlWamRXdGxHay1qc3Jyd3o1WnVkVWFXQzhyTEtZTUlUYWt1eWZ2OEhKTWQ3YmFUN3d4cDh0ZDBPUzNYdkRSZ2ptX0dnN0RwWEREOFNpRDROVGdYdUI?oc=5",
+      "source": "리드경제",
+      "published": "2026-12-17T08:45:00.000Z",
+      "q": "상장폐지 요건",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-17",
       "title": "포스코 고규소 전기강판, 외부 아이디어와 만난다…포항 기업에도 열린 협업 기회",
@@ -6099,6 +7777,28 @@
       "source": "디지털투데이",
       "published": "2026-12-17T08:32:11.000Z",
       "q": "우회상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "충남 AI 직업교육, 국내외 교육기관 벤치마킹 잇따라 - 보도자료 | 기사",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TWmNJcVgtRmh2aWxmTTh6MDFBTm9KUTdoWGR3OTVzN2RueW96Sjlnc1pUZk5jODMzaHU4UWNURkRuaGRKcVVvR0FFNkk2OUtHcEExTk1Mb0VoTGwxLWhR?oc=5",
+      "source": "더팩트",
+      "published": "2026-12-17T08:31:13.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "시총 미달 상폐 구제기업, 정리매매 이전 주가로 거래재개 추진",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ydGZCeHh6d0VoaUpDSGgxTmVrQkhoaHR3VFB2QkYycEhnbDNyUHd5TWVMcU4yR2tqc25VMTBHZW12cHZSb01sNWJoaFNWTExYZ0NOcTRyWW5iODJFdFNtR19aTDZQWFNiUjA3ZzFmRkw3dw?oc=5",
+      "source": "KB Think",
+      "published": "2026-12-17T08:27:56.000Z",
+      "q": "상장폐지 요건",
       "related": [],
       "weight": 1
     },
@@ -6188,6 +7888,17 @@
     {
       "topic": "physical",
       "date": "2026-12-17",
+      "title": "NEURA Robotics, 슈투트가르트에 산업용 로봇 훈련 센터 설립 계획",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTd6TmllOC1uTDQtZkFDUjRGU1REdk5ZaWwtYzJCRndYYjFDMHdGbTIwakc2N3o1bzc4aUhfQkZFXzlWeFhiN0FheDM2eU8yS3kyOFpSOUJ5aDRfdnBTVlgwYUlrVWI3S01LVDRsYXpZbGZXRmowMUxFNXpiRnpxN2tVMEtza1hNMzNVSXQ5ODJDX3A4RWc4?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-17T08:15:06.000Z",
+      "q": "로봇 파운데이션 모델",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
       "title": "삼성전자 레인보우로보틱스 인수 미공개 정보로 수십억 챙긴 내부자들 무더기 기소",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GT2JjYlYzblVsOUNpRDZUSVR5bXp3NWhrWkd2a2hVTDlnS1R6VzdPUzV3empUYW0xTzlVS3VIeFFMWndFYng1d3ZzczQ3SUVKazhZb2JHdWNBcE9tYmExaVlCR1c5cEFrOHJodw?oc=5",
       "source": "생생비즈플러스",
@@ -6233,10 +7944,32 @@
     {
       "topic": "physical",
       "date": "2026-12-17",
+      "title": "교육|문화 국경 넘어 주목받는 '충남 AI' 직업교육",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTkJ3Z084WGZ0NkhoR1E4OWkzSWZGQWlyRlREMFZRRTg2aWpZYmZCNnd4WTVnX3BzUGs4WTJXX25hQkNFQWlYbk04WXFBdjNpcEYtVG0xbFhMMnJScS1QbGtEMlg2NzVEY00zYnhKWVpCSWx1LWFEcVh4c1lEV2JHMTQ4c0hKQQ?oc=5",
+      "source": "뉴스케이",
+      "published": "2026-12-17T08:06:34.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
       "title": "가천대, 교육부 발표 '2026년 학술연구지원사업 우수성과 50선'에 3건 선정",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLUEhicUpIMERSd0ZqYlphc1FoaDQ3WDZRQjR4OHA2UHZ2M253MEFlMmw4bi13X2M4bTFFSXBaUDVHcXdtVjl3emhReVFuLXloalZLRw?oc=5",
       "source": "데일리안",
       "published": "2026-12-17T08:02:00.000Z",
+      "q": "협동로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "동서대 소프트웨어융합대학 6명 SIIF서 금상 수상",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1nc2xjb05oMGtrbEl2WVBQZk9ZR3kyTEtxZHhucHBTQ2tFY3FKTzBSWG9DS3NaVkFXWFVXVjM2VGk3VEJibHJWZ2pPanZEZ1FLSFNqMUJNdXZzcXhzZlVFbmJpZjlrM0x5NkHSAW9BVV95cUxOWGd1dlVkQm1OSnEta3JLZ1RaT1NCNFpwM1pjODVBREtPVzRBUVpzVklCc0p4VGdyQXcta0ZWMEhrXzFkN1RneHlvNWdLdHRFYTFhMU5NN3hoRWltWW5mRnh0ZlFPX09FYm12dGhBcTQ?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-17T08:01:28.000Z",
       "q": "협동로봇",
       "related": [],
       "weight": 1
@@ -6260,6 +7993,17 @@
       "source": "전자신문",
       "published": "2026-12-17T08:00:00.000Z",
       "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "자동차용 인쇄 회로 기판 시장 규모 및 전망 보고서 2026~2035년",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcmpGSVBnYzlYenNqVGF6WVhpQWFaaU1hZEhsMHc2NUFMNXJFN3d1TElSaU5kT0hpWmQzcm4yNFZXMFhpd3FvTmxGTVUtSE01aElrT25FSWRlSlNBcFlpLWFEeXFmZlZFTmFnbGhfcVZUcnBjXzNod2F5c2dQNnBRTkpzbFpZVGNvd2ljYUZRa1Q?oc=5",
+      "source": "Global Market Insights",
+      "published": "2026-12-17T08:00:00.000Z",
+      "q": "PCB 기판",
       "related": [],
       "weight": 1
     },
@@ -6403,6 +8147,17 @@
     {
       "topic": "physical",
       "date": "2026-12-17",
+      "title": "[단독]현대차 중국 사업, 장재훈 부회장이 이끈다..'로봇 손' 연구조직 신설",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zZ1NERjM0RVh5UEtaZGNZdTVkZkRrWVBNbURnS0cxVV94Y1RzM3RMc3JjMWxvOHczTnZWNy15cE1HcVgzVGxXenMtb0hjYzRqb3pQamRjbVNYNHhrc0Qzbjg1OXdhbTBlSm9abtIBckFVX3lxTE5PSnpyTXRiM3JkWHI4bmNGUXdYVUdERmloQnl2bXVWSG1kcUhsYjk3LXd5RGM0VFdXdy01VHVTQnNOWEY3ejFlbmo3bDlMOXRYRUEzSklCNk15cjV0bThMdWRKSzMwZk9OYW4ydlI0OFl6dw?oc=5",
+      "source": "머니투데이",
+      "published": "2026-12-17T07:52:20.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
       "title": "유진투자증권 \"로봇이 연구실 밖으로 나온다…레인보우로보틱스 생산 확대 승부수\"",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1aWM5Rl9ZanlMc2dqVFlBRVp5aUdJRzkwUzM1Q19ERTA2OFZ2ZTJKa19BY2t2NHpueGgzeXFaTlBSSW1ILUxybXVQY3liWnFhaEFTNS1yZU5CdkdWaDFrNGFuX0xQb3ZrVHdrYWNnWUhLTGs?oc=5",
       "source": "핀포인트뉴스",
@@ -6468,6 +8223,17 @@
       "source": "데이터투자",
       "published": "2026-12-17T07:46:16.000Z",
       "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "JW Holdings, 한국에서 XtalPi의 자율 실험실 사업화 추진",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXFlMGJVb2FyTnhCalpVU1AzNzI2My1uVldFRWIySGdNcHZDbDRtbE00QU5UaFdVak5jZmtvTFhQcUk2bHZfbWFSQVdCMkU4YW9xdjVGWk1paG9vS0hGZWV2bTR2WGNjeENTdFhKeTVsRmRKYmkyazFmbFlaZDdjaG8zRmdrMjMycmdnZm9zcDRmVWtnRGJZ?oc=5",
+      "source": "Unite.AI",
+      "published": "2026-12-17T07:42:04.000Z",
+      "q": "로봇 파운데이션 모델",
       "related": [],
       "weight": 1
     },
@@ -6598,6 +8364,17 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "[포커스] 최태원 회장의 헤어질 결심",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pNnZ6OUc5eUZVeW5hWGVNU25PajhfR2tmYkltQVVWOXFucmpCVGRoTDVHbUYyWUtQLU9QZk9yMnN3U0tHSGZDUjNJZ1lCZ2NlZFVfVUFscXRIamsydjBraEhibTZvblRnMUtobURhZ3pHZzA?oc=5",
+      "source": "오늘경제",
+      "published": "2026-12-17T07:31:16.000Z",
+      "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-17",
       "title": "이비덴·무라타 주가 10%대·6%대 폭풍 상승 마감",
@@ -6683,6 +8460,17 @@
         }
       ],
       "weight": 7
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "언론진흥재단, 신문배달원 2182명에 방한용품 지원",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNUN2UVpvNG9HdWNFbFVWVGtVRE9SSHppNnN3SXB5ZS1MRUJLcUFIY0MtTjluUlFWYTdaa1pEVnQ4aHdZU2ZmVFRFMmdNUktyNWZjTjNJQV9YTC1ERUktOGdONENEWkx3ZExfc3FCdXltWU3SAXdBVV95cUxPdUxFZm1MRlo2Rllob3VUZzdEUDVqTHRwak1LQlI5UVNNUkF6ZTVyY3Rxb3V2OERaTXZRbmVhdkNKeno0aXhXTGFGRV9iR1I0QTZ4aW1MZ25UMTM0R3JuajhGc0JiTlpYbEFQOXZmQklmTkNOU2Z4Yw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T07:26:02.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "physical",
@@ -7000,6 +8788,17 @@
       "weight": 1
     },
     {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "박주미 결별까지 기다려줬다..날개 접은 아시아나 \"축복 넘치는 선물\"",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaUFRclhlZGpmVzVZX2dtNDFuM2dQNUlIeE1SUHZ2bUlWbFZYU0hPZXJRU29OTFpuQ05zeXYtTUZlMmhpQzAyQmNkMkEzZUpTVWo1MDFKVUFMM0lGTXBXRWFFTWY3U0pmaUxma21FNGZNQ3BCQUd3V2g0SjBqN2kxcVlacTJCVnZtRXNRcFViSjZicUXSAacBQVVfeXFMTW8zaFBkc3dZelVwaHVOWGVvclpPVEdxbjZyRzQxLVZDMGNxbmdKNUpaS2xsYmx3a1RNZnlmSU9DM1V6STAzdXdieTFvT3dMUEx5NGhVSmFYb3pBeVY2N1kwZ1B3REMzSXg4cDhqOWFTT3pCdjhKcnAyWWxxUGZTTTZaME5TX1d1VE1ObzU5RWhJcDh6YzJQYWJrcE1ZVTlfNl92NVRrZUk?oc=5",
+      "source": "Chosunbiz",
+      "published": "2026-12-17T07:02:00.000Z",
+      "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-17",
       "title": "삼성전자·레인보우로보틱스 미공개정보 악용해 24억 챙긴 임직원 등 12명 무더기 기소",
@@ -7094,6 +8893,17 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "고위임원 방에서 M&A자료 빼내 투자…삼성전자 직원 등 12명 기소",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1La1lSTGFKV3JELVRhNVNZZ1FSZEJJYnZUWUNDUWFTOVBvc2pmUVdsWGs2MGdpRmg2dktVa2pHRTZuNDRVR2c?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-17T06:51:01.000Z",
+      "q": "레인보우로보틱스",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-17",
       "title": "[마켓H] IPO 주관 시장 지각변동…삼성 약진, KB 주춤",
@@ -7101,6 +8911,17 @@
       "source": "한스경제",
       "published": "2026-12-17T06:50:22.000Z",
       "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "로브로스, CES 2027 참가… 휴머노이드 원격조작·피지컬 AI 기술 시연",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rMTJ1SGtMS3dHSWRLdk5tSTVzMVpEelJnUkp6QkVBYmN0cW9UWko3SllZbUU0Q2ZBRlRtck5RajUyVVg1OEVlX2tabnJDTVpfTEhmRzNJZ3FtczRwOWtOS0tvMm1YQ3l10gFsQVVfeXFMT0RiNUh2WjJ6bkM5blVsTFRzWXlITlVNQmpzaXlnb1NOUmRaWWF0SFF1WnBjcERkM29SRFliUThvWVZ5bjdxM0sxTk9Bbm4xTUFpT1ptODJWeVFiOHJ6OVlfRnlUWmtFRVhVVW1Q?oc=5",
+      "source": "스타트업엔(StartupN)",
+      "published": "2026-12-17T06:50:14.000Z",
+      "q": "휴머노이드",
       "related": [],
       "weight": 1
     },
@@ -7215,6 +9036,17 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "왜 업비트는 미친 듯이 상장을 시작했나? 인수와 상장은 계속될까?",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12UWFJTE9zQUtPLThjR1d3Uy02MUhGNFVwUThJNUJkVmNtbjhjUU1RSEJXeDVmTS1PdEFra2Jrd2swbDVQWlRZZnRITUFwVzZuRW9UVVRyU19LTDE0UUVITThDRzM0STNyMG5aVEV3cWxYTEtWcmQtUktabGUwMUU?oc=5",
+      "source": "PANews",
+      "published": "2026-12-17T06:40:34.000Z",
+      "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-17",
       "title": "포항, 철강 넘어 로봇·AI 산업 중심지로…610억 규모 혁신거점 구축",
@@ -7233,6 +9065,17 @@
       "source": "네이버 프리미엄콘텐츠",
       "published": "2026-12-17T06:40:00.000Z",
       "q": "기판 수주",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "삼성전자의 로봇회사 인수 정보로 주식거래 前직원 등 12명 기소",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hQjRYdUVHQnhNTU1RR0p0Sko5N2ZHU1M4dFVlQ3hDbEpXS2tGZU15YXNOUDJPTk05MTBmZTZiTXlreVcxZmpneWRjejBqa1lxcHd1Nlh3cGUxWU4wNEJ3WNIBYEFVX3lxTE5hQjRYdUVHQnhNTU1RR0p0Sko5N2ZHU1M4dFVlQ3hDbEpXS2tGZU15YXNOUDJPTk05MTBmZTZiTXlreVcxZmpneWRjejBqa1lxcHd1Nlh3cGUxWU4wNEJ3WA?oc=5",
+      "source": "연합뉴스",
+      "published": "2026-12-17T06:39:32.000Z",
+      "q": "레인보우로보틱스",
       "related": [],
       "weight": 1
     },
@@ -7299,6 +9142,17 @@
       "source": "이데일리",
       "published": "2026-12-17T06:32:32.000Z",
       "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "LG전자, 韓·美 이어 中 가전 공장도 자동화 박차…인력 효율화 병행",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NYXRJNDdzRzhLQ282UEpZaG9vSkNkOEljenY1c1B0WGRnNTNobVBlb1lwcmRDc3FmejRLX0NxNjZ3U0F2c1F6aE93Yw?oc=5",
+      "source": "Daum",
+      "published": "2026-12-17T06:29:58.000Z",
+      "q": "로봇 자동화 공장",
       "related": [],
       "weight": 1
     },
@@ -7498,6 +9352,50 @@
     {
       "topic": "pcb",
       "date": "2026-12-17",
+      "title": "한수원, 취약계층 300가구에 연탄·난방유 지원",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtV3d3cWgzeTZXSmYxVlVaSkoyYWkwNGZVNEE5X1NjLWxvaFUtNDJ0V1Awdl9CeV8xS243UnRlM3M1dkVhc0M5RXpKTnFPbXBQOGdOWDVTYzY2b3NfZUhmU3VVVEtzSDRBS1hkZzNWR3BmWDDSAXdBVV95cUxPVG5uTUpiQkhHZC10RVNEZlVVMzB5WEtYeXpZR1NRVHN2UWJmbG5ES0VuN1V6dUgwdDY3MGg0XzdNQlhFR3MxWUU3aUhXSzF5RHMtNUphSEJaSXEtcTF6eWNCUVJaWEpKOERiN1E0Vnk1VVdyZ2w1NA?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T05:52:58.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "XR·디지털 트윈 투자 확대…국내 VR 수혜주는 어디?",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBNklENTJGc0hsOW9GTTc3eGg0SmNSLTlvdDZUZHpHRW5fSVVtSmYxYUVydDhZcGJoRDBiMUFwZVVqNUN2N2JkaVhubXl0M1JrYXp0OUlLWEg1TVJoUVV4OVpfeGtocUhEOE01dkVwWHdjV3PSAXdBVV95cUxOS0luQnF1UVNjb21XUFpiMG1ONy1sQnB5MkVhVFl6ZHVtUVR6MzNaZk8zSTR4ZmJLcWd4YnpmaDJiMDB3UXBuM0wzZVhDVXg1amxKUW5ocHNWemRCak9ZS2dzQjNQLXNsaTFTdVM0aUFOU2dlZ3V0TQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T05:48:24.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "디스플레이 주도권 교체 신호탄…마이크로 LED 관련주 몸값 뛴다",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GZUM0V2RiWUR4VzFjWnhDOEh1T3hDZGN0dmVCVmRlRTZZb2d5NmV3engyTFZnTDRiUXROVExnMkpHcFQ5eTM2UVVwbnlPVXNqRkxiTFIzSjdYbVRhNE0wU1dwV1RtWk1mZXJ0TVZmZi0wNXPSAXdBVV95cUxOSTJLT2dBMEQ3QTJ2eWMzemt5Y2FxdEY4bE0xdFVNaWczYm1haGhSLXZOSC1qNEoyQ0pNbml1OW4tTXFsbUtlVlI1MWE2RHBnZURrMGtIcDd6RVg2ZG9LM0dEVWRSZkkyYUdxVUFtaDVObE5XOFBCUQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T05:44:34.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "a16z \"2027년 AI, 화면 밖으로 나와 공장·하드웨어 바꾼다\"",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBZklpVXJZckRVamJfTFZraWc4c0E5QndFQTVsblR6NFU3Y2NUZ2hVS2VUYWVWRTYzV3RJckVrNmI4NmQxR2V1azh4Q1pvekR5Zlg0dXRkSdIBXEFVX3lxTE9lbmZnZ2VxZjdlRVAxYUduVHBCVTBvZEQybl8zVGdPYVVnVXhWcllVVk9UMVl0SWZDOWlmeUlDU3UyOTQ4T0FPZWRZa3lsNnNqQngtNElOX09RNG5F?oc=5",
+      "source": "토큰포스트",
+      "published": "2026-12-17T05:43:20.000Z",
+      "q": "로봇 자동화 공장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
       "title": "삼성전기·LG이노텍, AI 기판에 베팅…2028년까지 공급난 이어지나",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WRGZPTldyeDRpdHJya0R2eDByNDJ1YWZOc3UwSnNRWS1vVlp3ak13cEhSWl9fXzdKMkFvYXNZOXI0N213Mkp4R3I0eFEwakhsNVh2WVZ4Y096RVp3MDBlU0doN1BDTXJnaE9LUGNn0gFyQVVfeXFMUEU1TDB1UnhaOW5NM3pBbk5wcVhyek02aHlLM21UQTJwNzBLQm5OaGdud0EwUDdWQUpIZlc0Q3VxbXN6TENtdS1xWHUwWDRjRWwzU0NVTU5hc2lsdXdLb3BiWk9EeWZhaFZoV1NiUXBYVFd3?oc=5",
       "source": "팝콘뉴스",
@@ -7548,6 +9446,50 @@
     {
       "topic": "listing",
       "date": "2026-12-17",
+      "title": "[분석_상장유지 리스크 ⑪옴니시스템] 3분기 영업흑자 전환에도 주가 미달 관리종목... 액면병합 뒤 상장유지 시험대",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBZXzRKMEhRQWw3Y2VaMGlFU0FRemhsV2drSTZHWEZQZmk0Ny1RdHhCLUFfNmxNWmJpdUE5U3QxTF84WnVkcDBFQ3ByZlJTZldXUzlha0pVOVladGd2VDBMQldabFgyemtXX0hnUFFNVmg1OS1k?oc=5",
+      "source": "뉴스워커 인사이트",
+      "published": "2026-12-17T05:37:04.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "포항시민이 뽑은 올해 최고의 뉴스는 ‘글로벌 AI 데이터센터 착공’",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IVV96MkJRNkpsNXpTZ3g2QmZneXBnWGp0c2xJQnliak1nbE1CUm5wY0xOc0xWZE1fZmFYNVhoTnpYSjNLaWZEZGRTVzktWGR1RjJXX3VBSW1oaW5zRzBRVFBMMWVEbzJRbWlPU3NsVWNYUQ?oc=5",
+      "source": "스포츠동아",
+      "published": "2026-12-17T05:35:22.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "남동구, ‘한국 관광의 샛별’ 선정",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1admNGZjZMWXNDd29BZ3JtTkZEMElWdlNtby1hSmhQbG1iX0xxU2hVWUZTZ1p4OFppUFJxMTNLaVdpc3RQT2VwVXRwR3BwZy1GOVVkakxR?oc=5",
+      "source": "인천타임스",
+      "published": "2026-12-17T05:34:28.000Z",
+      "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "이선엽 \"반도체 다음은 로봇…美가 중국 막는 곳에 기회 있다\"",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wWnJBaFBhYzBlbDVXdXRJcXhReHVPSGNPRm5oWkZBVHpQSlJiQkNUanRNSHJobXdxejgtTXpiZm94UUlYTWZ6dUd2THNHZlRiR0t1TlNZU1lHZw?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-17T05:33:55.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-17",
       "title": "진원생명과학 상장폐지…소액주주 430억원 지키려면?",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJOTR6NG5JV3F5Z0lRVDlOQng1TVEtUFhVSHRSVzYxb2xFOGxtaXNDM1hiVlBsWDQzRGVreE5PWERMc0p6NlA0OXpNTjkycm5fQmlaS0ZwWmFQZm9vTmVvSjhHS0JyQWJSai0zUtIBb0FVX3lxTFBjTzNpdFN1eDNZckQ3UjZOa2FUcUxrVjJDVlhyTlhSYjRtM0lFTXFXcDZ1NF9IVElxWS0xdFBPZ0VJajFXWmVfNUVzd1hKcURDTUlGSHVPZ3NYLUdGTm5zcVFlY1RGdFRKdC00Ymo2VQ?oc=5",
       "source": "한스경제",
@@ -7576,6 +9518,17 @@
     {
       "topic": "physical",
       "date": "2026-12-17",
+      "title": "하나금융, ESG 임팩트 펀드로 혁신기업 11곳 투자…누적 후속 983억",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vbGx0ajVOT0ZtU0pLWlpBT05xbDE4OHJLV1F0NTIyZ0REMTI5NlY1aEtsQzFCaGdRa3paNVVwUkRYcVBEV2c2Q2x0bWQ5akRISkRuTXBibk50SUc3M3N6YnQtcmg?oc=5",
+      "source": "위런치",
+      "published": "2026-12-17T05:32:02.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
       "title": "HL그룹, 자동차 움직임 제어 기술을 로봇·드론으로…CES 2027 출격",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9pT3o3bExGOTVQQjJxYlkzT2pmclRMZ3Jha1lqUDB0Sm45M1VwNUxhbmw4ZkpDZEcxM25IYTJCSHl6ak1sQzZNYVZhb3dFell6WkxkaGhEUE14eTdhc3M1bXI1c1JqcENmMGxmbzduVQ?oc=5",
       "source": "이코노미사이언스",
@@ -7593,11 +9546,55 @@
     {
       "topic": "pcb",
       "date": "2026-12-17",
+      "title": "전력망 투자 기대에 초전도체주 강세… 아모텍 신성델타테크에 '시선고정'",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Dal9NZkdVMjA2WW1yNTdYU0ZyTi1XakN1bnhia2xUREM5c1JUajByVTBxUmZGWUhobmt3eEltTEJGZFdhRmFnbmVjVi0yaUJiRERocWRhQkVlWXhiUi1aeVU1ZFR3dHM5SW92ZmU1bWcyWnfSAXdBVV95cUxNQjZuLW85dXNPRTNHWkJwMlNoMDlEOEh0M1BzemdydjZtTkdyblBLQS1zZWtFVFdlOXRtX3kwbXJ3bUhQQ01Zby10MDYyckVnc2pfWnhEczdWRmJaWk1BN3A3bC1jZXBpU3NUODV2TE1rN3ZjZkxSQQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T05:30:02.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "경기도, 어려운 재정여건 속에서도 2027년 친환경 학교급식 등 흔들림 없이 추진",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PVFhvU3dHSnV3WFBDOXNUMmNVdjlVZnpRYXhiWUs3dkpFVTliNjktSkNPOTMwSHozSE45NGNZUDZuaTZHaGxtZE5JdUhZdTZ1dGJ3bTRn?oc=5",
+      "source": "인천타임스",
+      "published": "2026-12-17T05:29:11.000Z",
+      "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "\"인수 미리 알고 주식매수\"…삼성·레인보우로보틱스 '내부자들' 재판行",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZekx2eldjb0pIYVNCc0x4VTFBa2ZyYWpOT1VpaU90S05UcnFRRUlyXzNmSHdhTGMySWZ2TUpuU0g0bXR6RDRIUW45WDlCYlVKeTdPZ24tOWdwQm5lSEhJc9IBeEFVX3lxTE5EVFhTWjNUSnRtSUFJRTNrOWRvcnAyM1N5Z1dBNVNMWGRjMEFYLURHbkdhWVVWcmZvV1Jmd0d6TS15cFpZN0s2UzlINXY5OTRnMjdCV25SUTJtcVMzcHZDSGpUOEtZa3IxMU1EY0NjQTJmdDhlR2E3MQ?oc=5",
+      "source": "뉴시스",
+      "published": "2026-12-17T05:25:50.000Z",
+      "q": "레인보우로보틱스",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
       "title": "네오티스·삼성전기 솟구쳤다…AI 서버 기판 전쟁 불붙은 진짜 이유",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JVjE5cFZTeDhMMXpab1BSMU5ORVhuU3FKNFVnRlRBVHowRWFMckR2ZU9hWUlsSzFjOXpYcEVrQ0xmZ3NrNUVBNEZaNTRaekNCU2FyLTkyWk45dnhoekExakhyUlVKTDNYcVJWV2o2S0ZldVXSAXdBVV95cUxQY3FpV1hRVWZOZmVaUHIxampUSzdkc0JNTklnajQwanJkaFpLR3BfOWVPU3VnLW95Ykp2bEJHZmhaNXFVMUFzb0pGYmxtNllaZXFjYXU1NndFU1pHb3ViZXVQTVhweUNiZmpIeUxQUVFFc1RzakF4VQ?oc=5",
       "source": "핀포인트뉴스",
       "published": "2026-12-17T05:24:18.000Z",
       "q": "인쇄회로기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "HL그룹, 내년 CES서 로봇·드론 확장한 섀시 기술 공개",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02UnU2S1lPMmE4RTNGeGFLRWM5TlVvRTNBdmxHQzY0SjdRQzJhUkVhcThxTEFJWlVtUllMbjVsWHJONjhlSFBuVnd3OVU2SVJPMGJtbGNiUC1sUkdkaVZXZUZBcDl4SnV1dlBSRFJhWdIBc0FVX3lxTE5OVjlGMVh1bmlvdTFtdktyYXRkZEp6OUppYlR5dXdmS1RmY2ZrNDFucmF2YVN1RzM5TGFVZ0VNVDk4dTJqbUM4Y19WalpqUl9sX0I0R1lXTC1wOWFpaFhxOUpwalZvbTJ1UVE0eEdFWk9Bb3c?oc=5",
+      "source": "데일리한국",
+      "published": "2026-12-17T05:23:29.000Z",
+      "q": "로봇 액추에이터",
       "related": [],
       "weight": 1
     },
@@ -7624,6 +9621,39 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "브릴스, 로봇·피지컬 AI로 중동 제조·에너지 사업 확대",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05bVczclNrcVRwVDFGMzF5Q0lQNWprMDMxX2l5VVNGRWhFckIwbVZ1WHpQWTctLUxUbk1HNnIzd0pLRENBQ1JXNGl0OURoWkhBbVIyVWNRSXlHbW5aOXJRSTl6cVhRUFVCT1E?oc=5",
+      "source": "더스탁(The Stock)",
+      "published": "2026-12-17T05:22:19.000Z",
+      "q": "로봇 투자 유치",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "[단독] 美 NMSI, 버킷스튜디오 유상증자 추진…거래재개 힘 보탠다",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRc3JESGtLSVJWdlhjSVljeWxCT1NMRTJXc3FPMUJleFdOZGVyNV8ybFZZU0wyT1dHUlU3anRHSGY2VjY1QWZfZm5GZlJybDQ5eTNHQUNEcDFfbUE1dXkzS1VNZS1YY0l20gFsQVVfeXFMUDdZamx2b21fc0gzMDEtSkNuSG92cUpYSmJYM19BbUdlRFpXQnZXZkl6a0Q3UnpTMlRUa0lxZVFhS2UxelEzWHVBeWZuNTVsR21HTGtpZkl1aXB6Nzc4OHhWakN1aXRKT1ZrT0R0?oc=5",
+      "source": "블로터",
+      "published": "2026-12-17T05:21:50.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "우리은행도 해킹 피해…개인정보 1만4175건 유출",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1R3ZwZHZiMUxqYXJlazBMbDlWOE82VTQzUVAtdW1IX1VaUnVqem1EU2xqZ2NhSm15VlhPSW9lbEk4YWViUjJZaThpWGI3VEtCTUpaVlR5ZHpPRldsR2Y1aTZGWFhMYjVwSDZWUzc3VGZJd03SAXdBVV95cUxOcHBvWU91dnJfZkdaZlYtT3Vxc0d4QnNYbmtzOXNBckhUYjRpWHpxVlRaZGVQUVg4RURneXFzeUtDY2IzN1U2dTljTUVRN01hcjRDMEgxSkVmNGh1bDlZclROMlpWUmhEWXhva21kWnRXajdrTE5kaw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T05:21:41.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-17",
       "title": "SK실트론, 두산 품 안겨 새 판 짠다..5000억 차환·1조 조달 확정",
@@ -7646,6 +9676,50 @@
       "weight": 1
     },
     {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "\"엔비디아만으로 1.4조\"…소캠 테마주 이틀연속 강세",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xU0M5MFp1MTYwMDdFS00zOGZKMFFSUmZzRUxjbVdsdDQ4aTdWVmpsbkpqQlBmeFhEMS05aDhTSVV5OTVmNDRGeDdEb18tMi15WlZ3OUlBRkI4UQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-17T05:14:56.000Z",
+      "q": "반도체 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "자화전자, 로봇 부품 기대에 상한가 [종목 NOW]",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vTzk5aG9XaFBqbDIwYklIMUMycEg5YkgxWmk2WUprU0hlemlYY2lVakM0QWVUQVU1QVI4ak9ZaXdFRHp5VjJSNW9FX3pEampSXzNwQTZZN0F5QQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "published": "2026-12-17T05:12:58.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "고령화 국가 노동력, 로봇으로 채운다…2030년 AI 로봇 55만대 투입",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9OWVhzTU1TeEJEZnc3VWhzTG5nRlM3cE56N3c0WkhTcWNNRHpwQWlUMEpkdnVJXzJVNVl2THp4M1RVMi1SRWxPeXVwYVQ4TlJnd2xXTUROa0RVdlNXejFjRFE4cHJ4TUFjNURjRW85ZUxlakU?oc=5",
+      "source": "디지털투데이",
+      "published": "2026-12-17T05:12:20.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "엔비디아 주가 119달러: 중국 칩 수출 중단, 2025년 5월 이후 최저",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOFhZWVEzbENCeDRybFpWNXlLMnhKYld3VlJ4ajZMZ1M1Wml1M2hsNTFHQUxLTS1wdkRJS3NJWXhuMmNpdEdhbUJKWmRndlNFVGR6eEpjNHFqcGs2SHVhazlqRlYzMGFMZ2t4YkdLOEZobjdIQ3ducnZKRkQxWlI0Wl82cw?oc=5",
+      "source": "FinanceFeeds",
+      "published": "2026-12-17T05:12:04.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-17",
       "title": "한국투자증권, ELW 236종 신규 상장…투자 선택지 확대",
@@ -7663,6 +9737,17 @@
       "weight": 2
     },
     {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "에스엘, 현대차 로봇 '모베드' 양산 이어 CES 첫 참가··로보틱스 전시한다",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hejhkbkt6elJiTmFMQ09rTlJKSTBuRmNOSV9kQ01fWUhzNTk4T0RLeFk2bDVnMDZ6ZVZybHZwdjZkT2g4U2V2ZW9haTRzMldMRGJiM2IxV2h6dVlIclJXXzNHTExPT0VXRngtb1k2YTAzTVk?oc=5",
+      "source": "데이터투자",
+      "published": "2026-12-17T05:08:24.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-17",
       "title": "야스, LGD 이어 中 TCL 8.6세대 OLED 라인에 증착장비 공급··TV서 노트북까지 확대",
@@ -7674,6 +9759,17 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "휴머노이드 승부수…삼성·현대차 '수혈' vs LG '정예'",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tR256ZE9jQU9Ic29aZS1FQnFTekhnSnV0MXI0Rl9PaFF2b2JBaThjTlNRbHM2MjNtTThiZDBRT0J3dVNZQWhaSHdjdnVacG95QWdj?oc=5",
+      "source": "경제타임스",
+      "published": "2026-12-17T05:05:43.000Z",
+      "q": "휴머노이드",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-17",
       "title": "삼성·LG 3.7조 투자…베트남 반도체 기판 생산기지 …-증권플러스",
@@ -7681,6 +9777,17 @@
       "source": "증권플러스",
       "published": "2026-12-17T05:00:00.000Z",
       "q": "삼성전기 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "[경남창원 AX 대표 선도공장] 삼현, AI로 '가성불량' 잡고 공정 안정성 ↑…휴머노이드 양산 날개",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9naU12dHRtTHdSOWgzM1Bxc0xScExlV2g2a05qX0NSeW42U0RhN0c2QlJSSmpkOUlJdWxnaDZsTjNRNV9MZHhHTy1rREd4UQ?oc=5",
+      "source": "전자신문",
+      "published": "2026-12-17T05:00:00.000Z",
+      "q": "휴머노이드",
       "related": [],
       "weight": 1
     },
@@ -7700,6 +9807,17 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "옹진군농업대학 제11기 졸업식 개최",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91NUtvaHBpSWlrUVR0X2d5cWNYVHB6MTBmelk5QkZOVDI3TmJPOW45Yk1TSDFpRU9WbXN1ckJfVUdlN2s0X1pYUHVQQXEyQVJ4amZoSXFR?oc=5",
+      "source": "인천타임스",
+      "published": "2026-12-17T04:58:47.000Z",
+      "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "pcb",
@@ -7735,6 +9853,28 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "\"에이전트를 넘어 피지컬로\"… CES 2027 '6대 핵심 관전 포인트'",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXaXdQNmc2RUVLcVZ1NXRGaFNqbTRnM1dDUEdrZnExYmJ3ZENSdmhPNVRFS3duSnN5VkFOVDBnMlp4bzQwUkc5eVRONmxQaXVFOGk5THRLcTQ3NUEybE5ENTR5Q19QdzBERDRtaA?oc=5",
+      "source": "로봇신문",
+      "published": "2026-12-17T04:43:17.000Z",
+      "q": "엔비디아 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "파주시, 지역 건설 공사업체 등과 '상생협력 업무협약'",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9md0tqaEhOTEF1UVVqVmN4eEJXVndkQmMzbmpIWVpnendyelMyM2VjTnctWlFNRDNGbmpJNmNQSTJjcm9CZlRITzVmNF9tUDVISkRPdDBfa1R3Qk1QUGFENnppLWRsMUtGQWFxMkVtOHNsYlHSAXdBVV95cUxPYUJXcmRrSjJRRHVsUjA5WHNVSW1jaFBmTDRKeGc3RjNsYk9rS3lyYjJGZjVTWC1iWUFBODJkd3Y4bkdjZzBuczh3WjNTVG14RjNkZ2ZZLVhLaDFROHFGREpwTW41ZkptWG9tNXQzc0VYQTBJTVdUTQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:41:11.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-17",
       "title": "에이프로젠, 자회사 제3자배정 증자 정정…누가 납입하느냐에 지분 영향 갈린다",
@@ -7757,6 +9897,17 @@
       "weight": 1
     },
     {
+      "topic": "physical",
+      "date": "2026-12-17",
+      "title": "中 로봇에도 주민번호 생긴다…내년 2월부터 20자리 ‘디지털 신분증’",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT20tWXlHRDJTcGRVbFo3ZXlsdklLQVk2OTlla05CVzdVSW1HU0xDc1I2X3FIVmRWUl91b0x2TUM1QlEzdkxpNFhqVEpKVDJKTnlONHY5WjlyaW1uZUxXdVhRd1FhV3g5V3B2a3JtZkNWczQ5Qkl6dDQwR2VNcy1GWQ?oc=5",
+      "source": "이데일리",
+      "published": "2026-12-17T04:38:59.000Z",
+      "q": "휴머노이드 로봇",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-17",
       "title": "[특징주] 네오티스, 반도체 기판 테마 매수세 유입에 급등...PCB용 마이크로비트 사업 부각",
@@ -7764,6 +9915,17 @@
       "source": "와이드경제",
       "published": "2026-12-17T04:35:02.000Z",
       "q": "PCB 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "인천시, 소연평항 준설 예산 30억 원 확보… 2027년 준공 추진",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pbmxSNjl0dmoyNUlWYW5IdktuMVVnM2duTWZCcTZta3JfTDV2T0xVZW5pbHhseXY5eWNkZ3ZvLWY4NlZHSFJ3XzNtYS16bGRjR0dZeGpn?oc=5",
+      "source": "인천타임스",
+      "published": "2026-12-17T04:34:18.000Z",
+      "q": "LG이노텍 기판",
       "related": [],
       "weight": 1
     },
@@ -7781,11 +9943,44 @@
     {
       "topic": "pcb",
       "date": "2026-12-17",
+      "title": "보험GA협회, 대형GA ‘소비자보호 총괄책임자’ 워크숍 개최",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Qb0I5eGdiZ2lDQVRqMEduUzIxWkh1LUpWaWVDT1lNZFhMdlVhNTlsczNqUnN0OTJHWnlUR3BicVJYaDFQVXhhMlJmaHoxekZteFNIYVRfWDNmWEtGaTQyeWZGOVUxVmhzVFFwNzRZNUNMNnPSAXdBVV95cUxQdlhoS3U1SUFZQW5mYmZ5Y1BYZXJuUzBZTzQ2dG5hODFDRWw3MmF5cmlaVERNcTBOZFRkblp4ZEdXZDM4dXhYZVpCSE1WWDhCYWRpQnZFSFc0Tl9QY2ZUVmlOMFFlVklzVFdRNWx6VjBxTHY4Skh5Yw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:31:58.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "교보SBI저축은행, 소아암 환아에 ‘헌혈증서 500장’ 기부",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NYUJPYlZDZTkybklVUkFVRFVrM0pUWDl0U3R3ZVU0aF9pUFo3a3ZxVmV3UkE4aDlNbFZpSURUOTFzenF6RGREUk5xYld1TnRsQnBRaUVsc21tSkg2RlJXMTNsekdqRmNxbGdrVlBRTVdlaWfSAXdBVV95cUxQNUJObVpiOVJYMV9LMkxhMmdPSVltRS1VUjdaNmhUUnNwdEJSTDRwS1B5cG1TeHJOSW9XSjI1TUJma0tyQXNBc29JaHVtNnhONzdIN2h3R2xPTkZKUGdxUldKcWhhOG5NTG9KWFBEYTJlRWtLTFNSVQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:26:46.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
       "title": "AI 가속기 판 바꿀 유리 기판…삼성전기·기가비스 랠리 시동 거나",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQWTZlOElqaXNVWFNSMzZvX2pqaEVDRV9Wdm9mR05wZzg3YWt5c1lkNVROQUhLVlMtVkxydERFS1p0OTJybFFwX2oxaDNSb2JUTlUtUUVvSDlYWlk5aTgzVVhvcWZhOTdCUnNhTUdhWFdvUTjSAXdBVV95cUxOSTdJLXdNbklDQkQ4NGxTeDkyb2Z2NENvY2JHSGJJNlNvU1RGSlREanhKdjRZLUtFdTd6Z2U5Q2M2enI3U3Q0WDZJVjRZTW9qM1YtZzd4Zzg4MDlvUUd3S3BmdHZiOWh1S0VQeU9HblpxdnJxQWRIWQ?oc=5",
       "source": "핀포인트뉴스",
       "published": "2026-12-17T04:24:13.000Z",
       "q": "유리기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "KB캐피탈, 수입 전기 중고차 판매 1위 ‘테슬라 모델 3’",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wTXM1M1E3cTJ5UTdXbEozSGNLMy1VQ1JqME1jeXR5MTcyZnIxR0FOTG5QbElOcGdPT09SSExvb2VZMXpXZ2pIRmNYWVhma01Ud2hiQXJlZnlZZ1JDaHF2NDJKdDJEeFBpWkNOWFluR25QMzDSAXdBVV95cUxQOXhfUDhnRWdLd1pQWnF2d1VkVGdGR2V6amZCNS1HTUhNTFJpNmc0OXdLdTc1bEJoVDVmVkdTbktGaHgyV0ZFTG02LVRNOHR6cnhNSnJSWDZUdzVTdm9EZGozaEhsUDNYcVpJLUt4YlhzZUpURTVLdw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:23:05.000Z",
+      "q": "대덕전자",
       "related": [],
       "weight": 1
     },
@@ -7797,6 +9992,94 @@
       "source": "폴리뉴스 Polinews",
       "published": "2026-12-17T04:22:09.000Z",
       "q": "중복상장",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "iM라이프, 시각장애 아동 위한 ‘촉각도서’ 10권 제작",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05LWRhdFpzc09GMWNJMV85RTl4V0MxMnc4S0kwQlB0UldOMUtvOUNVaTFRTTZUbDAyekJIdW10d2tOOVVxVkotUHcyX2tNdXNMQUdINEQxMW5LT3ZhMmthRkhtal8wTEs3MTRuU3NXYk0xRU3SAXdBVV95cUxPRFN6ZmRSTFhjSGlaaTE4SlFLVmVQR01UaXJhQkpUYjVtMDloc1VuYXpUUV84cnZxR21GQ3NQUWFtbEx0b3phZk1Oajh0VUNQWkFlZG55WDRqbXQ2RGc3QXpPb3dwb0k0ZkIwNVRERmZqSTY0YnItQQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:13:09.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "수소드론서 건물용 연료전지까지…두산 DMI, 공사 일감 4배로 늘어",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uR2VxckxiZThjQkZwb2FsV0hJZEhaSDA3Y1gtVGVNUDlLNUlXWEgzVnBrbWNlNGdJZ2NqZk5YblNHcDRsNEluUV9aNlh2bi1GZWdXM1BtOU0wa0NEUi1F?oc=5",
+      "source": "스마트투데이",
+      "published": "2026-12-17T04:13:00.000Z",
+      "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "NH농협손해보험, ‘부패방지·규범준수’ 국제표준 인증 획득",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NYWdxbFI5NG1MQ1p4NWpFTm1aSlYzV2dueG1tbHJSSURQOHR0QWVQbVFLNVcwb0gzZ1NHVFBWSW1iOWFraXZIY1o4a3ViSGFnamkyMFhwZmpqZ0R0UVZnMGNDdDJqUXVPclo3UE1qOHlPSmvSAXdBVV95cUxOQWtsMTFFRWVLM2hhckp6SmJfeFFWSURYVXB4ME5ycUJtZzlBS0NJVnFHNm5mbHJhZjMxNWxINmdkNkRISDRZX0pLTExfRHZ3UTZVdlZLQ1ZpWDJZV3ltOGtXVmFQVzNMY1Q3dXR6Z255TEVRVXVzZw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:12:27.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "현대카드, 여행·여가 특화 ‘NOL 현대카드’ 2종 공개",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5MNU1YMF8wZk1hcGJwWGttVlZjTVdRN2tEakZXaUxvNTJad2pMQmlZb3JLdWc2SFhIRU91TFBKN1lTbngyOXdsU3hod1RlYXpCXzhUVGoxMGdFN3lHLXJpalpqSjZLNVdUd3BRR0tvNmVMVVnSAXdBVV95cUxPZjJ1TWlWMDU4SC04c0EwaF9KSXZGMmNYRjBmdGVpVDBjdF9NSVB6dHhKc3BBbHBicEp1WjRoV0ZQOVRkN0NVV2NaaVc0QVlLczIwT0tROTlBeEFzNlloN0ZvS2ktSnQ5cG01NlVUTXdKQ2NEY3hnUQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:09:24.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "애큐온캐피탈, ‘가족친화인증’ 획득…2029년 11월까지 유효",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DcE9fR00zRDEtR2M5TnVhNUd2d2tSYUhjcW4wbm1QMXc4X1BBRnVfMXRnZGNMTHQxbWNtcWx4UU0tSk5oRDZqRmpidDVVSi1xVU5yMnAxUmljMXNvQ2FTTFYtMmRfUDF1ZkdmRlNWNjhzMk3SAXdBVV95cUxOSDNacFRiMFJGOWl0ZjNqWE5vSENNVVJWU21nY0pXYlFoYjRyaHdQc1pmNXlidmFWWmVQV29rODdId2psUFhtV1ZVSW5DdFRjenlvY19WeVozbmNSYThSZjJFaUxraGQxU3FqNDJXc2daUWQ0ZlA2TQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:07:24.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "하나카드, ‘PLATE 디자인 공모전’ 17개 수상작 선정",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dWxFcGxIVHBzVFV6ZUNiUk1kX0wzNnU3V2xIZXloY09xb3Q4OFAxaUZiU1NuZlZrd212cEtHeWJ0WVBaMlZGdG82ZlowMFB1S0k1bENnU3IwOWl6NERSM2F5b1c5Z19VaFd2dmxjd3RzT0XSAXdBVV95cUxPTUpYZC1NNWdtS1RfZFpDaGQ5Rm8yTW54ZV9nWjhFbWI2X3ZmVUdxZTVnWEdZNUxoNmJfanVRZzFjV2ZXc09Kd3luWTMzeDVfcEI4dm1zeHpCTm5rQ0duMXNtOUhNVXlKZGQ1My1pemo1RVZHWnd2TQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:06:50.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "삼성금융네트웍스, ‘모니모 저축 라인업’ 개설",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qSGQwMEE1SUJ6b3ltcUVpNmtGX0hnSjBxZmI5MDJRZGpxZGlmaG5xV19kMFlRVkpra0lzc3FfYTZvektaUXhBamZqM0Y2d1FSZXh0M0VtX0FjSmRRT2N4STd3d2FYUUg3REVMc0dxN2NRTWfSAXdBVV95cUxQWXVHWUFWdmpSWEZkZjdGTGhQUW9xc1dpTEUtYVZCajF1ZW9vOHNHdnpIWnplQUJ3OWE3MmlNSVFjQktLQVF3elRoUlZxZHF2ZmNzSDhIbHFFODdiM0hURWhFLVdHQktzdEVBNDk2azBnb1hobUtWdw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:05:33.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "DB생명, 소비자보호 실태평가 2회 연속 ‘양호’",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83ekw1SWlmTDl6Z2VxM2Z2ajlXOGxCZVBoSm0tSjNIRnlSRWlLbDRldnhNXzVHNVlfck9zXzZaNUkyem1Dbms2RWo3TGI4WkhTY0Q1ZVlkQWNYMXk0Q1ZqSWZhOENkM1RmN3VDM1dyNGRRbkXSAXdBVV95cUxOZHdDRU1YY1pOaFVrNEpfcXhTeHdHc2JCcy1LMlVlQXhDNHZ4U1M2SjYwMXF6cDZ3VjdhVUlHb0phY2NsaDBoN0htb3B6S0JxNlhWWkI2QWg0RTlEeVRhRDExSHVpanlrQzJXWWpJLXRWX3RaVUdDRQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T04:01:29.000Z",
+      "q": "대덕전자",
       "related": [],
       "weight": 1
     },
@@ -7823,6 +10106,39 @@
       "weight": 1
     },
     {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "AIA생명·AIA 프리미어파트너스, ‘꿈나누기기금’ 1억2400만원 전달",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UZ05sRGNPcl9zeFc2YW5NYTdCTVEyQTRwcHRkcnZkMjVYbFlmaG1hVlFxQzBDZ1dKOGs0VU05VVJYZzNPWFd6eGw3VkZsX1A2MHkzdXNXWmtqNkU4Q1ZHQjNKeWM5Tmt6ZXdRcjBpdVVpbHPSAXdBVV95cUxQdmRxOGd4RXpZSEJYcEtrNUhvcW9rTGtzRjlkNFBVb2pmajRvbEpFbU16S0R2aUlQU1ZBTmI5aTBualkzM254eWtXYkV0c1ByQ01kVVBwRHhqRUJ2anBfMDg3c1lRT2pSS2NfMkZBYTZ2TGdpWUJPZw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T03:57:35.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "KB국민카드, ‘바로할인’ 고객에 GS25 20% 할인",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtT1RndkU3VTQ0WjVTTGR6U2ZlQ3Ntel9IRnptNXAyYzZqdHg0SG04UHotRVo1ajJUeWFOeUE1QzA2LWJCMGxzMHVFaTVpWjVFWTBIU2dRNW5jTktkbTdsZDBGeTVKUHA1S29PTnhxcGFGeFnSAXdBVV95cUxQQTN1Vzc4SDhIU1pKbzlROGJtZTJkZWp5cngtd1JtSV8xQW5ORDRGYjdEa1pua0RGVFlQT05iTDI5cE9OWTlRdm9XbHZlaDdLTGZXOENncTBMUXV3ckZ5czFKNjJIdF9EdU41ZUdzSDh3bURWVnBJOA?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T03:54:56.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "삼성화재, ‘사람 살리는 금융’ 릴레이 캠페인 참여",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9sZU5Kb19OdVhyQ19ORGhiMno3Ul9OM3BERGhMYl9IZlVXckkyZkRrSjEtTGZrbEtpRkMtUDNUODNjMGFrQUtzWmlpdnhlNW84Q0hPZTBFZ2NxWVQyQlNleFJpb1otTGdKcTRJclQ4MXYweDDSAXdBVV95cUxQZHM0MTBBRXdhdng0eWpvQ19YV2E4MndtUUpZa0ljTEtRUjFXWVRRcWFSQ054cFBDVnN4RVc1OVhSYWNCZmVEUXVqdkZLbnFOZFN6TnFhdHJielM1ZTNmVGxSOTZLNkxEQldYaXNzVFBXVF9YeExOZw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T03:53:54.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-17",
       "title": "HL그룹, 美 CES 출격…\"車 섀시 기술, 로봇·드론 영역으로\"",
@@ -7838,6 +10154,17 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "카카오페이, 참여형 도서 ‘금융 워크북’ 출간",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1hdkxLYmhSWkJ6TEJacTFydnRSc3ZXVHluRWloM1NFTEtjN2VkcDdnczM4OGRPdzRTNTFaX2FKRjVzdmx6TnNsdmpwbzhIMjhJaEsyZ2FBeHVaU3RTRTdxTngtVUhOQjZ4TEN0bkVfcWhkU2vSAXdBVV95cUxORUN3eWVxVUlsc1VobEc4MjhsYVV5d05TU2txc3FFQXBubXA2TjhoTk1yY0V2ZmJmZERGdlRwTENXUGZRa0FjOTI4T0RtM0VsZGpjWlBnNzVJTUdEUTE4aGd5V0JCNkg5M0tlTDhaT1QxdjBqSG1Rbw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T03:47:57.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "pcb",
@@ -7917,6 +10244,17 @@
       "weight": 1
     },
     {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "신한은행, 생물다양성 보전 캠페인 'SOL 플래닛' 확대",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wUk4xRGhsV2hYQUVWOU1NR0ZCN3RGM1Fxc1JnNUVOY3dscFN3cXVYenJyQXVGSDJCZnhzM0VuNEZ5elBtdmpYbk13WmY4ZExtUFk0U2o0QkhsRlFITTdQRFduR0V5LTc5TG90dWdNVjg4akHSAXdBVV95cUxQeHZGeEZyek8zN2lYOURnT25mTjB4QlpaQjN6QWFaeERwalU1eVd6enR3bFRPNWFnVmNtRnRyWG5ibjZHbTJSdzh0ZW54aTJnVzhBaG9pQXExMVVXWVZwRGI2SmxyT3JncWhwbVpOYjhuMWtjaUgwOA?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T02:54:48.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "listing",
       "date": "2026-12-17",
       "title": "진원생명과학, 코스피 상장폐지 문턱…법원에 마지막 읍소",
@@ -7978,6 +10316,17 @@
       "weight": 3
     },
     {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "'코로나 특수에 시총 2조' 유망기업의 몰락…진원생명과학, 39년 만에 상폐 위기",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qeFlZcEpmd1BsZlZkUVo0OU9GS1k1VUY1OTJqMzZLODJrM3BrbHhMcksyQjc1T3BrTlp1ZzE0QUFwYmhfeUxxX3BHakl1YTVkZ0dUUG1iclFwQVhNZEZESUFyQnRiaDRj?oc=5",
+      "source": "메디팜스투데이",
+      "published": "2026-12-17T02:31:13.000Z",
+      "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "pcb",
       "date": "2026-12-17",
       "title": "[장중수급포착] 네오티스, 외국인/기관 동시 순매수… 주가 +6.51%",
@@ -7985,6 +10334,17 @@
       "source": "뉴스핌",
       "published": "2026-12-17T02:30:00.000Z",
       "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "한국투자증권, ELW 236종목 신규 상장...투자 선택지 확대",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9nR2RqdmxuOXFUN0hVQVRhTUY5a2RVa0RzYS0tS2lOaFUzbzdoYkhGMDBnbkFsOEd1LUEzaU9wd3R5THNldzJySjM3azlGUE5pYXpHQ0JuNXBxazNaclRDQkg0R1UweHZUanZZb0FZeGUyeXfSAXdBVV95cUxNR19oZzhDcDJETUYyMl8wQ1NRWEZJY19yOHJmMkxjNWdQWUF4S1htSjJzaVMxWW4zb1NxVGkxU3FRRzFscm1fZE9xZnVYLUZJRWZqQWdLQUxmdnVPc3c3SW9GejFXaWhMRXdIOXk5Ty1Fa291ZkdxYw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T02:30:00.000Z",
+      "q": "대덕전자",
       "related": [],
       "weight": 1
     },
@@ -8026,6 +10386,17 @@
         }
       ],
       "weight": 2
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "정부 \"수출·투자 견조하나 소비 주춤\"…1년 반 만에 소비 진단 하향",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBadThtUWptbXBKSGN3SWYzWHplRjhUQ0RJakRBNEVQUjlycWlZZ2cxeHRCTWpRdGIwUkVhYThmRk8xc1pta0RnOHFEWGptdzhGODZkN1BITm1kdzNnT3V4TTFTMlc4OU84MXRfNEx0cUpVUQ?oc=5",
+      "source": "스페셜타임스",
+      "published": "2026-12-17T02:14:50.000Z",
+      "q": "LG이노텍 기판",
+      "related": [],
+      "weight": 1
     },
     {
       "topic": "listing",
@@ -8079,6 +10450,17 @@
       "source": "조세일보",
       "published": "2026-12-17T01:57:51.000Z",
       "q": "상장 철회",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "[AI 호황의 청구서 ①가격] 반도체 수출 신기록의 이면…저가 스마트폰의 위기",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNEdSenlwR3JOZGRHQUVPQlhrSVZmSWY1RGNOcm1UZldONnJScVp0WWVlNzFGdU5rN3hyUm5XUjliVzN2cXoyOXBJa2NoX1A3VzBqUzFPZU5yc3NQUi1DSFJEeTBJU3oxMkHSAW5BVV95cUxNeEt6QVJPRUZpa2JjSkQxQmcyQkNUaFNzUktERWtIWmFYXzMtU01OdWFFVUM1eHdYalVodHh6cUdsYVN4c3VFN2xpNmNiWmU0U0tMcHRSWnpmQnBCTHpYSlVRb25LYTRGRjdycV9Rdw?oc=5",
+      "source": "파이낸셜투데이",
+      "published": "2026-12-17T01:55:31.000Z",
+      "q": "반도체 기판",
       "related": [],
       "weight": 1
     },
@@ -8275,6 +10657,28 @@
       "weight": 1
     },
     {
+      "topic": "listing",
+      "date": "2026-12-17",
+      "title": "피지티, 수요예측 부진에 IPO 철회 대신 몸값 낮춰 내년 재도전",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBROVB5Xzk5a3ZvV0lRWXYwVXYwdmE2N2xfNFF3QUxaeDNIdVV4eDNrcF9fZ1R5c0RfMml3RnVyMExMTzEtQThsSmxEcEo2VTVrUllQY2NQa2p5QQ?oc=5",
+      "source": "한국경제",
+      "published": "2026-12-17T01:37:13.000Z",
+      "q": "공모주 수요예측",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "지역난방공사, 종합청렴도 2등급 획득…윤리경영 강화",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE51dGFteHAzQUhjc1hHOVZhdXMwSmdCX254UjVmOUtjVktzV3JITWY5VVE5eWVMY1BZOGg2SW9Cc200OS1pZ3RSLXlTbTkwb3JmbWhxT2VLcnlhU1pKYmVLLVNTdVFxWENTb0lXN3FHZUdmck3SAXdBVV95cUxOVXlXVEJzeDRTN3VCLVBtTVBVUDVzbTlka1ZhUkw4Z1lyZFZPMElicWwxajh6MkdQXzEyOGc2ZFJIRS03V29SVzJzanpsNlRPVXlYY2hFTnR6NU16a2hDdmJhOE9HbWZOVUh3SEhCV2NPT3Z1b0Nwdw?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T01:35:05.000Z",
+      "q": "대덕전자",
+      "related": [],
+      "weight": 1
+    },
+    {
       "topic": "physical",
       "date": "2026-12-17",
       "title": "인천TP, AI 산업현장 혁신 성과 공유… 휴머노이드부터 제조공정까지 AX 확산",
@@ -8337,6 +10741,17 @@
       "source": "로봇신문",
       "published": "2026-12-17T01:27:19.000Z",
       "q": "피지컬 AI",
+      "related": [],
+      "weight": 1
+    },
+    {
+      "topic": "pcb",
+      "date": "2026-12-17",
+      "title": "가스기술공사, 준감사인과 현장 감사체계 강화",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA4eENVeFJjdFZldW90Tk1PRnl1bERndTZtNzd2MnMwQnpiNm00ZXRTdXQ1UThiT0lGZW9tVTlxZml4TThENmNkU3NRNFdEdGVfWkZkdkdZYURlUnd5OWY0WGRJNVRJOEZqR0k2TENLcDZwUFXSAXdBVV95cUxOQTV4Rk1jeDIzbkhHT0JyN0c1WkNxYjctVlJVWG1TeFdlTXB4UncwZ0VpOVZsMWtjTGVHQzAtTWlFbURHYjdOLUtmMEV6QVg2MUtneUpaSnpyTUxqRXQyU3F0Y2V5SzV0MEtObTJxQ1ZzTWpiQUEzVQ?oc=5",
+      "source": "핀포인트뉴스",
+      "published": "2026-12-17T01:25:18.000Z",
+      "q": "대덕전자",
       "related": [],
       "weight": 1
     },
