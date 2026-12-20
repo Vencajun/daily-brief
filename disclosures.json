@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T00:18:00.310Z",
+  "updated": "2026-12-20T15:08:16.520Z",
   "items": [
     {
       "topic": "listing",
@@ -390,46 +390,6 @@
       "market": "코스피",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000229",
       "id": "20261215000229-pcb"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "모바일어플라이언스",
-      "report": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
-      "date": "2026-12-14",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901229",
-      "id": "20261214901229-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "아이톡시",
-      "report": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
-      "date": "2026-12-14",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214901226",
-      "id": "20261214901226-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "기가비스",
-      "report": "주권매매거래정지              (단일판매공급계약)",
-      "date": "2026-12-14",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900176",
-      "id": "20261214900176-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "피지티",
-      "report": "효력발생안내( 2026.11.20. 제출 증권신고서(지분증권) )",
-      "date": "2026-12-14",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120100004",
-      "id": "20261120100004-listing"
     }
   ]
 }
