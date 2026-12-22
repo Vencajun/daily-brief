@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-22T02:57:32.164Z",
+  "updated": "2026-12-22T16:33:21.902Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "미래에셋비전스팩4호",
+      "report": "주권매매거래정지              (상장폐지 사유발생)",
+      "date": "2026-12-22",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900979",
+      "id": "20261222900979-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "팬스타엔터프라이즈",
+      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "date": "2026-12-22",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900534",
+      "id": "20261222900534-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "감시 기업, 타법인주식",
+      "corp": "LS",
+      "report": "[기재정정]타법인주식및출자증권취득결정(자회사의 주요경영사항)",
+      "date": "2026-12-22",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800898",
+      "id": "20261222800898-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "CS",
+      "report": "[첨부정정]주요사항보고서(회사합병결정)",
+      "date": "2026-12-22",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000204",
+      "id": "20261222000204-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "DH오토넥스",
+      "report": "[기재정정]주요사항보고서(회사합병결정)",
+      "date": "2026-12-22",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000175",
+      "id": "20261222000175-listing"
+    },
     {
       "topic": "listing",
       "reason": "매매거래정지",
@@ -320,76 +370,6 @@
       "market": "코스피",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000411",
       "id": "20261217000411-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "대호특수강",
-      "report": "주권매매거래정지해제              (액면병합 주권 변경상장)",
-      "date": "2026-12-16",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901734",
-      "id": "20261216901734-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "네오위즈홀딩스",
-      "report": "주요사항보고서(회사합병결정)(자회사의 주요경영사항)              (소규모합병)",
-      "date": "2026-12-16",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901412",
-      "id": "20261216901412-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "한국피아이엠",
-      "report": "주권매매거래정지              (무상증자)",
-      "date": "2026-12-16",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900863",
-      "id": "20261216900863-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "KX",
-      "report": "[기재정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-16",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000396",
-      "id": "20261216000396-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "네오위즈",
-      "report": "주요사항보고서(회사합병결정)",
-      "date": "2026-12-16",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000303",
-      "id": "20261216000303-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "피지티",
-      "report": "[기재정정]증권신고서(지분증권)",
-      "date": "2026-12-16",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000283",
-      "id": "20261216000283-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "씨아이에스케미칼",
-      "report": "[기재정정]증권신고서(지분증권)",
-      "date": "2026-12-16",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000154",
-      "id": "20261216000154-listing"
     }
   ]
 }
