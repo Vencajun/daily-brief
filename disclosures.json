@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-23T01:53:10.415Z",
+  "updated": "2026-12-23T16:24:40.606Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "네오위즈홀딩스",
+      "report": "[첨부정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)",
+      "date": "2026-12-23",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900524",
+      "id": "20261223900524-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "인성정보",
+      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+      "date": "2026-12-23",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223900479",
+      "id": "20261223900479-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "감시 기업, 단일판매",
+      "corp": "LS",
+      "report": "[기재정정]단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+      "date": "2026-12-23",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800514",
+      "id": "20261223800514-listing"
+    },
     {
       "topic": "listing",
       "reason": "회사분할결정",
@@ -10,6 +40,46 @@
       "market": "코스피",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117",
       "id": "20261223800117-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "주식의포괄적교환",
+      "corp": "SK시그넷",
+      "report": "[기재정정]기타주요경영사항(자율공시)              (주식의 포괄적 교환 승인의 건)",
+      "date": "2026-12-23",
+      "market": "코넥스",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223600566",
+      "id": "20261223600566-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "비앤비코리아",
+      "report": "증권신고서(지분증권)",
+      "date": "2026-12-23",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000712",
+      "id": "20261223000712-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "네오위즈",
+      "report": "[첨부정정]주요사항보고서(회사합병결정)",
+      "date": "2026-12-23",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000452",
+      "id": "20261223000452-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "IBKS제24호스팩",
+      "report": "[기재정정]주요사항보고서(회사합병결정)",
+      "date": "2026-12-23",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000199",
+      "id": "20261223000199-listing"
     },
     {
       "topic": "listing",
@@ -340,56 +410,6 @@
       "market": "코스피",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000022",
       "id": "20261218000022-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "네오위즈홀딩스",
-      "report": "[첨부정정]주요사항보고서(회사합병결정)(자회사의 주요경영사항)              (소규모합병)",
-      "date": "2026-12-17",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900860",
-      "id": "20261217900860-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "감시 기업, 타법인주식",
-      "corp": "SK",
-      "report": "타법인주식및출자증권처분결정(자회사의 주요경영사항)",
-      "date": "2026-12-17",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800691",
-      "id": "20261217800691-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "한국내화",
-      "report": "매매거래정지및정지해제(중요내용공시)",
-      "date": "2026-12-17",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800495",
-      "id": "20261217800495-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "네오위즈",
-      "report": "[첨부정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-17",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000591",
-      "id": "20261217000591-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "감시 기업, 자기주식",
-      "corp": "SK",
-      "report": "자기주식처분결과보고서",
-      "date": "2026-12-17",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000411",
-      "id": "20261217000411-listing"
     }
   ]
 }
