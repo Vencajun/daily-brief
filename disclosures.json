@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-22T16:33:21.902Z",
+  "updated": "2026-12-23T01:53:10.415Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "회사분할결정",
+      "corp": "카카오",
+      "report": "회사분할결정(종속회사의주요경영사항)",
+      "date": "2026-12-23",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223800117",
+      "id": "20261223800117-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "회사분할결정",
+      "corp": "카카오엔터테인먼트",
+      "report": "회사분할결정",
+      "date": "2026-12-23",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000066",
+      "id": "20261223000066-listing"
+    },
     {
       "topic": "listing",
       "reason": "매매거래정지",
