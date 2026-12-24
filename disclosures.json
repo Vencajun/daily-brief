@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-23T16:24:40.606Z",
+  "updated": "2026-12-24T02:05:11.233Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "현대지에프홀딩스",
+      "report": "[첨부정정]주요사항보고서(회사합병결정)",
+      "date": "2026-12-24",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000100",
+      "id": "20261224000100-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "비엔케이제4호기업인수목적",
+      "report": "효력발생안내( 2026.12.2. 제출 증권신고서(지분증권) )",
+      "date": "2026-12-24",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202100030",
+      "id": "20261202100030-listing"
+    },
     {
       "topic": "listing",
       "reason": "합병결정",
