@@ -1,6 +1,96 @@
 {
-  "updated": "2026-12-28T01:50:42.674Z",
+  "updated": "2026-12-28T19:53:33.522Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "스코넥",
+      "report": "주권매매거래정지해제              (상장폐지에 따른 정리매매 개시)",
+      "date": "2026-12-28",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900874",
+      "id": "20261228900874-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "코퍼스코리아",
+      "report": "주권매매거래정지기간변경              (상장적격성 실질심사 대상 결정)",
+      "date": "2026-12-28",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900766",
+      "id": "20261228900766-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "알테오젠",
+      "report": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+      "date": "2026-12-28",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900746",
+      "id": "20261228900746-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "CSA 코스믹",
+      "report": "주권매매거래정지해제              (액면병합 주권 변경상장)",
+      "date": "2026-12-28",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900434",
+      "id": "20261228900434-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "오늘이엔엠",
+      "report": "주권매매거래정지              (무상증자)",
+      "date": "2026-12-28",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228900239",
+      "id": "20261228900239-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "감시 기업, 신규시설투자",
+      "corp": "SK",
+      "report": "[기재정정]신규시설투자등(자회사의 주요경영사항)",
+      "date": "2026-12-28",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800458",
+      "id": "20261228800458-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "알테오젠",
+      "report": "[기재정정]주요사항보고서(회사합병결정)",
+      "date": "2026-12-28",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000356",
+      "id": "20261228000356-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "한국정보인증",
+      "report": "주요사항보고서(회사합병결정)",
+      "date": "2026-12-28",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000279",
+      "id": "20261228000279-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "범한메카텍",
+      "report": "[기재정정]증권신고서(지분증권)",
+      "date": "2026-12-28",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000244",
+      "id": "20261228000244-listing"
+    },
     {
       "topic": "listing",
       "reason": "매매거래정지",
@@ -180,56 +270,6 @@
       "market": "기타",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261223000066",
       "id": "20261223000066-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "미래에셋비전스팩4호",
-      "report": "주권매매거래정지              (상장폐지 사유발생)",
-      "date": "2026-12-22",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900979",
-      "id": "20261222900979-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "팬스타엔터프라이즈",
-      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
-      "date": "2026-12-22",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222900534",
-      "id": "20261222900534-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "감시 기업, 타법인주식",
-      "corp": "LS",
-      "report": "[기재정정]타법인주식및출자증권취득결정(자회사의 주요경영사항)",
-      "date": "2026-12-22",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222800898",
-      "id": "20261222800898-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "CS",
-      "report": "[첨부정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-22",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000204",
-      "id": "20261222000204-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "DH오토넥스",
-      "report": "[기재정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-22",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261222000175",
-      "id": "20261222000175-listing"
     }
   ]
 }
