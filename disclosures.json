@@ -1,6 +1,206 @@
 {
-  "updated": "2026-12-30T02:21:14.428Z",
+  "updated": "2026-12-30T20:15:56.278Z",
   "items": [
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "에이에프더블류",
+      "report": "주권매매거래정지기간변경              (회생절차개시신청)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901549",
+      "id": "20261230901549-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "케이엠제약",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901548",
+      "id": "20261230901548-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "아이스크림에듀",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901540",
+      "id": "20261230901540-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "핀텔",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901499",
+      "id": "20261230901499-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "모아라이프플러스",
+      "report": "주권매매거래정지기간변경              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901495",
+      "id": "20261230901495-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "하이드로리튬",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901459",
+      "id": "20261230901459-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "형지글로벌",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901458",
+      "id": "20261230901458-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "뉴인텍",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901397",
+      "id": "20261230901397-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "신라에스지",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901385",
+      "id": "20261230901385-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "바른손이앤에이",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901368",
+      "id": "20261230901368-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "형지I&C",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901347",
+      "id": "20261230901347-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "골드앤에스",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901312",
+      "id": "20261230901312-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "세진티에스",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901240",
+      "id": "20261230901240-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "티케이지애강",
+      "report": "주권매매거래정지해제              (상장폐지 사유 해소)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901231",
+      "id": "20261230901231-listing"
+    },
+    {
+      "topic": "physical",
+      "reason": "감시 기업, 단일판매",
+      "corp": "휴림로봇",
+      "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901038",
+      "id": "20261230901038-physical"
+    },
+    {
+      "topic": "listing",
+      "reason": "매매거래정지",
+      "corp": "캠시스",
+      "report": "주권매매거래정지해제              (상장적격성 실질심사 대상 제외 결정)",
+      "date": "2026-12-30",
+      "market": "코스닥",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230901036",
+      "id": "20261230901036-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "신송홀딩스",
+      "report": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+      "date": "2026-12-30",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801151",
+      "id": "20261230801151-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "합병결정",
+      "corp": "신송홀딩스",
+      "report": "[기재정정]회사합병결정(종속회사의주요경영사항)",
+      "date": "2026-12-30",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801111",
+      "id": "20261230801111-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "회사분할결정",
+      "corp": "이화전기공업",
+      "report": "[기재정정]주요사항보고서(회사분할결정)",
+      "date": "2026-12-30",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001041",
+      "id": "20261230001041-listing"
+    },
+    {
+      "topic": "listing",
+      "reason": "회사분할결정",
+      "corp": "이화전기공업",
+      "report": "[기재정정]주요사항보고서(회사분할결정)",
+      "date": "2026-12-30",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230001011",
+      "id": "20261230001011-listing"
+    },
     {
       "topic": "listing",
       "reason": "증권신고서(지분증권)",
@@ -250,96 +450,6 @@
       "market": "기타",
       "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000244",
       "id": "20261228000244-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "모아데이타",
-      "report": "주권매매거래정지기간변경              (상장적격성 실질심사 대상 결정)",
-      "date": "2026-12-24",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900897",
-      "id": "20261224900897-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "SBI인베스트먼트",
-      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
-      "date": "2026-12-24",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900576",
-      "id": "20261224900576-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "모바일어플라이언스",
-      "report": "주권매매거래정지기간변경              (주식의 병합, 분할 등 전자등록 변경, 말소)",
-      "date": "2026-12-24",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224900546",
-      "id": "20261224900546-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "감시 기업, 단일판매",
-      "corp": "LS",
-      "report": "[기재정정]단일판매ㆍ공급계약체결",
-      "date": "2026-12-24",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224800608",
-      "id": "20261224800608-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "매매거래정지",
-      "corp": "SK시그넷",
-      "report": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
-      "date": "2026-12-24",
-      "market": "코넥스",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224600640",
-      "id": "20261224600640-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "피스피스스튜디오",
-      "report": "[기재정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-24",
-      "market": "코스닥",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000264",
-      "id": "20261224000264-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "범한메카텍",
-      "report": "[기재정정]증권신고서(지분증권)",
-      "date": "2026-12-24",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000178",
-      "id": "20261224000178-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "합병결정",
-      "corp": "현대지에프홀딩스",
-      "report": "[첨부정정]주요사항보고서(회사합병결정)",
-      "date": "2026-12-24",
-      "market": "코스피",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000100",
-      "id": "20261224000100-listing"
-    },
-    {
-      "topic": "listing",
-      "reason": "증권신고서(지분증권)",
-      "corp": "비엔케이제4호기업인수목적",
-      "report": "효력발생안내( 2026.12.2. 제출 증권신고서(지분증권) )",
-      "date": "2026-12-24",
-      "market": "기타",
-      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202100030",
-      "id": "20261202100030-listing"
     }
   ]
 }
