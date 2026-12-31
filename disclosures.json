@@ -1,6 +1,26 @@
 {
-  "updated": "2026-12-30T20:15:56.278Z",
+  "updated": "2026-12-31T02:04:14.570Z",
   "items": [
+    {
+      "topic": "pcb",
+      "reason": "감시 기업, 신규시설투자",
+      "corp": "코리아써키트",
+      "report": "[기재정정]신규시설투자등",
+      "date": "2026-12-31",
+      "market": "코스피",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231800039",
+      "id": "20261231800039-pcb"
+    },
+    {
+      "topic": "listing",
+      "reason": "증권신고서(지분증권)",
+      "corp": "이나인페이",
+      "report": "효력발생안내( 2026.12.8. 제출 증권신고서(지분증권) )",
+      "date": "2026-12-31",
+      "market": "기타",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261208100010",
+      "id": "20261208100010-listing"
+    },
     {
       "topic": "listing",
       "reason": "매매거래정지",
